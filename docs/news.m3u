@@ -92,7 +92,7 @@ https://tv.iraniancongress.com/stream/tv.m3u8
 #EXTINF:-1 tvg-id="NBCNewsNOW.us" tvg-name="NBC News NOW" tvg-logo="https://i.imgur.com/JZt2qh5.png" tvg-chno="157" group-title="News",NBC News NOW
 https://service-stitcher.clusters.pluto.tv/stitch/hls/channel/5df97894467dfa00091c873c/master.m3u8?appName=web&appVersion=8.0.0&deviceType=web&deviceMake=Chrome&deviceModel=Chrome&deviceVersion=131.0&sid=12345678-1234-1234-1234-123456789012&deviceId=12345678-1234-1234-1234-123456789012&serverSideAds=true&deviceDNT=false
 #EXTINF:-1 tvg-id="NewsoftheWorld.us" tvg-name="News of the World" tvg-logo="https://i.imgur.com/MfyRQCs.png" tvg-chno="158" group-title="News",News of the World
-https://live.nowtelly.com/now_usa/live_usa/playlist.m3u8
+https://live.nowtelly.com/now_arabic/live/playlist.m3u8
 #EXTINF:-1 tvg-id="News12NewYork.us" tvg-name="News12 New York" tvg-logo="https://i.imgur.com/Ez7qAZP.png" tvg-chno="165" group-title="News",News12 New York
 https://cda7bae2.wurl.com/master/f36d25e7e52f1ba8d7e56eb859c636563214f541/Vml6aW9fTmV3czEyTmV3WW9ya19ITFM/playlist.m3u8
 #EXTINF:-1 tvg-id="News12PlusLongIsland.us" tvg-name="News12+ Long Island" tvg-logo="https://i.ibb.co/p6FPNcCk/news12plus-LI.jpg" tvg-chno="169" group-title="News",News12+ Long Island
@@ -112,7 +112,7 @@ https://service-stitcher.clusters.pluto.tv/stitch/hls/channel/5e7cf6c7b156d50007
 #EXTINF:-1 tvg-id="OneAmericaNewsNetwork.us" tvg-name="One America News Network" tvg-logo="https://upload.wikimedia.org/wikipedia/en/thumb/8/84/One_America_News_Network_logo.svg/960px-One_America_News_Network_logo.svg.png" tvg-chno="179" group-title="News",One America News Network
 https://a-cdn.klowdtv.com/live1/oan_720p/playlist.m3u8
 #EXTINF:-1 tvg-id="PayvandTV.us" tvg-name="Payvand TV" tvg-logo="https://i.imgur.com/A4gqEmG.png" tvg-chno="180" group-title="News",Payvand TV
-https://bozztv.com/cus01/ucur1/Payvand/index.m3u8
+https://tgn.bozztv.com/cus01/ucur1/Payvand/index.m3u8
 #EXTINF:-1 tvg-id="RealAmericasVoice.us" tvg-name="Real America's Voice" tvg-logo="https://i.imgur.com/C4w0eYC.png" tvg-chno="182" group-title="News",Real America's Voice
 https://2-fss-2.streamhoster.com/pl_118/206858-4404454-1/playlist.m3u8
 #EXTINF:-1 tvg-id="ReutersTV.us" tvg-name="Reuters TV" tvg-logo="https://i.imgur.com/6eQ2nCJ.png" tvg-chno="183" group-title="News",Reuters TV

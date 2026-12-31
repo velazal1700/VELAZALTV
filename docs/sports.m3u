@@ -81,6 +81,14 @@ https://service-stitcher.clusters.pluto.tv/stitch/hls/channel/5de94dacb394a30009
 https://amg27547-amg27547c1-amgplt0022.playout.now3.amagi.tv/playlist.m3u8
 #EXTINF:-1 tvg-id="PlutoTVCompetition.us" tvg-name="Pluto TV Competition" tvg-logo="https://images.pluto.tv/channels/603fde9026ecbf0007752c2c/colorLogoPNG.png" tvg-chno="245" group-title="Sports",Pluto TV Competition
 https://service-stitcher.clusters.pluto.tv/stitch/hls/channel/603fde9026ecbf0007752c2c/master.m3u8?appName=web&appVersion=8.0.0&deviceType=web&deviceMake=Chrome&deviceModel=Chrome&deviceVersion=131.0&sid=12345678-1234-1234-1234-123456789012&deviceId=12345678-1234-1234-1234-123456789012&serverSideAds=true&deviceDNT=false
+#EXTINF:-1 tvg-id="PlutoTVDeportes.us" tvg-name="Pluto TV Deportes" tvg-logo="" tvg-chno="246" group-title="Sports",Pluto TV Deportes
+https://jmp2.uk/plu-5dcde07af1c85b0009b18651.m3u8
+#EXTINF:-1 tvg-id="PlutoTVESports.us" tvg-name="Pluto TV E-Sports" tvg-logo="" tvg-chno="247" group-title="Sports",Pluto TV E-Sports
+https://jmp2.uk/plu-5ff3934600d4c7000733ff49.m3u8
+#EXTINF:-1 tvg-id="PlutoTVEsportes.us" tvg-name="Pluto TV Esportes" tvg-logo="" tvg-chno="248" group-title="Sports",Pluto TV Esportes
+https://jmp2.uk/plu-5f32d2db0af67400077f29c4.m3u8
+#EXTINF:-1 tvg-id="PlutoTVSnooker900.us" tvg-name="Pluto TV Snooker 900" tvg-logo="" tvg-chno="249" group-title="Sports",Pluto TV Snooker 900
+https://jmp2.uk/plu-639b4f75d3d35c0007d37b30.m3u8
 #EXTINF:-1 tvg-id="PokerGo.us" tvg-name="PokerGo" tvg-logo="https://i.imgur.com/1603HED.png" tvg-chno="250" group-title="Sports",PokerGo
 https://service-stitcher.clusters.pluto.tv/stitch/hls/channel/5fc54366b04b2300072e31af/master.m3u8?appName=web&appVersion=8.0.0&deviceType=web&deviceMake=Chrome&deviceModel=Chrome&deviceVersion=131.0&sid=12345678-1234-1234-1234-123456789012&deviceId=12345678-1234-1234-1234-123456789012&serverSideAds=true&deviceDNT=false
 #EXTINF:-1 tvg-id="pluto-powernation-ptv1" tvg-name="POWERNATION" tvg-logo="https://images.pluto.tv/channels/63b48016d9dd51000828fa37/tile.jpg?fill=blur&fit=fill&fm=jpg&h=150&q=75&w=600" tvg-chno="251" group-title="Sports",POWERNATION
@@ -114,7 +122,7 @@ https://service-stitcher.clusters.pluto.tv/stitch/hls/channel/683df56f5195c2a60a
 #EXTINF:-1 tvg-id="TennisChannel.us" tvg-name="Tennis Channel" tvg-logo="https://i.imgur.com/tsljAnY.png" tvg-chno="265" group-title="Sports",Tennis Channel
 https://tennischannelintl-rakuten.amagi.tv/playlist.m3u8
 #EXTINF:-1 tvg-id="TennisChannel2.us" tvg-name="Tennis Channel 2" tvg-logo="https://image-resizer-cloud-cdn.api.cms.amdvids.com/image/7382296F-97F6-4450-B77B-8FE331FC04F6/3-1x1.png" tvg-chno="266" group-title="Sports",Tennis Channel 2
-https://amg01444-tennischannel-amg01444c2-vizio-us-2327.playouts.now.amagi.tv/playlist.m3u8
+https://mumbai-edge.smartplaytv.in/Tennis2/index.m3u8
 #EXTINF:-1 tvg-id="pluto-tennischannel-2" tvg-name="TennisChannel 2" tvg-logo="https://images.pluto.tv/channels/681109b688b9d85d0938c6ba/tile.jpg?fill=blur&fit=fill&fm=jpg&h=150&q=75&w=600" tvg-chno="267" group-title="Sports",TennisChannel 2
 https://service-stitcher.clusters.pluto.tv/stitch/hls/channel/681109b688b9d85d0938c6ba/master.m3u8?appName=web&appVersion=8.0.0&deviceType=web&deviceMake=Chrome&deviceModel=Chrome&deviceVersion=131.0&sid=12345678-1234-1234-1234-123456789012&deviceId=12345678-1234-1234-1234-123456789012&serverSideAds=true&deviceDNT=false
 #EXTINF:-1 tvg-id="pluto-the-nba-channel" tvg-name="The NBA Channel" tvg-logo="https://images.pluto.tv/channels/6792c30abc03978b9b8bb832/tile.jpg?fill=blur&fit=fill&fm=jpg&h=150&q=75&w=600" tvg-chno="268" group-title="Sports",The NBA Channel
@@ -125,6 +133,20 @@ https://service-stitcher.clusters.pluto.tv/stitch/hls/channel/59b722526996084038
 https://service-stitcher.clusters.pluto.tv/stitch/hls/channel/64d160f53c785e0008df525e/master.m3u8?appName=web&appVersion=8.0.0&deviceType=web&deviceMake=Chrome&deviceModel=Chrome&deviceVersion=131.0&sid=12345678-1234-1234-1234-123456789012&deviceId=12345678-1234-1234-1234-123456789012&serverSideAds=true&deviceDNT=false
 #EXTINF:-1 tvg-id="TUDN.us" tvg-name="TUDN" tvg-logo="https://i.imgur.com/oT5CAvd.png" tvg-chno="271" group-title="Sports",TUDN
 https://streaming-live-fcdn.api.prd.univisionnow.com/tudn/tudn.isml/hls/tudn.m3u8
+#EXTINF:-1 tvg-id="TVSBowlingNetwork.us" tvg-name="TVS Bowling Network" tvg-logo="https://www.watchyour.tv/channels/logo/tvs-bowling-network.jpg" tvg-chno="272" group-title="Sports",TVS Bowling Network
+https://rpn.bozztv.com/gusa/gusa-tvsbowling/index.m3u8
+#EXTINF:-1 tvg-id="TVSBoxing.us" tvg-name="TVS Boxing" tvg-logo="https://i.imgur.com/30ZoF75.png" tvg-chno="273" group-title="Sports",TVS Boxing
+https://rpn.bozztv.com/gusa/gusa-tvsboxing/index.m3u8
+#EXTINF:-1 tvg-id="TVSClassicSports.us" tvg-name="TVS Classic Sports" tvg-logo="https://i.imgur.com/auR0Mi6.png" tvg-chno="274" group-title="Sports",TVS Classic Sports
+https://rpn.bozztv.com/gusa/gusa-tvs/index.m3u8
+#EXTINF:-1 tvg-id="TVSSports.us" tvg-name="TVS Sports" tvg-logo="https://i.imgur.com/Lwwq62E.png" tvg-chno="275" group-title="Sports",TVS Sports
+https://rpn.bozztv.com/gusa/gusa-tvssports/index.m3u8
+#EXTINF:-1 tvg-id="TVSSportsBureau.us" tvg-name="TVS Sports Bureau" tvg-logo="" tvg-chno="276" group-title="Sports",TVS Sports Bureau
+https://rpn.bozztv.com/gusa/gusa-tvssportsbureau/index.m3u8
+#EXTINF:-1 tvg-id="TVSTurbo.us" tvg-name="TVS Turbo" tvg-logo="https://i.imgur.com/7zYIbU1.png" tvg-chno="277" group-title="Sports",TVS Turbo
+https://rpn.bozztv.com/gusa/gusa-tvsturbo/index.m3u8
+#EXTINF:-1 tvg-id="TVSWomenSports.us" tvg-name="TVS Women Sports" tvg-logo="https://i.imgur.com/8hC4PfF.png" tvg-chno="278" group-title="Sports",TVS Women Sports
+https://rpn.bozztv.com/gusa/gusa-tvswsn/index.m3u8
 #EXTINF:-1 tvg-id="pluto-uefa-champions-league" tvg-name="UEFA Champions League" tvg-logo="https://images.pluto.tv/channels/65ea8b928145cb0008509426/tile.jpg?fill=blur&fit=fill&fm=jpg&h=150&q=75&w=600" tvg-chno="279" group-title="Sports",UEFA Champions League
 https://service-stitcher.clusters.pluto.tv/stitch/hls/channel/65ea8b928145cb0008509426/master.m3u8?appName=web&appVersion=8.0.0&deviceType=web&deviceMake=Chrome&deviceModel=Chrome&deviceVersion=131.0&sid=12345678-1234-1234-1234-123456789012&deviceId=12345678-1234-1234-1234-123456789012&serverSideAds=true&deviceDNT=false
 #EXTINF:-1 tvg-id="pluto-ufc" tvg-name="UFC" tvg-logo="https://images.pluto.tv/channels/677d9adfa9a51b0008497fa0/tile.jpg?fill=blur&fit=fill&fm=jpg&h=150&q=75&w=600" tvg-chno="280" group-title="Sports",UFC

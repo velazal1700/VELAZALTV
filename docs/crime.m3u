@@ -1,6 +1,10 @@
 #EXTM3U url-tvg="https://velazal1700.github.io/VELAZALTV/epg.xml" x-tvg-url="https://velazal1700.github.io/VELAZALTV/epg.xml"
 #EXTINF:-1 tvg-id="48Hours.us" tvg-name="48 Hours" tvg-logo="https://images.pluto.tv/channels/6176f39e709f160007ec61c3/colorLogoPNG.png" tvg-chno="701" group-title="Crime",48 Hours
 https://service-stitcher.clusters.pluto.tv/stitch/hls/channel/6176f39e709f160007ec61c3/master.m3u8?appName=web&appVersion=8.0.0&deviceType=web&deviceMake=Chrome&deviceModel=Chrome&deviceVersion=131.0&sid=12345678-1234-1234-1234-123456789012&deviceId=12345678-1234-1234-1234-123456789012&serverSideAds=true&deviceDNT=false
+#EXTINF:-1 tvg-id="5Cops.us" tvg-name="5 Cops" tvg-logo="" tvg-chno="702" group-title="Crime",5 Cops
+https://jmp2.uk/plu-5d2c571faeb3e2738ae27933.m3u8
+#EXTINF:-1 tvg-id="60DaysInbyAE.us" tvg-name="60 Days In by A&E" tvg-logo="https://upload.wikimedia.org/wikipedia/en/thumb/b/b0/60_Days_In_Title_Image.jpg/250px-60_Days_In_Title_Image.jpg" tvg-chno="703" group-title="Crime",60 Days In by A&E
+https://jmp2.uk/stvp-USBD42000073E
 #EXTINF:-1 tvg-id="pluto-aandes-live-pd-greatestshifts" tvg-name="A&E Live PD: Greatest Shifts" tvg-logo="https://images.pluto.tv/channels/6aab1ec6f2eaa8924745678e/tile.jpg?fill=blur&fit=fill&fm=jpg&h=150&q=75&w=600" tvg-chno="704" group-title="Crime",A&E Live PD: Greatest Shifts
 https://service-stitcher.clusters.pluto.tv/stitch/hls/channel/6aab1ec6f2eaa8924745678e/master.m3u8?appName=web&appVersion=8.0.0&deviceType=web&deviceMake=Chrome&deviceModel=Chrome&deviceVersion=131.0&sid=12345678-1234-1234-1234-123456789012&deviceId=12345678-1234-1234-1234-123456789012&serverSideAds=true&deviceDNT=false
 #EXTINF:-1 tvg-id="pluto-aandes-alaska-state-troopers" tvg-name="A&E’s Alaska State Troopers" tvg-logo="https://images.pluto.tv/channels/6aab1ea02cfd341eb5036c5a/tile.jpg?fill=blur&fit=fill&fm=jpg&h=150&q=75&w=600" tvg-chno="705" group-title="Crime",A&E’s Alaska State Troopers
@@ -21,6 +25,8 @@ https://service-stitcher.clusters.pluto.tv/stitch/hls/channel/6000a5a9e767980007
 https://service-stitcher.clusters.pluto.tv/stitch/hls/channel/6ad79f775db95e3dac2ae44c/master.m3u8?appName=web&appVersion=8.0.0&deviceType=web&deviceMake=Chrome&deviceModel=Chrome&deviceVersion=131.0&sid=12345678-1234-1234-1234-123456789012&deviceId=12345678-1234-1234-1234-123456789012&serverSideAds=true&deviceDNT=false
 #EXTINF:-1 tvg-id="pluto-crimen" tvg-name="Crimen" tvg-logo="https://images.pluto.tv/channels/6732499ce40c4a0008bb9894/tile.jpg?fill=blur&fit=fill&fm=jpg&h=150&q=75&w=600" tvg-chno="713" group-title="Crime",Crimen
 https://service-stitcher.clusters.pluto.tv/stitch/hls/channel/6732499ce40c4a0008bb9894/master.m3u8?appName=web&appVersion=8.0.0&deviceType=web&deviceMake=Chrome&deviceModel=Chrome&deviceVersion=131.0&sid=12345678-1234-1234-1234-123456789012&deviceId=12345678-1234-1234-1234-123456789012&serverSideAds=true&deviceDNT=false
+#EXTINF:-1 tvg-id="CrimenesImperfectos.us" tvg-name="Crimenes Imperfectos" tvg-logo="https://i.imgur.com/kzUrWR5.png" tvg-chno="714" group-title="Crime",Crimenes Imperfectos
+https://jmp2.uk/plu-5e94cd036cc69d0007e8a1ba.m3u8
 #EXTINF:-1 tvg-id="pluto-criminal-minds" tvg-name="Criminal Minds" tvg-logo="https://images.pluto.tv/channels/65653817c917a5000844bc30/tile.jpg?fill=blur&fit=fill&fm=jpg&h=150&q=75&w=600" tvg-chno="715" group-title="Crime",Criminal Minds
 https://service-stitcher.clusters.pluto.tv/stitch/hls/channel/65653817c917a5000844bc30/master.m3u8?appName=web&appVersion=8.0.0&deviceType=web&deviceMake=Chrome&deviceModel=Chrome&deviceVersion=131.0&sid=12345678-1234-1234-1234-123456789012&deviceId=12345678-1234-1234-1234-123456789012&serverSideAds=true&deviceDNT=false
 #EXTINF:-1 tvg-id="CSI.us" tvg-name="CSI" tvg-logo="https://i.imgur.com/xLLNEfA.png" tvg-chno="716" group-title="Crime",CSI
@@ -55,14 +61,30 @@ https://service-stitcher.clusters.pluto.tv/stitch/hls/channel/5cbf6a868a1bce4a3d
 https://service-stitcher.clusters.pluto.tv/stitch/hls/channel/6532e6a9bdf3cf000887ab29/master.m3u8?appName=web&appVersion=8.0.0&deviceType=web&deviceMake=Chrome&deviceModel=Chrome&deviceVersion=131.0&sid=12345678-1234-1234-1234-123456789012&deviceId=12345678-1234-1234-1234-123456789012&serverSideAds=true&deviceDNT=false
 #EXTINF:-1 tvg-id="pluto-murder-she-wrote" tvg-name="Murder, She Wrote" tvg-logo="https://images.pluto.tv/channels/6549337183595c000815ad05/tile.jpg?fill=blur&fit=fill&fm=jpg&h=150&q=75&w=600" tvg-chno="732" group-title="Crime",Murder, She Wrote
 https://service-stitcher.clusters.pluto.tv/stitch/hls/channel/6549337183595c000815ad05/master.m3u8?appName=web&appVersion=8.0.0&deviceType=web&deviceMake=Chrome&deviceModel=Chrome&deviceVersion=131.0&sid=12345678-1234-1234-1234-123456789012&deviceId=12345678-1234-1234-1234-123456789012&serverSideAds=true&deviceDNT=false
+#EXTINF:-1 tvg-id="NCIS.us" tvg-name="NCIS" tvg-logo="" tvg-chno="733" group-title="Crime",NCIS
+https://jmp2.uk/plu-63eb9fdda995710008991c54.m3u8
+#EXTINF:-1 tvg-id="NCISLosAngeles.us" tvg-name="NCIS: Los Angeles" tvg-logo="" tvg-chno="734" group-title="Crime",NCIS: Los Angeles
+https://jmp2.uk/plu-66a106c8a79dea0008aa5ef3.m3u8
 #EXTINF:-1 tvg-id="OnPatrolLive.us" tvg-name="On Patrol: Live" tvg-logo="https://i.imgur.com/OAThfQx.png" tvg-chno="735" group-title="Crime",On Patrol: Live
 https://linear-1287.frequency.stream/mt/vizio/1287/hls/master/playlist.m3u8
 #EXTINF:-1 tvg-id="pluto-oxygen-true-crime-archives" tvg-name="Oxygen True Crime Archives" tvg-logo="https://images.pluto.tv/channels/654930a8346f420008d3b0b8/tile.jpg?fill=blur&fit=fill&fm=jpg&h=150&q=75&w=600" tvg-chno="736" group-title="Crime",Oxygen True Crime Archives
 https://service-stitcher.clusters.pluto.tv/stitch/hls/channel/654930a8346f420008d3b0b8/master.m3u8?appName=web&appVersion=8.0.0&deviceType=web&deviceMake=Chrome&deviceModel=Chrome&deviceVersion=131.0&sid=12345678-1234-1234-1234-123456789012&deviceId=12345678-1234-1234-1234-123456789012&serverSideAds=true&deviceDNT=false
+#EXTINF:-1 tvg-id="PlutoTVCineCrime.us" tvg-name="Pluto TV Cine Crime" tvg-logo="" tvg-chno="737" group-title="Crime",Pluto TV Cine Crime
+https://jmp2.uk/plu-6479ff764f5ba5000878dfe2.m3u8
+#EXTINF:-1 tvg-id="PlutoTVCineCrimen.us" tvg-name="Pluto TV Cine Crimen" tvg-logo="" tvg-chno="738" group-title="Crime",Pluto TV Cine Crimen
+https://jmp2.uk/plu-624af40c004f8000079b784d.m3u8
 #EXTINF:-1 tvg-id="PlutoTVCrimeDrama.us" tvg-name="Pluto TV Crime Drama" tvg-logo="https://images.pluto.tv/channels/62e92708a7ce600007b2676a/colorLogoPNG.png" tvg-chno="739" group-title="Crime",Pluto TV Crime Drama
 https://service-stitcher.clusters.pluto.tv/stitch/hls/channel/5f31fd1b4c510e00071c3103/master.m3u8?appName=web&appVersion=8.0.0&deviceType=web&deviceMake=Chrome&deviceModel=Chrome&deviceVersion=131.0&sid=12345678-1234-1234-1234-123456789012&deviceId=12345678-1234-1234-1234-123456789012&serverSideAds=true&deviceDNT=false
 #EXTINF:-1 tvg-id="PlutoTVCrimeMovies.us" tvg-name="Pluto TV Crime Movies" tvg-logo="https://i.imgur.com/SJcqknt.png" tvg-chno="740" group-title="Crime",Pluto TV Crime Movies
 https://service-stitcher.clusters.pluto.tv/stitch/hls/channel/5f4d8594eb979c0007706de7/master.m3u8?appName=web&appVersion=8.0.0&deviceType=web&deviceMake=Chrome&deviceModel=Chrome&deviceVersion=131.0&sid=12345678-1234-1234-1234-123456789012&deviceId=12345678-1234-1234-1234-123456789012&serverSideAds=true&deviceDNT=false
+#EXTINF:-1 tvg-id="PlutoTVLosnuevosdetectives.us" tvg-name="Pluto TV Los nuevos detectives" tvg-logo="https://i.imgur.com/Iru8tqj.png" tvg-chno="741" group-title="Crime",Pluto TV Los nuevos detectives
+https://jmp2.uk/plu-5f1acba0d1f6340007db8843.m3u8
+#EXTINF:-1 tvg-id="PlutoTVRetroCrimeAction.us" tvg-name="Pluto TV Retro Crime Action" tvg-logo="" tvg-chno="742" group-title="Crime",Pluto TV Retro Crime Action
+https://jmp2.uk/plu-69aee8a1acb7eb0bb68df641.m3u8
+#EXTINF:-1 tvg-id="PlutoTVRetroCrimeDrama.us" tvg-name="Pluto TV Retro Crime Drama" tvg-logo="" tvg-chno="743" group-title="Crime",Pluto TV Retro Crime Drama
+https://jmp2.uk/plu-630f1e6073bd1800082107f0.m3u8
+#EXTINF:-1 tvg-id="PlutoTVSeriesdeCrimen.us" tvg-name="Pluto TV Series de Crimen" tvg-logo="" tvg-chno="744" group-title="Crime",Pluto TV Series de Crimen
+https://jmp2.uk/plu-655f62ff954b020008c91ec6.m3u8
 #EXTINF:-1 tvg-id="PlutoTVTrueCrime.us" tvg-name="Pluto TV True Crime" tvg-logo="https://images.pluto.tv/channels/62e9289f8d467f0007fbc701/colorLogoPNG.png" tvg-chno="745" group-title="Crime",Pluto TV True Crime
 https://service-stitcher.clusters.pluto.tv/stitch/hls/channel/5812be1c249444e05d09cc50/master.m3u8?appName=web&appVersion=8.0.0&deviceType=web&deviceMake=Chrome&deviceModel=Chrome&deviceVersion=131.0&sid=12345678-1234-1234-1234-123456789012&deviceId=12345678-1234-1234-1234-123456789012&serverSideAds=true&deviceDNT=false
 #EXTINF:-1 tvg-id="ReelzFamousInfamous.us" tvg-name="Reelz Famous & Infamous" tvg-logo="https://i.imgur.com/czrTtNK.png" tvg-chno="746" group-title="Crime",Reelz Famous & Infamous

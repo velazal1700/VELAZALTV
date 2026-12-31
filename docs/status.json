@@ -1,26 +1,26 @@
 {
   "service": "VELAZALTV",
-  "updated": "2026-12-31T21:12:24.092771+00:00",
+  "updated": "2026-12-31T21:17:28.791747+00:00",
   "discovered": 1713,
   "authorized": 1713,
-  "working": 1128,
-  "offline": 585,
-  "crime": 42,
-  "ae_branded": 6,
+  "working": 1310,
+  "offline": 403,
+  "crime": 53,
+  "ae_branded": 7,
   "by_category": {
-    "Crime": 42,
+    "Crime": 53,
     "News": 72,
-    "Sports": 69,
-    "Movies": 78,
-    "Entertainment": 693,
-    "Kids": 69,
-    "Documentary": 58,
-    "Spanish": 47
+    "Sports": 80,
+    "Movies": 86,
+    "Entertainment": 821,
+    "Kids": 74,
+    "Documentary": 73,
+    "Spanish": 51
   },
-  "epg_coverage_pct": 41.1,
+  "epg_coverage_pct": 35.4,
   "epg_programmes": 15909,
   "epg_days_ahead": 7.0,
-  "last_validation": "2026-12-31T21:07:14Z",
+  "last_validation": "2026-12-31T21:17:28Z",
   "last_epg_refresh": "2026-12-31T21:09:56.021233+00:00",
   "recent_failures": [
     {
@@ -34,54 +34,54 @@
       "reason": "segment-HTTPError"
     },
     {
-      "name": "3ABN English",
-      "group": "Entertainment",
-      "reason": "variant-HTTPError"
-    },
-    {
-      "name": "3ABN International",
-      "group": "Entertainment",
-      "reason": "variant-HTTPError"
-    },
-    {
-      "name": "3ABN Kids",
-      "group": "Kids",
-      "reason": "variant-HTTPError"
-    },
-    {
-      "name": "3ABN Latino",
-      "group": "Spanish",
-      "reason": "variant-HTTPError"
-    },
-    {
-      "name": "3ABN Praise Him Music Network",
-      "group": "Entertainment",
-      "reason": "variant-HTTPError"
-    },
-    {
-      "name": "3ABN Proclaim! Network",
-      "group": "Entertainment",
-      "reason": "variant-HTTPError"
-    },
-    {
       "name": "3TV",
       "group": "Entertainment",
       "reason": "ffprobe-no-streams"
     },
     {
-      "name": "5 Cops",
-      "group": "Crime",
-      "reason": "http-403"
-    },
-    {
-      "name": "60 Days In by A&E",
-      "group": "Crime",
-      "reason": "http-403"
-    },
-    {
       "name": "AMGA TV",
       "group": "Entertainment",
       "reason": "http-503"
+    },
+    {
+      "name": "ARTN TV",
+      "group": "Entertainment",
+      "reason": "http-403"
+    },
+    {
+      "name": "ATL 26",
+      "group": "Entertainment",
+      "reason": "fetch-URLError"
+    },
+    {
+      "name": "ATXN1",
+      "group": "Entertainment",
+      "reason": "fetch-URLError"
+    },
+    {
+      "name": "ATXN2",
+      "group": "Entertainment",
+      "reason": "fetch-URLError"
+    },
+    {
+      "name": "ATXN3",
+      "group": "Entertainment",
+      "reason": "fetch-URLError"
+    },
+    {
+      "name": "AXN White",
+      "group": "Entertainment",
+      "reason": "ffprobe-no-streams+http-429"
+    },
+    {
+      "name": "AXS TV",
+      "group": "Entertainment",
+      "reason": "http-404"
+    },
+    {
+      "name": "Access 19",
+      "group": "Entertainment",
+      "reason": "http-403"
     }
   ],
   "recently_verified": [

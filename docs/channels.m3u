@@ -1,6 +1,10 @@
 #EXTM3U url-tvg="https://velazal1700.github.io/VELAZALTV/epg.xml" x-tvg-url="https://velazal1700.github.io/VELAZALTV/epg.xml"
 #EXTINF:-1 tvg-id="48Hours.us" tvg-name="48 Hours" tvg-logo="https://images.pluto.tv/channels/6176f39e709f160007ec61c3/colorLogoPNG.png" tvg-chno="701" group-title="Crime",48 Hours
 https://service-stitcher.clusters.pluto.tv/stitch/hls/channel/6176f39e709f160007ec61c3/master.m3u8?appName=web&appVersion=8.0.0&deviceType=web&deviceMake=Chrome&deviceModel=Chrome&deviceVersion=131.0&sid=12345678-1234-1234-1234-123456789012&deviceId=12345678-1234-1234-1234-123456789012&serverSideAds=true&deviceDNT=false
+#EXTINF:-1 tvg-id="5Cops.us" tvg-name="5 Cops" tvg-logo="" tvg-chno="702" group-title="Crime",5 Cops
+https://jmp2.uk/plu-5d2c571faeb3e2738ae27933.m3u8
+#EXTINF:-1 tvg-id="60DaysInbyAE.us" tvg-name="60 Days In by A&E" tvg-logo="https://upload.wikimedia.org/wikipedia/en/thumb/b/b0/60_Days_In_Title_Image.jpg/250px-60_Days_In_Title_Image.jpg" tvg-chno="703" group-title="Crime",60 Days In by A&E
+https://jmp2.uk/stvp-USBD42000073E
 #EXTINF:-1 tvg-id="pluto-aandes-live-pd-greatestshifts" tvg-name="A&E Live PD: Greatest Shifts" tvg-logo="https://images.pluto.tv/channels/6aab1ec6f2eaa8924745678e/tile.jpg?fill=blur&fit=fill&fm=jpg&h=150&q=75&w=600" tvg-chno="704" group-title="Crime",A&E Live PD: Greatest Shifts
 https://service-stitcher.clusters.pluto.tv/stitch/hls/channel/6aab1ec6f2eaa8924745678e/master.m3u8?appName=web&appVersion=8.0.0&deviceType=web&deviceMake=Chrome&deviceModel=Chrome&deviceVersion=131.0&sid=12345678-1234-1234-1234-123456789012&deviceId=12345678-1234-1234-1234-123456789012&serverSideAds=true&deviceDNT=false
 #EXTINF:-1 tvg-id="pluto-aandes-alaska-state-troopers" tvg-name="A&E’s Alaska State Troopers" tvg-logo="https://images.pluto.tv/channels/6aab1ea02cfd341eb5036c5a/tile.jpg?fill=blur&fit=fill&fm=jpg&h=150&q=75&w=600" tvg-chno="705" group-title="Crime",A&E’s Alaska State Troopers
@@ -21,6 +25,8 @@ https://service-stitcher.clusters.pluto.tv/stitch/hls/channel/6000a5a9e767980007
 https://service-stitcher.clusters.pluto.tv/stitch/hls/channel/6ad79f775db95e3dac2ae44c/master.m3u8?appName=web&appVersion=8.0.0&deviceType=web&deviceMake=Chrome&deviceModel=Chrome&deviceVersion=131.0&sid=12345678-1234-1234-1234-123456789012&deviceId=12345678-1234-1234-1234-123456789012&serverSideAds=true&deviceDNT=false
 #EXTINF:-1 tvg-id="pluto-crimen" tvg-name="Crimen" tvg-logo="https://images.pluto.tv/channels/6732499ce40c4a0008bb9894/tile.jpg?fill=blur&fit=fill&fm=jpg&h=150&q=75&w=600" tvg-chno="713" group-title="Crime",Crimen
 https://service-stitcher.clusters.pluto.tv/stitch/hls/channel/6732499ce40c4a0008bb9894/master.m3u8?appName=web&appVersion=8.0.0&deviceType=web&deviceMake=Chrome&deviceModel=Chrome&deviceVersion=131.0&sid=12345678-1234-1234-1234-123456789012&deviceId=12345678-1234-1234-1234-123456789012&serverSideAds=true&deviceDNT=false
+#EXTINF:-1 tvg-id="CrimenesImperfectos.us" tvg-name="Crimenes Imperfectos" tvg-logo="https://i.imgur.com/kzUrWR5.png" tvg-chno="714" group-title="Crime",Crimenes Imperfectos
+https://jmp2.uk/plu-5e94cd036cc69d0007e8a1ba.m3u8
 #EXTINF:-1 tvg-id="pluto-criminal-minds" tvg-name="Criminal Minds" tvg-logo="https://images.pluto.tv/channels/65653817c917a5000844bc30/tile.jpg?fill=blur&fit=fill&fm=jpg&h=150&q=75&w=600" tvg-chno="715" group-title="Crime",Criminal Minds
 https://service-stitcher.clusters.pluto.tv/stitch/hls/channel/65653817c917a5000844bc30/master.m3u8?appName=web&appVersion=8.0.0&deviceType=web&deviceMake=Chrome&deviceModel=Chrome&deviceVersion=131.0&sid=12345678-1234-1234-1234-123456789012&deviceId=12345678-1234-1234-1234-123456789012&serverSideAds=true&deviceDNT=false
 #EXTINF:-1 tvg-id="CSI.us" tvg-name="CSI" tvg-logo="https://i.imgur.com/xLLNEfA.png" tvg-chno="716" group-title="Crime",CSI
@@ -55,14 +61,30 @@ https://service-stitcher.clusters.pluto.tv/stitch/hls/channel/5cbf6a868a1bce4a3d
 https://service-stitcher.clusters.pluto.tv/stitch/hls/channel/6532e6a9bdf3cf000887ab29/master.m3u8?appName=web&appVersion=8.0.0&deviceType=web&deviceMake=Chrome&deviceModel=Chrome&deviceVersion=131.0&sid=12345678-1234-1234-1234-123456789012&deviceId=12345678-1234-1234-1234-123456789012&serverSideAds=true&deviceDNT=false
 #EXTINF:-1 tvg-id="pluto-murder-she-wrote" tvg-name="Murder, She Wrote" tvg-logo="https://images.pluto.tv/channels/6549337183595c000815ad05/tile.jpg?fill=blur&fit=fill&fm=jpg&h=150&q=75&w=600" tvg-chno="732" group-title="Crime",Murder, She Wrote
 https://service-stitcher.clusters.pluto.tv/stitch/hls/channel/6549337183595c000815ad05/master.m3u8?appName=web&appVersion=8.0.0&deviceType=web&deviceMake=Chrome&deviceModel=Chrome&deviceVersion=131.0&sid=12345678-1234-1234-1234-123456789012&deviceId=12345678-1234-1234-1234-123456789012&serverSideAds=true&deviceDNT=false
+#EXTINF:-1 tvg-id="NCIS.us" tvg-name="NCIS" tvg-logo="" tvg-chno="733" group-title="Crime",NCIS
+https://jmp2.uk/plu-63eb9fdda995710008991c54.m3u8
+#EXTINF:-1 tvg-id="NCISLosAngeles.us" tvg-name="NCIS: Los Angeles" tvg-logo="" tvg-chno="734" group-title="Crime",NCIS: Los Angeles
+https://jmp2.uk/plu-66a106c8a79dea0008aa5ef3.m3u8
 #EXTINF:-1 tvg-id="OnPatrolLive.us" tvg-name="On Patrol: Live" tvg-logo="https://i.imgur.com/OAThfQx.png" tvg-chno="735" group-title="Crime",On Patrol: Live
 https://linear-1287.frequency.stream/mt/vizio/1287/hls/master/playlist.m3u8
 #EXTINF:-1 tvg-id="pluto-oxygen-true-crime-archives" tvg-name="Oxygen True Crime Archives" tvg-logo="https://images.pluto.tv/channels/654930a8346f420008d3b0b8/tile.jpg?fill=blur&fit=fill&fm=jpg&h=150&q=75&w=600" tvg-chno="736" group-title="Crime",Oxygen True Crime Archives
 https://service-stitcher.clusters.pluto.tv/stitch/hls/channel/654930a8346f420008d3b0b8/master.m3u8?appName=web&appVersion=8.0.0&deviceType=web&deviceMake=Chrome&deviceModel=Chrome&deviceVersion=131.0&sid=12345678-1234-1234-1234-123456789012&deviceId=12345678-1234-1234-1234-123456789012&serverSideAds=true&deviceDNT=false
+#EXTINF:-1 tvg-id="PlutoTVCineCrime.us" tvg-name="Pluto TV Cine Crime" tvg-logo="" tvg-chno="737" group-title="Crime",Pluto TV Cine Crime
+https://jmp2.uk/plu-6479ff764f5ba5000878dfe2.m3u8
+#EXTINF:-1 tvg-id="PlutoTVCineCrimen.us" tvg-name="Pluto TV Cine Crimen" tvg-logo="" tvg-chno="738" group-title="Crime",Pluto TV Cine Crimen
+https://jmp2.uk/plu-624af40c004f8000079b784d.m3u8
 #EXTINF:-1 tvg-id="PlutoTVCrimeDrama.us" tvg-name="Pluto TV Crime Drama" tvg-logo="https://images.pluto.tv/channels/62e92708a7ce600007b2676a/colorLogoPNG.png" tvg-chno="739" group-title="Crime",Pluto TV Crime Drama
 https://service-stitcher.clusters.pluto.tv/stitch/hls/channel/5f31fd1b4c510e00071c3103/master.m3u8?appName=web&appVersion=8.0.0&deviceType=web&deviceMake=Chrome&deviceModel=Chrome&deviceVersion=131.0&sid=12345678-1234-1234-1234-123456789012&deviceId=12345678-1234-1234-1234-123456789012&serverSideAds=true&deviceDNT=false
 #EXTINF:-1 tvg-id="PlutoTVCrimeMovies.us" tvg-name="Pluto TV Crime Movies" tvg-logo="https://i.imgur.com/SJcqknt.png" tvg-chno="740" group-title="Crime",Pluto TV Crime Movies
 https://service-stitcher.clusters.pluto.tv/stitch/hls/channel/5f4d8594eb979c0007706de7/master.m3u8?appName=web&appVersion=8.0.0&deviceType=web&deviceMake=Chrome&deviceModel=Chrome&deviceVersion=131.0&sid=12345678-1234-1234-1234-123456789012&deviceId=12345678-1234-1234-1234-123456789012&serverSideAds=true&deviceDNT=false
+#EXTINF:-1 tvg-id="PlutoTVLosnuevosdetectives.us" tvg-name="Pluto TV Los nuevos detectives" tvg-logo="https://i.imgur.com/Iru8tqj.png" tvg-chno="741" group-title="Crime",Pluto TV Los nuevos detectives
+https://jmp2.uk/plu-5f1acba0d1f6340007db8843.m3u8
+#EXTINF:-1 tvg-id="PlutoTVRetroCrimeAction.us" tvg-name="Pluto TV Retro Crime Action" tvg-logo="" tvg-chno="742" group-title="Crime",Pluto TV Retro Crime Action
+https://jmp2.uk/plu-69aee8a1acb7eb0bb68df641.m3u8
+#EXTINF:-1 tvg-id="PlutoTVRetroCrimeDrama.us" tvg-name="Pluto TV Retro Crime Drama" tvg-logo="" tvg-chno="743" group-title="Crime",Pluto TV Retro Crime Drama
+https://jmp2.uk/plu-630f1e6073bd1800082107f0.m3u8
+#EXTINF:-1 tvg-id="PlutoTVSeriesdeCrimen.us" tvg-name="Pluto TV Series de Crimen" tvg-logo="" tvg-chno="744" group-title="Crime",Pluto TV Series de Crimen
+https://jmp2.uk/plu-655f62ff954b020008c91ec6.m3u8
 #EXTINF:-1 tvg-id="PlutoTVTrueCrime.us" tvg-name="Pluto TV True Crime" tvg-logo="https://images.pluto.tv/channels/62e9289f8d467f0007fbc701/colorLogoPNG.png" tvg-chno="745" group-title="Crime",Pluto TV True Crime
 https://service-stitcher.clusters.pluto.tv/stitch/hls/channel/5812be1c249444e05d09cc50/master.m3u8?appName=web&appVersion=8.0.0&deviceType=web&deviceMake=Chrome&deviceModel=Chrome&deviceVersion=131.0&sid=12345678-1234-1234-1234-123456789012&deviceId=12345678-1234-1234-1234-123456789012&serverSideAds=true&deviceDNT=false
 #EXTINF:-1 tvg-id="ReelzFamousInfamous.us" tvg-name="Reelz Famous & Infamous" tvg-logo="https://i.imgur.com/czrTtNK.png" tvg-chno="746" group-title="Crime",Reelz Famous & Infamous
@@ -176,7 +198,7 @@ https://tv.iraniancongress.com/stream/tv.m3u8
 #EXTINF:-1 tvg-id="NBCNewsNOW.us" tvg-name="NBC News NOW" tvg-logo="https://i.imgur.com/JZt2qh5.png" tvg-chno="157" group-title="News",NBC News NOW
 https://service-stitcher.clusters.pluto.tv/stitch/hls/channel/5df97894467dfa00091c873c/master.m3u8?appName=web&appVersion=8.0.0&deviceType=web&deviceMake=Chrome&deviceModel=Chrome&deviceVersion=131.0&sid=12345678-1234-1234-1234-123456789012&deviceId=12345678-1234-1234-1234-123456789012&serverSideAds=true&deviceDNT=false
 #EXTINF:-1 tvg-id="NewsoftheWorld.us" tvg-name="News of the World" tvg-logo="https://i.imgur.com/MfyRQCs.png" tvg-chno="158" group-title="News",News of the World
-https://live.nowtelly.com/now_usa/live_usa/playlist.m3u8
+https://live.nowtelly.com/now_arabic/live/playlist.m3u8
 #EXTINF:-1 tvg-id="News12NewYork.us" tvg-name="News12 New York" tvg-logo="https://i.imgur.com/Ez7qAZP.png" tvg-chno="165" group-title="News",News12 New York
 https://cda7bae2.wurl.com/master/f36d25e7e52f1ba8d7e56eb859c636563214f541/Vml6aW9fTmV3czEyTmV3WW9ya19ITFM/playlist.m3u8
 #EXTINF:-1 tvg-id="News12PlusLongIsland.us" tvg-name="News12+ Long Island" tvg-logo="https://i.ibb.co/p6FPNcCk/news12plus-LI.jpg" tvg-chno="169" group-title="News",News12+ Long Island
@@ -196,7 +218,7 @@ https://service-stitcher.clusters.pluto.tv/stitch/hls/channel/5e7cf6c7b156d50007
 #EXTINF:-1 tvg-id="OneAmericaNewsNetwork.us" tvg-name="One America News Network" tvg-logo="https://upload.wikimedia.org/wikipedia/en/thumb/8/84/One_America_News_Network_logo.svg/960px-One_America_News_Network_logo.svg.png" tvg-chno="179" group-title="News",One America News Network
 https://a-cdn.klowdtv.com/live1/oan_720p/playlist.m3u8
 #EXTINF:-1 tvg-id="PayvandTV.us" tvg-name="Payvand TV" tvg-logo="https://i.imgur.com/A4gqEmG.png" tvg-chno="180" group-title="News",Payvand TV
-https://bozztv.com/cus01/ucur1/Payvand/index.m3u8
+https://tgn.bozztv.com/cus01/ucur1/Payvand/index.m3u8
 #EXTINF:-1 tvg-id="RealAmericasVoice.us" tvg-name="Real America's Voice" tvg-logo="https://i.imgur.com/C4w0eYC.png" tvg-chno="182" group-title="News",Real America's Voice
 https://2-fss-2.streamhoster.com/pl_118/206858-4404454-1/playlist.m3u8
 #EXTINF:-1 tvg-id="ReutersTV.us" tvg-name="Reuters TV" tvg-logo="https://i.imgur.com/6eQ2nCJ.png" tvg-chno="183" group-title="News",Reuters TV
@@ -309,6 +331,14 @@ https://service-stitcher.clusters.pluto.tv/stitch/hls/channel/5de94dacb394a30009
 https://amg27547-amg27547c1-amgplt0022.playout.now3.amagi.tv/playlist.m3u8
 #EXTINF:-1 tvg-id="PlutoTVCompetition.us" tvg-name="Pluto TV Competition" tvg-logo="https://images.pluto.tv/channels/603fde9026ecbf0007752c2c/colorLogoPNG.png" tvg-chno="245" group-title="Sports",Pluto TV Competition
 https://service-stitcher.clusters.pluto.tv/stitch/hls/channel/603fde9026ecbf0007752c2c/master.m3u8?appName=web&appVersion=8.0.0&deviceType=web&deviceMake=Chrome&deviceModel=Chrome&deviceVersion=131.0&sid=12345678-1234-1234-1234-123456789012&deviceId=12345678-1234-1234-1234-123456789012&serverSideAds=true&deviceDNT=false
+#EXTINF:-1 tvg-id="PlutoTVDeportes.us" tvg-name="Pluto TV Deportes" tvg-logo="" tvg-chno="246" group-title="Sports",Pluto TV Deportes
+https://jmp2.uk/plu-5dcde07af1c85b0009b18651.m3u8
+#EXTINF:-1 tvg-id="PlutoTVESports.us" tvg-name="Pluto TV E-Sports" tvg-logo="" tvg-chno="247" group-title="Sports",Pluto TV E-Sports
+https://jmp2.uk/plu-5ff3934600d4c7000733ff49.m3u8
+#EXTINF:-1 tvg-id="PlutoTVEsportes.us" tvg-name="Pluto TV Esportes" tvg-logo="" tvg-chno="248" group-title="Sports",Pluto TV Esportes
+https://jmp2.uk/plu-5f32d2db0af67400077f29c4.m3u8
+#EXTINF:-1 tvg-id="PlutoTVSnooker900.us" tvg-name="Pluto TV Snooker 900" tvg-logo="" tvg-chno="249" group-title="Sports",Pluto TV Snooker 900
+https://jmp2.uk/plu-639b4f75d3d35c0007d37b30.m3u8
 #EXTINF:-1 tvg-id="PokerGo.us" tvg-name="PokerGo" tvg-logo="https://i.imgur.com/1603HED.png" tvg-chno="250" group-title="Sports",PokerGo
 https://service-stitcher.clusters.pluto.tv/stitch/hls/channel/5fc54366b04b2300072e31af/master.m3u8?appName=web&appVersion=8.0.0&deviceType=web&deviceMake=Chrome&deviceModel=Chrome&deviceVersion=131.0&sid=12345678-1234-1234-1234-123456789012&deviceId=12345678-1234-1234-1234-123456789012&serverSideAds=true&deviceDNT=false
 #EXTINF:-1 tvg-id="pluto-powernation-ptv1" tvg-name="POWERNATION" tvg-logo="https://images.pluto.tv/channels/63b48016d9dd51000828fa37/tile.jpg?fill=blur&fit=fill&fm=jpg&h=150&q=75&w=600" tvg-chno="251" group-title="Sports",POWERNATION
@@ -342,7 +372,7 @@ https://service-stitcher.clusters.pluto.tv/stitch/hls/channel/683df56f5195c2a60a
 #EXTINF:-1 tvg-id="TennisChannel.us" tvg-name="Tennis Channel" tvg-logo="https://i.imgur.com/tsljAnY.png" tvg-chno="265" group-title="Sports",Tennis Channel
 https://tennischannelintl-rakuten.amagi.tv/playlist.m3u8
 #EXTINF:-1 tvg-id="TennisChannel2.us" tvg-name="Tennis Channel 2" tvg-logo="https://image-resizer-cloud-cdn.api.cms.amdvids.com/image/7382296F-97F6-4450-B77B-8FE331FC04F6/3-1x1.png" tvg-chno="266" group-title="Sports",Tennis Channel 2
-https://amg01444-tennischannel-amg01444c2-vizio-us-2327.playouts.now.amagi.tv/playlist.m3u8
+https://mumbai-edge.smartplaytv.in/Tennis2/index.m3u8
 #EXTINF:-1 tvg-id="pluto-tennischannel-2" tvg-name="TennisChannel 2" tvg-logo="https://images.pluto.tv/channels/681109b688b9d85d0938c6ba/tile.jpg?fill=blur&fit=fill&fm=jpg&h=150&q=75&w=600" tvg-chno="267" group-title="Sports",TennisChannel 2
 https://service-stitcher.clusters.pluto.tv/stitch/hls/channel/681109b688b9d85d0938c6ba/master.m3u8?appName=web&appVersion=8.0.0&deviceType=web&deviceMake=Chrome&deviceModel=Chrome&deviceVersion=131.0&sid=12345678-1234-1234-1234-123456789012&deviceId=12345678-1234-1234-1234-123456789012&serverSideAds=true&deviceDNT=false
 #EXTINF:-1 tvg-id="pluto-the-nba-channel" tvg-name="The NBA Channel" tvg-logo="https://images.pluto.tv/channels/6792c30abc03978b9b8bb832/tile.jpg?fill=blur&fit=fill&fm=jpg&h=150&q=75&w=600" tvg-chno="268" group-title="Sports",The NBA Channel
@@ -353,6 +383,20 @@ https://service-stitcher.clusters.pluto.tv/stitch/hls/channel/59b722526996084038
 https://service-stitcher.clusters.pluto.tv/stitch/hls/channel/64d160f53c785e0008df525e/master.m3u8?appName=web&appVersion=8.0.0&deviceType=web&deviceMake=Chrome&deviceModel=Chrome&deviceVersion=131.0&sid=12345678-1234-1234-1234-123456789012&deviceId=12345678-1234-1234-1234-123456789012&serverSideAds=true&deviceDNT=false
 #EXTINF:-1 tvg-id="TUDN.us" tvg-name="TUDN" tvg-logo="https://i.imgur.com/oT5CAvd.png" tvg-chno="271" group-title="Sports",TUDN
 https://streaming-live-fcdn.api.prd.univisionnow.com/tudn/tudn.isml/hls/tudn.m3u8
+#EXTINF:-1 tvg-id="TVSBowlingNetwork.us" tvg-name="TVS Bowling Network" tvg-logo="https://www.watchyour.tv/channels/logo/tvs-bowling-network.jpg" tvg-chno="272" group-title="Sports",TVS Bowling Network
+https://rpn.bozztv.com/gusa/gusa-tvsbowling/index.m3u8
+#EXTINF:-1 tvg-id="TVSBoxing.us" tvg-name="TVS Boxing" tvg-logo="https://i.imgur.com/30ZoF75.png" tvg-chno="273" group-title="Sports",TVS Boxing
+https://rpn.bozztv.com/gusa/gusa-tvsboxing/index.m3u8
+#EXTINF:-1 tvg-id="TVSClassicSports.us" tvg-name="TVS Classic Sports" tvg-logo="https://i.imgur.com/auR0Mi6.png" tvg-chno="274" group-title="Sports",TVS Classic Sports
+https://rpn.bozztv.com/gusa/gusa-tvs/index.m3u8
+#EXTINF:-1 tvg-id="TVSSports.us" tvg-name="TVS Sports" tvg-logo="https://i.imgur.com/Lwwq62E.png" tvg-chno="275" group-title="Sports",TVS Sports
+https://rpn.bozztv.com/gusa/gusa-tvssports/index.m3u8
+#EXTINF:-1 tvg-id="TVSSportsBureau.us" tvg-name="TVS Sports Bureau" tvg-logo="" tvg-chno="276" group-title="Sports",TVS Sports Bureau
+https://rpn.bozztv.com/gusa/gusa-tvssportsbureau/index.m3u8
+#EXTINF:-1 tvg-id="TVSTurbo.us" tvg-name="TVS Turbo" tvg-logo="https://i.imgur.com/7zYIbU1.png" tvg-chno="277" group-title="Sports",TVS Turbo
+https://rpn.bozztv.com/gusa/gusa-tvsturbo/index.m3u8
+#EXTINF:-1 tvg-id="TVSWomenSports.us" tvg-name="TVS Women Sports" tvg-logo="https://i.imgur.com/8hC4PfF.png" tvg-chno="278" group-title="Sports",TVS Women Sports
+https://rpn.bozztv.com/gusa/gusa-tvswsn/index.m3u8
 #EXTINF:-1 tvg-id="pluto-uefa-champions-league" tvg-name="UEFA Champions League" tvg-logo="https://images.pluto.tv/channels/65ea8b928145cb0008509426/tile.jpg?fill=blur&fit=fill&fm=jpg&h=150&q=75&w=600" tvg-chno="279" group-title="Sports",UEFA Champions League
 https://service-stitcher.clusters.pluto.tv/stitch/hls/channel/65ea8b928145cb0008509426/master.m3u8?appName=web&appVersion=8.0.0&deviceType=web&deviceMake=Chrome&deviceModel=Chrome&deviceVersion=131.0&sid=12345678-1234-1234-1234-123456789012&deviceId=12345678-1234-1234-1234-123456789012&serverSideAds=true&deviceDNT=false
 #EXTINF:-1 tvg-id="pluto-ufc" tvg-name="UFC" tvg-logo="https://images.pluto.tv/channels/677d9adfa9a51b0008497fa0/tile.jpg?fill=blur&fit=fill&fm=jpg&h=150&q=75&w=600" tvg-chno="280" group-title="Sports",UFC
@@ -381,6 +425,8 @@ https://service-stitcher.clusters.pluto.tv/stitch/hls/channel/5ca525b650be2571e3
 https://service-stitcher.clusters.pluto.tv/stitch/hls/channel/5f4d86f519358a00072b978e/master.m3u8?appName=web&appVersion=8.0.0&deviceType=web&deviceMake=Chrome&deviceModel=Chrome&deviceVersion=131.0&sid=12345678-1234-1234-1234-123456789012&deviceId=12345678-1234-1234-1234-123456789012&serverSideAds=true&deviceDNT=false
 #EXTINF:-1 tvg-id="ABNBibleMoviesChannel.us" tvg-name="ABN Bible Movies Channel" tvg-logo="https://i.imgur.com/NCqZdaL.png" tvg-chno="308" group-title="Movies",ABN Bible Movies Channel
 https://mediaserver.abnvideos.com/streams/abnbiblemovies.m3u8
+#EXTINF:-1 tvg-id="AdrenalinaPuraTV.us" tvg-name="Adrenalina Pura TV" tvg-logo="https://i.imgur.com/Pvid2iH.png" tvg-chno="309" group-title="Movies",Adrenalina Pura TV
+https://jmp2.uk/plu-61b793ccf571b80007b7a610.m3u8
 #EXTINF:-1 tvg-id="AMCThrillers.us" tvg-name="AMC Thrillers" tvg-logo="https://i.imgur.com/EVD0aIt.png" tvg-chno="310" group-title="Movies",AMC Thrillers
 https://amc-rushbyamc-1-us.vizio.wurl.tv/playlist.m3u8
 #EXTINF:-1 tvg-id="ARTFLIXMovieClassics.us" tvg-name="ARTFLIX Movie Classics" tvg-logo="https://i.imgur.com/5pOZQB4.png" tvg-chno="312" group-title="Movies",ARTFLIX Movie Classics
@@ -411,6 +457,8 @@ https://a-cdn.klowdtv.com/live1/cine_720p/playlist.m3u8
 https://service-stitcher.clusters.pluto.tv/stitch/hls/channel/5d8d180092e97a5e107638d3/master.m3u8?appName=web&appVersion=8.0.0&deviceType=web&deviceMake=Chrome&deviceModel=Chrome&deviceVersion=131.0&sid=12345678-1234-1234-1234-123456789012&deviceId=12345678-1234-1234-1234-123456789012&serverSideAds=true&deviceDNT=false
 #EXTINF:-1 tvg-id="Cinevault80s.us" tvg-name="Cinevault 80s" tvg-logo="https://i.imgur.com/xaCyyDd.png" tvg-chno="328" group-title="Movies",Cinevault 80s
 https://gsn-cinevault-80s-2-us.roku.wurl.tv/playlist.m3u8
+#EXTINF:-1 tvg-id="ClassicCinema.us" tvg-name="Classic Cinema" tvg-logo="https://i.imgur.com/FJoPnTb.png" tvg-chno="329" group-title="Movies",Classic Cinema
+https://rpn.bozztv.com/gusa/gusa-classiccinema/index.m3u8
 #EXTINF:-1 tvg-id="ClassicMovieWesterns.us" tvg-name="Classic Movie Westerns" tvg-logo="https://images.pluto.tv/channels/61f33318210549000806a530/colorLogoPNG.png" tvg-chno="330" group-title="Movies",Classic Movie Westerns
 https://service-stitcher.clusters.pluto.tv/stitch/hls/channel/61f33318210549000806a530/master.m3u8?appName=web&appVersion=8.0.0&deviceType=web&deviceMake=Chrome&deviceModel=Chrome&deviceVersion=131.0&sid=12345678-1234-1234-1234-123456789012&deviceId=12345678-1234-1234-1234-123456789012&serverSideAds=true&deviceDNT=false
 #EXTINF:-1 tvg-id="ClassicMoviesChannel.us" tvg-name="Classic Movies Channel" tvg-logo="https://i.imgur.com/pQJxov2.png" tvg-chno="331" group-title="Movies",Classic Movies Channel
@@ -419,6 +467,8 @@ https://service-stitcher.clusters.pluto.tv/stitch/hls/channel/561c5b0dada51f8004
 https://dqi7ayt2o24fn.cloudfront.net/playlist.m3u8
 #EXTINF:-1 tvg-id="EbonyTVbyLionsgate.us" tvg-name="Ebony TV by Lionsgate" tvg-logo="https://provider-static.plex.tv/epg/cms/production/234d5377-ab07-41bf-acd6-34c17c1c051a/EbonyTV_Plex_Logo_Light_1500x1000.png" tvg-chno="333" group-title="Movies",Ebony TV by Lionsgate
 https://pb-6csswagmy4nat.akamaized.net/Ebony_TV_by_Lionsgate.m3u8
+#EXTINF:-1 tvg-id="EBSCinema.us" tvg-name="EBS Cinema" tvg-logo="https://i.imgur.com/fewPTFE.png" tvg-chno="334" group-title="Movies",EBS Cinema
+https://rpn.bozztv.com/ebstv/ebscinema/index.m3u8
 #EXTINF:-1 tvg-id="pluto-el-rey-rebel" tvg-name="El Rey Rebel" tvg-logo="https://images.pluto.tv/channels/691d1200c2185a44642f5e7c/tile.jpg?fill=blur&fit=fill&fm=jpg&h=150&q=75&w=600" tvg-chno="335" group-title="Movies",El Rey Rebel
 https://service-stitcher.clusters.pluto.tv/stitch/hls/channel/691d1200c2185a44642f5e7c/master.m3u8?appName=web&appVersion=8.0.0&deviceType=web&deviceMake=Chrome&deviceModel=Chrome&deviceVersion=131.0&sid=12345678-1234-1234-1234-123456789012&deviceId=12345678-1234-1234-1234-123456789012&serverSideAds=true&deviceDNT=false
 #EXTINF:-1 tvg-id="FlicksofFury.us" tvg-name="Flicks of Fury" tvg-logo="https://i.imgur.com/rtL5L81.png" tvg-chno="338" group-title="Movies",Flicks of Fury
@@ -428,7 +478,7 @@ https://stream-us-east-1.getpublica.com/playlist.m3u8?network_id=2229
 #EXTINF:-1 tvg-id="GravitasMovies.us" tvg-name="Gravitas Movies" tvg-logo="https://i.imgur.com/H2hD4vT.png" tvg-chno="341" group-title="Movies",Gravitas Movies
 https://d6dg3ebeih71x.cloudfront.net/Gravitas_Movies.m3u8
 #EXTINF:-1 tvg-id="HallmarkMoviesMore.us" tvg-name="Hallmark Movies & More" tvg-logo="https://provider-static.plex.tv/epg/cms/production/29af70d1-d3ba-4a16-bc4d-bd99e7e7def4/hallmark-movies-and-more_color.png" tvg-chno="342" group-title="Movies",Hallmark Movies & More
-https://dbrb49pjoymg4.cloudfront.net/v1/master/3fec3e5cac39a52b2132f9c66c83dae043dc17d4/prod_default_xumo-ams-aws/master.m3u8?ads.xumo_channelId=99991709
+https://pb-clwlfvkqpn19r.akamaized.net/Hallmark_Movies_&_More.m3u8
 #EXTINF:-1 tvg-id="MadeInHollywood.us" tvg-name="Made In Hollywood" tvg-logo="https://i.imgur.com/p16HNIM.png" tvg-chno="345" group-title="Movies",Made In Hollywood
 https://connection3-ent-nz.samsung.wurl.tv/playlist.m3u8
 #EXTINF:-1 tvg-id="MaverickBlackCinema.us" tvg-name="Maverick Black Cinema" tvg-logo="https://images.fubo.tv/station_logos/maverick_black_cinema_c.png" tvg-chno="347" group-title="Movies",Maverick Black Cinema
@@ -451,6 +501,8 @@ https://amg00353-lionsgatestudio-moviesphere-xumo-zh5u0.amagi.tv/playlist.m3u8
 https://service-stitcher.clusters.pluto.tv/stitch/hls/channel/645e7828e1979c00087b75b4/master.m3u8?appName=web&appVersion=8.0.0&deviceType=web&deviceMake=Chrome&deviceModel=Chrome&deviceVersion=131.0&sid=12345678-1234-1234-1234-123456789012&deviceId=12345678-1234-1234-1234-123456789012&serverSideAds=true&deviceDNT=false
 #EXTINF:-1 tvg-id="MyTimeMovieNetworkEast.us" tvg-name="MyTime Movie Network East" tvg-logo="https://i.imgur.com/HYgxPVQ.png" tvg-chno="359" group-title="Movies",MyTime Movie Network East
 https://appletree-mytimeau-samsung.amagi.tv/playlist.m3u8
+#EXTINF:-1 tvg-id="NEWKMOVIES.us" tvg-name="NEW K.MOVIES" tvg-logo="https://i.imgur.com/wCgirjc.png" tvg-chno="360" group-title="Movies",NEW K.MOVIES
+https://ads.its-newid.net/api/manifest.m3u8?ads.service_id=GB1700007PK&channel_id=newid_343&tp=samsung_tvplus
 #EXTINF:-1 tvg-id="NOST.us" tvg-name="NOST" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/5/59/NOST-1080x1080.jpg/250px-NOST-1080x1080.jpg" tvg-chno="361" group-title="Movies",NOST
 https://a-cdn.klowdtv.com/live2/nost_720p/playlist.m3u8
 #EXTINF:-1 tvg-id="OuterSphere.us" tvg-name="OuterSphere" tvg-logo="https://provider-static.plex.tv/epg/cms/production/f162df8b-6532-43fe-9202-83a658090651/OuterSphere_1500x1000_Logo_Dark_-_Chris_Connors__1_.png" tvg-chno="362" group-title="Movies",OuterSphere
@@ -495,6 +547,8 @@ https://service-stitcher.clusters.pluto.tv/stitch/hls/channel/5b4e94282d4ec87bdc
 https://amg01884-gac-amg01884c1-vizio-us-5495.playouts.now.amagi.tv/playlist.m3u8
 #EXTINF:-1 tvg-id="Rawhide.us" tvg-name="Rawhide" tvg-logo="https://images.pluto.tv/channels/65660223635c3c00086c2578/colorLogoPNG.png" tvg-chno="410" group-title="Movies",Rawhide
 https://service-stitcher.clusters.pluto.tv/stitch/hls/channel/634f307c7a068e00072c9982/master.m3u8?appName=web&appVersion=8.0.0&deviceType=web&deviceMake=Chrome&deviceModel=Chrome&deviceVersion=131.0&sid=12345678-1234-1234-1234-123456789012&deviceId=12345678-1234-1234-1234-123456789012&serverSideAds=true&deviceDNT=false
+#EXTINF:-1 tvg-id="RiahTV.us" tvg-name="Riah TV" tvg-logo="" tvg-chno="411" group-title="Movies",Riah TV
+https://tv.riahstudio.com/live.m3u8
 #EXTINF:-1 tvg-id="ScaresbyShudder.us" tvg-name="Scares by Shudder" tvg-logo="https://www.bgr.com/bgr/entertainment/freevee-added-5-spooky-new-live-channels-just-in-time-for-halloween/Scares-by-Shudder.jpg" tvg-chno="413" group-title="Movies",Scares by Shudder
 https://aka-live1050.delivery.roku.com/bf4fff9b-e81f-4dcb-baaf-71b75e091599/t2-origin/out/v1/live.m3u8
 #EXTINF:-1 tvg-id="SonyMovies.us" tvg-name="Sony Movies" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/9/9b/Sony_Movies_Logo.svg/500px-Sony_Movies_Logo.svg.png" tvg-chno="414" group-title="Movies",Sony Movies
@@ -515,12 +569,18 @@ https://service-stitcher.clusters.pluto.tv/stitch/hls/channel/664e640a0120f40008
 https://amg02042-amg02042c43-vizio-us-11531.playouts.now.amagi.tv/playlist.m3u8
 #EXTINF:-1 tvg-id="TVLandDrama.us" tvg-name="TV Land Drama" tvg-logo="https://i.imgur.com/y1rXIAS.png" tvg-chno="422" group-title="Movies",TV Land Drama
 https://service-stitcher.clusters.pluto.tv/stitch/hls/channel/612fea0e970e6f00083be56b/master.m3u8?appName=web&appVersion=8.0.0&deviceType=web&deviceMake=Chrome&deviceModel=Chrome&deviceVersion=131.0&sid=12345678-1234-1234-1234-123456789012&deviceId=12345678-1234-1234-1234-123456789012&serverSideAds=true&deviceDNT=false
+#EXTINF:-1 tvg-id="TVSDriveInMovie.us" tvg-name="TVS Drive In Movie" tvg-logo="https://i.imgur.com/OR9APjb.png" tvg-chno="423" group-title="Movies",TVS Drive In Movie
+https://rpn.bozztv.com/gusa/gusa-tvsdriveinmovie/index.m3u8
 #EXTINF:-1 tvg-id="WarnerChannel.us" tvg-name="Warner Channel" tvg-logo="" tvg-chno="426" group-title="Movies",Warner Channel
 https://tinyurl.com/COLwarnerchannel
 #EXTINF:-1 tvg-id="WarnerTVAsia.us" tvg-name="Warner TV Asia" tvg-logo="" tvg-chno="427" group-title="Movies",Warner TV Asia
 https://cdn4.skygo.mn/live/disk1/Warner/HLSv3-FTA/Warner.m3u8
 #EXTINF:-1 tvg-id="WatchitScream.us" tvg-name="Watch it Scream!" tvg-logo="https://i.imgur.com/bz3Caum.png" tvg-chno="428" group-title="Movies",Watch it Scream!
 https://stream-us-east-1.getpublica.com/playlist.m3u8?network_id=2246
+#EXTINF:-1 tvg-id="WhiplashCinema.us" tvg-name="Whiplash Cinema" tvg-logo="https://whiplash.cc/assets/img/channels/whiplashcinema.png" tvg-chno="429" group-title="Movies",Whiplash Cinema
+https://cdn.whiplash.cc/whiplash-cinema/index.m3u8
+#EXTINF:-1 tvg-id="WuTangCollection.us" tvg-name="Wu Tang Collection" tvg-logo="https://i.imgur.com/sz55sBl.png" tvg-chno="430" group-title="Movies",Wu Tang Collection
+https://dbrb49pjoymg4.cloudfront.net/10001/99991745/hls/master.m3u8?ads.xumo_channelId=99991745
 #EXTINF:-1 tvg-id="30ADarcizzleOffshore.us" tvg-name="30A Darcizzle Offshore" tvg-logo="https://i.imgur.com/Q4l2uao.png" tvg-chno="401" group-title="Entertainment",30A Darcizzle Offshore
 https://30a-tv.com/darcizzle.m3u8
 #EXTINF:-1 tvg-id="30AInvestmentPitch.us" tvg-name="30A Investment Pitch" tvg-logo="https://i.imgur.com/CKCtZo7.png" tvg-chno="402" group-title="Entertainment",30A Investment Pitch
@@ -539,6 +599,14 @@ https://30a-tv.com/feeds/masters/30atv.m3u8
 https://30a-tv.com/beachy.m3u8
 #EXTINF:-1 tvg-id="30AWeLoveCars.us" tvg-name="30A We Love Cars" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQxroqfE_hvEApKMQx03sSYXPeEh4ClaF5QSa8XfRwJW_So3vfSN0CjqzxN30H-qEBswqU&usqp=CAU" tvg-chno="409" group-title="Entertainment",30A We Love Cars
 https://30a-tv.com/feeds/vidaa/cars.m3u8
+#EXTINF:-1 tvg-id="3ABNEnglish.us" tvg-name="3ABN English" tvg-logo="https://i.imgur.com/16DMxP4.png" tvg-chno="410" group-title="Entertainment",3ABN English
+https://3abn.bozztv.com/3abn2/3abn_live/smil:3abn_live.smil/playlist.m3u8
+#EXTINF:-1 tvg-id="3ABNInternational.us" tvg-name="3ABN International" tvg-logo="" tvg-chno="411" group-title="Entertainment",3ABN International
+https://3abn.bozztv.com/3abn2/Int_live/smil:Int_live.smil/playlist.m3u8
+#EXTINF:-1 tvg-id="3ABNPraiseHimMusicNetwork.us" tvg-name="3ABN Praise Him Music Network" tvg-logo="https://i.imgur.com/iBcqT8L.png" tvg-chno="412" group-title="Entertainment",3ABN Praise Him Music Network
+https://3abn.bozztv.com/3abn1/PraiseHim/smil:PraiseHim.smil/playlist.m3u8
+#EXTINF:-1 tvg-id="3ABNProclaimNetwork.us" tvg-name="3ABN Proclaim! Network" tvg-logo="https://i.imgur.com/zUMUNhe.png" tvg-chno="413" group-title="Entertainment",3ABN Proclaim! Network
+https://3abn.bozztv.com/3abn2/Pro_live/smil:Pro_live.smil/playlist.m3u8
 #EXTINF:-1 tvg-id="ABC.us" tvg-name="ABC" tvg-logo="https://i.imgur.com/pvXZ8DX.png" tvg-chno="415" group-title="Entertainment",ABC
 https://amg01942-amg01942c6-stirr-us-10178.playouts.now.amagi.tv/playlist.m3u8
 #EXTINF:-1 tvg-id="ABHPTV.us" tvg-name="ABHP TV" tvg-logo="https://i.imgur.com/QznvBD7.png" tvg-chno="416" group-title="Entertainment",ABHP TV
@@ -629,6 +697,8 @@ https://ca1.buximedia.com/coa/alkalema/index.m3u8
 https://58cc65c534c67.streamlock.net/alkarmatv.com/alkarmaNA2.smil/playlist.m3u8
 #EXTINF:-1 tvg-id="AlkarmaTVMiddleEast.us" tvg-name="Alkarma TV Middle East" tvg-logo="https://i.imgur.com/6OmNw5A.png" tvg-chno="462" group-title="Entertainment",Alkarma TV Middle East
 https://58cc65c534c67.streamlock.net/alkarmatv.com/alkarmame1.smil/playlist.m3u8
+#EXTINF:-1 tvg-id="AlkarmaTVPraise.us" tvg-name="Alkarma TV Praise" tvg-logo="https://i.imgur.com/bJLKkou.png" tvg-chno="463" group-title="Entertainment",Alkarma TV Praise
+https://58cc65c534c67.streamlock.net/alkarmatv.com/alkarmapa.smil/playlist.m3u8
 #EXTINF:-1 tvg-id="AlkarmaTVTalmazaDiscipleship.us" tvg-name="Alkarma TV Talmaza Discipleship" tvg-logo="https://i.imgur.com/t2ZkRbr.png" tvg-chno="464" group-title="Entertainment",Alkarma TV Talmaza Discipleship
 https://58cc65c534c67.streamlock.net/alkarmatv.com/alkarmame2.smil/playlist.m3u8
 #EXTINF:-1 tvg-id="AlkarmaTVYouthEnglish.us" tvg-name="Alkarma TV Youth & English" tvg-logo="https://i.imgur.com/kpuO8m7.png" tvg-chno="465" group-title="Entertainment",Alkarma TV Youth & English
@@ -667,12 +737,18 @@ https://tdameritrade-vizio.amagi.tv/playlist.m3u8
 https://dlttx48mxf9m3.cloudfront.net/vod_clients/amp/live/ch1/video.m3u8
 #EXTINF:-1 tvg-id="AMP2.us" tvg-name="AMP 2" tvg-logo="https://i.imgur.com/nfur3FR.png" tvg-chno="483" group-title="Entertainment",AMP 2
 https://dlttx48mxf9m3.cloudfront.net/vod_clients/amp/live/ch2/video.m3u8
+#EXTINF:-1 tvg-id="Anaylos7.us" tvg-name="Ana y los 7" tvg-logo="" tvg-chno="484" group-title="Entertainment",Ana y los 7
+https://jmp2.uk/plu-5f1acce7f17797000718f9be.m3u8
 #EXTINF:-1 tvg-id="pluto-ancient-aliens" tvg-name="Ancient Aliens" tvg-logo="https://images.pluto.tv/channels/6887a8fd8e92b5e0a7244e88/tile.jpg?fill=blur&fit=fill&fm=jpg&h=150&q=75&w=600" tvg-chno="485" group-title="Entertainment",Ancient Aliens
 https://service-stitcher.clusters.pluto.tv/stitch/hls/channel/6887a8fd8e92b5e0a7244e88/master.m3u8?appName=web&appVersion=8.0.0&deviceType=web&deviceMake=Chrome&deviceModel=Chrome&deviceVersion=131.0&sid=12345678-1234-1234-1234-123456789012&deviceId=12345678-1234-1234-1234-123456789012&serverSideAds=true&deviceDNT=false
 #EXTINF:-1 tvg-id="Andromeda.us" tvg-name="Andromeda" tvg-logo="https://images.pluto.tv/channels/66c638726838ee00085ac20d/tile.jpg?fill=blur&fit=fill&fm=jpg&h=150&q=75&w=600" tvg-chno="486" group-title="Entertainment",Andromeda
 https://service-stitcher.clusters.pluto.tv/stitch/hls/channel/66c638726838ee00085ac20d/master.m3u8?appName=web&appVersion=8.0.0&deviceType=web&deviceMake=Chrome&deviceModel=Chrome&deviceVersion=131.0&sid=12345678-1234-1234-1234-123456789012&deviceId=12345678-1234-1234-1234-123456789012&serverSideAds=true&deviceDNT=false
+#EXTINF:-1 tvg-id="AngerManagementChannel.us" tvg-name="Anger Management Channel" tvg-logo="https://i.imgur.com/VXZgrNy.png" tvg-chno="487" group-title="Entertainment",Anger Management Channel
+https://jmp2.uk/plu-65cf8bdaa25d5e00081e1e5d.m3u8
 #EXTINF:-1 tvg-id="pluto-ani-monsters" tvg-name="Ani-Monsters" tvg-logo="https://images.pluto.tv/channels/6aaadf258cc64f2b2b7dbe3c/tile.jpg?fill=blur&fit=fill&fm=jpg&h=150&q=75&w=600" tvg-chno="488" group-title="Entertainment",Ani-Monsters
 https://service-stitcher.clusters.pluto.tv/stitch/hls/channel/6aaadf258cc64f2b2b7dbe3c/master.m3u8?appName=web&appVersion=8.0.0&deviceType=web&deviceMake=Chrome&deviceModel=Chrome&deviceVersion=131.0&sid=12345678-1234-1234-1234-123456789012&deviceId=12345678-1234-1234-1234-123456789012&serverSideAds=true&deviceDNT=false
+#EXTINF:-1 tvg-id="AnthonyBourdainPartsUnknown.us" tvg-name="Anthony Bourdain: Parts Unknown" tvg-logo="" tvg-chno="489" group-title="Entertainment",Anthony Bourdain: Parts Unknown
+https://jmp2.uk/plu-69173ce8abd4703b27f71d44.m3u8
 #EXTINF:-1 tvg-id="AntiquesRoadTrip.us" tvg-name="Antiques Road Trip" tvg-logo="https://i.imgur.com/kkm7VqV.png" tvg-chno="490" group-title="Entertainment",Antiques Road Trip
 https://service-stitcher.clusters.pluto.tv/stitch/hls/channel/615b8ec39e878900073f419a/master.m3u8?appName=web&appVersion=8.0.0&deviceType=web&deviceMake=Chrome&deviceModel=Chrome&deviceVersion=131.0&sid=12345678-1234-1234-1234-123456789012&deviceId=12345678-1234-1234-1234-123456789012&serverSideAds=true&deviceDNT=false
 #EXTINF:-1 tvg-id="AntiquesRoadshowUK.us" tvg-name="Antiques Roadshow UK" tvg-logo="https://i.imgur.com/rKWLv48.png" tvg-chno="491" group-title="Entertainment",Antiques Roadshow UK
@@ -733,6 +809,12 @@ https://service-stitcher.clusters.pluto.tv/stitch/hls/channel/61326275b3c86a0007
 https://service-stitcher.clusters.pluto.tv/stitch/hls/channel/666b265722acab000885c6aa/master.m3u8?appName=web&appVersion=8.0.0&deviceType=web&deviceMake=Chrome&deviceModel=Chrome&deviceVersion=131.0&sid=12345678-1234-1234-1234-123456789012&deviceId=12345678-1234-1234-1234-123456789012&serverSideAds=true&deviceDNT=false
 #EXTINF:-1 tvg-id="pluto-bet-x-tyler-perry-drama" tvg-name="BET x Tyler Perry Drama" tvg-logo="https://images.pluto.tv/channels/666b38a5efa2a10008b15b3a/tile.jpg?fill=blur&fit=fill&fm=jpg&h=150&q=75&w=600" tvg-chno="532" group-title="Entertainment",BET x Tyler Perry Drama
 https://service-stitcher.clusters.pluto.tv/stitch/hls/channel/666b38a5efa2a10008b15b3a/master.m3u8?appName=web&appVersion=8.0.0&deviceType=web&deviceMake=Chrome&deviceModel=Chrome&deviceVersion=131.0&sid=12345678-1234-1234-1234-123456789012&deviceId=12345678-1234-1234-1234-123456789012&serverSideAds=true&deviceDNT=false
+#EXTINF:-1 tvg-id="BetterHealthTV.us" tvg-name="Better Health TV" tvg-logo="https://i.imgur.com/qnwJiji.png" tvg-chno="533" group-title="Entertainment",Better Health TV
+https://tgn.bozztv.com/betterlife/betterhealth/betterhealth/index.m3u8
+#EXTINF:-1 tvg-id="BetterLifeNatureChannel.us" tvg-name="Better Life Nature Channel" tvg-logo="https://i.imgur.com/D8Vuw6I.png" tvg-chno="534" group-title="Entertainment",Better Life Nature Channel
+https://tgn.bozztv.com/betterlife/betternature/betternature/index.m3u8
+#EXTINF:-1 tvg-id="BetterLifeTV.us" tvg-name="Better Life TV" tvg-logo="https://i.imgur.com/OWI7Y0l.png" tvg-chno="535" group-title="Entertainment",Better Life TV
+https://tgn.bozztv.com/betterlife/betterlife/betterlife/index.m3u8
 #EXTINF:-1 tvg-id="BeverlyHillbillies.us" tvg-name="Beverly Hillbillies" tvg-logo="https://i.imgur.com/OV9hT93.png" tvg-chno="536" group-title="Entertainment",Beverly Hillbillies
 https://service-stitcher.clusters.pluto.tv/stitch/hls/channel/5f7796e470510900070d4e3d/master.m3u8?appName=web&appVersion=8.0.0&deviceType=web&deviceMake=Chrome&deviceModel=Chrome&deviceVersion=131.0&sid=12345678-1234-1234-1234-123456789012&deviceId=12345678-1234-1234-1234-123456789012&serverSideAds=true&deviceDNT=false
 #EXTINF:-1 tvg-id="BeverlyHills90210.us" tvg-name="Beverly Hills 90210" tvg-logo="https://images.pluto.tv/channels/5f4d83e0a382c00007bc02e7/colorLogoPNG.png" tvg-chno="537" group-title="Entertainment",Beverly Hills 90210
@@ -795,6 +877,16 @@ https://reflect-stream-bronxnet.cablecast.tv/live-18/live/stream-7/live.m3u8
 https://reflect-stream-bronxnet.cablecast.tv/live-16/live/stream-1/live.m3u8
 #EXTINF:-1 tvg-id="CaliforniaMusicChannel.us" tvg-name="California Music Channel" tvg-logo="https://i.imgur.com/FyNot5W.png" tvg-chno="569" group-title="Entertainment",California Music Channel
 https://cmc-cmctv-cineverse.amagi.tv/playlist.m3u8
+#EXTINF:-1 tvg-id="CameraSmileTV.us" tvg-name="Camera Smile TV" tvg-logo="https://i.imgur.com/V5h4R83.png" tvg-chno="570" group-title="Entertainment",Camera Smile TV
+https://rpn.bozztv.com/gusa/gusa-camerasmile/index.m3u8
+#EXTINF:-1 tvg-id="CANTV19.us" tvg-name="CAN TV19" tvg-logo="https://i.imgur.com/PUQtIa3.png" tvg-chno="571" group-title="Entertainment",CAN TV19
+https://cantv.streamguys1.com/cantv/cantv19hls/playlist.m3u8
+#EXTINF:-1 tvg-id="CANTV21.us" tvg-name="CAN TV21" tvg-logo="https://i.imgur.com/KP5bCYr.png" tvg-chno="572" group-title="Entertainment",CAN TV21
+https://cantv.streamguys1.com/cantv/cantv21hls/playlist.m3u8
+#EXTINF:-1 tvg-id="CANTV27.us" tvg-name="CAN TV27" tvg-logo="https://i.imgur.com/43EpWsD.png" tvg-chno="573" group-title="Entertainment",CAN TV27
+https://cantv.streamguys1.com/cantv/cantv27hls/playlist.m3u8
+#EXTINF:-1 tvg-id="CANTV36.us" tvg-name="CAN TV36" tvg-logo="https://i.imgur.com/43EpWsD.png" tvg-chno="574" group-title="Entertainment",CAN TV36
+https://cantv.streamguys1.com/cantv/cantv36hls/playlist.m3u8
 #EXTINF:-1 tvg-id="CanaldelaFe.us" tvg-name="Canal de la Fe" tvg-logo="https://i.imgur.com/n3FffgF.png" tvg-chno="575" group-title="Entertainment",Canal de la Fe
 https://cdn-cloudfront.us-east-1.prod.ingest.aws-infra.dacast.com/live/dad6a736-9efb-40ce-89b6-81d1d54f92bd/master.m3u8
 #EXTINF:-1 tvg-id="CapitalCityConnectionMontgomery.us" tvg-name="Capital City Connection Montgomery" tvg-logo="https://image.roku.com/developer_channels/prod/a2cb55884ff88035ebbbb32ef9c60a228314d0a2ac4c86722aff5ea1cb9abcd8.png" tvg-chno="577" group-title="Entertainment",Capital City Connection Montgomery
@@ -821,6 +913,8 @@ https://cdn3.wowza.com/5/cHYzekYzM2kvTVFH/charlotte/G0055_009/playlist.m3u8
 http://reflect-ccx.cablecast.tv/live-9/live/stream-1/live.m3u8
 #EXTINF:-1 tvg-id="CelebrityNameGame.us" tvg-name="Celebrity Name Game" tvg-logo="https://provider-static.plex.tv/epg/cms/production/773232e1-5c36-490b-922e-e5be8ec12eb2/celebrityd5796a3e14bf45513f7b3071b90d030.png" tvg-chno="589" group-title="Entertainment",Celebrity Name Game
 https://amg00353-amg00353c19-xumo-us-2608.playouts.now.amagi.tv/lionsgate-clbng/playlist.m3u8
+#EXTINF:-1 tvg-id="CelebritySceneTV.us" tvg-name="Celebrity Scene TV" tvg-logo="https://i.imgur.com/n36jriB.png" tvg-chno="590" group-title="Entertainment",Celebrity Scene TV
+https://rpn.bozztv.com/gusa/gusa-celebrityscene/index.m3u8
 #EXTINF:-1 tvg-id="CerritosTV3.us" tvg-name="Cerritos TV3" tvg-logo="https://i.imgur.com/huCBOIy.png" tvg-chno="591" group-title="Entertainment",Cerritos TV3
 https://cdn3.wowza.com/5/UWpORHhLSEs5SkJs/cerritos/G0010_002/playlist.m3u8
 #EXTINF:-1 tvg-id="CFMTVChannel98.us" tvg-name="CFM TV Channel 98" tvg-logo="https://i.imgur.com/LGs524I.png" tvg-chno="592" group-title="Entertainment",CFM TV Channel 98
@@ -837,6 +931,10 @@ https://service-stitcher.clusters.pluto.tv/stitch/hls/channel/6a2b0d669465b98649
 https://service-stitcher.clusters.pluto.tv/stitch/hls/channel/627d355aa95efd00077afcc7/master.m3u8?appName=web&appVersion=8.0.0&deviceType=web&deviceMake=Chrome&deviceModel=Chrome&deviceVersion=131.0&sid=12345678-1234-1234-1234-123456789012&deviceId=12345678-1234-1234-1234-123456789012&serverSideAds=true&deviceDNT=false
 #EXTINF:-1 tvg-id="Cheers.us" tvg-name="Cheers" tvg-logo="https://images.pluto.tv/channels/6a28827ef4a627f3b07df1ea/tile.jpg?fill=blur&fit=fill&fm=jpg&h=150&q=75&w=600" tvg-chno="599" group-title="Entertainment",Cheers
 https://service-stitcher.clusters.pluto.tv/stitch/hls/channel/6a28827ef4a627f3b07df1ea/master.m3u8?appName=web&appVersion=8.0.0&deviceType=web&deviceMake=Chrome&deviceModel=Chrome&deviceVersion=131.0&sid=12345678-1234-1234-1234-123456789012&deviceId=12345678-1234-1234-1234-123456789012&serverSideAds=true&deviceDNT=false
+#EXTINF:-1 tvg-id="ChefChampion.us" tvg-name="Chef Champion" tvg-logo="https://i.imgur.com/15a9pG9.png" tvg-chno="601" group-title="Entertainment",Chef Champion
+https://rpn.bozztv.com/gusa/gusa-chefchampion/index.m3u8
+#EXTINF:-1 tvg-id="ChefRocShow.us" tvg-name="Chef Roc Show" tvg-logo="https://i.imgur.com/vhVnAzE.png" tvg-chno="602" group-title="Entertainment",Chef Roc Show
+https://rpn.bozztv.com/gusa/gusa-chefrock/index.m3u8
 #EXTINF:-1 tvg-id="pluto-chef-vs-chef" tvg-name="Chef vs Chef by Food Network" tvg-logo="https://images.pluto.tv/channels/68bb16a500a2f063fdf89f8c/tile.jpg?fill=blur&fit=fill&fm=jpg&h=150&q=75&w=600" tvg-chno="603" group-title="Entertainment",Chef vs Chef by Food Network
 https://service-stitcher.clusters.pluto.tv/stitch/hls/channel/68bb16a500a2f063fdf89f8c/master.m3u8?appName=web&appVersion=8.0.0&deviceType=web&deviceMake=Chrome&deviceModel=Chrome&deviceVersion=131.0&sid=12345678-1234-1234-1234-123456789012&deviceId=12345678-1234-1234-1234-123456789012&serverSideAds=true&deviceDNT=false
 #EXTINF:-1 tvg-id="pluto-chip-and-jo-feels-like-home-by-magnolia-network" tvg-name="Chip & Jo: Feels Like Home by Magnolia Network" tvg-logo="https://images.pluto.tv/channels/68bb16e7f89c82a68bcc4397/tile.jpg?fill=blur&fit=fill&fm=jpg&h=150&q=75&w=600" tvg-chno="604" group-title="Entertainment",Chip & Jo: Feels Like Home by Magnolia Network
@@ -845,6 +943,8 @@ https://service-stitcher.clusters.pluto.tv/stitch/hls/channel/68bb16e7f89c82a68b
 https://linear-11.frequency.stream/dist/glewedtv/11/hls/master/playlist.m3u8
 #EXTINF:-1 tvg-id="Cineaventura.us" tvg-name="Cine aventura" tvg-logo="https://images.pluto.tv/channels/60fb2f47c133270007327375/colorLogoPNG_1757954279063.png" tvg-chno="606" group-title="Entertainment",Cine aventura
 https://service-stitcher.clusters.pluto.tv/stitch/hls/channel/60fb2f47c133270007327375/master.m3u8?appName=web&appVersion=8.0.0&deviceType=web&deviceMake=Chrome&deviceModel=Chrome&deviceVersion=131.0&sid=12345678-1234-1234-1234-123456789012&deviceId=12345678-1234-1234-1234-123456789012&serverSideAds=true&deviceDNT=false
+#EXTINF:-1 tvg-id="CinePride.us" tvg-name="CinePride" tvg-logo="https://i.imgur.com/Y4Wgq8I.png" tvg-chno="607" group-title="Entertainment",CinePride
+https://stream-us-east-1.getpublica.com/playlist.m3u8?network_id=2223
 #EXTINF:-1 tvg-id="CinevaultWesterns.us" tvg-name="Cinevault Westerns" tvg-logo="https://i.imgur.com/K1W137J.png" tvg-chno="608" group-title="Entertainment",Cinevault Westerns
 https://gsn-cinevault-westerns-2-us.roku.wurl.tv/playlist.m3u8
 #EXTINF:-1 tvg-id="CircleCountry.us" tvg-name="Circle Country" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/7/78/Circle_Country_logo.webp/1280px-Circle_Country_logo.webp.png" tvg-chno="609" group-title="Entertainment",Circle Country
@@ -953,12 +1053,18 @@ https://livestream.telvue.com/cvtv2/f7b44cfafd5c52223d5498196c8a2e7b.sdp/playlis
 https://livestream.telvue.com/cvtv1/f7b44cfafd5c52223d5498196c8a2e7b.sdp/playlist.m3u8
 #EXTINF:-1 tvg-id="CypressChannel36.us" tvg-name="Cypress Channel 36" tvg-logo="https://i.imgur.com/vOvoHBC.png" tvg-chno="669" group-title="Entertainment",Cypress Channel 36
 https://livestream-us-east-edge-2.granicusops.com/live/cypressca/live-1-a/playlist.m3u8
+#EXTINF:-1 tvg-id="DareToDreamNetwork.us" tvg-name="Dare To Dream Network" tvg-logo="https://i.imgur.com/oNUpXA9.png" tvg-chno="670" group-title="Entertainment",Dare To Dream Network
+https://3abn.bozztv.com/3abn2/d2d_live/smil:d2d_live.smil/playlist.m3u8
 #EXTINF:-1 tvg-id="DarkMatterTV.us" tvg-name="Dark Matter TV" tvg-logo="https://i.imgur.com/9K8T3ND.png" tvg-chno="672" group-title="Entertainment",Dark Matter TV
 https://wurltricoast.global.transmit.live/hls/67f032bce3ed1615e41629bf/playlist.m3u8
 #EXTINF:-1 tvg-id="DatingDisasters.us" tvg-name="Dating Disasters" tvg-logo="https://images.pluto.tv/channels/651f239d9c7aeb0008286823/colorLogoPNG.png" tvg-chno="673" group-title="Entertainment",Dating Disasters
 https://service-stitcher.clusters.pluto.tv/stitch/hls/channel/651f239d9c7aeb0008286823/master.m3u8?appName=web&appVersion=8.0.0&deviceType=web&deviceMake=Chrome&deviceModel=Chrome&deviceVersion=131.0&sid=12345678-1234-1234-1234-123456789012&deviceId=12345678-1234-1234-1234-123456789012&serverSideAds=true&deviceDNT=false
 #EXTINF:-1 tvg-id="DaystarTV.us" tvg-name="Daystar TV" tvg-logo="https://i.imgur.com/uVdKHMG.png" tvg-chno="674" group-title="Entertainment",Daystar TV
 https://live-mcl.cdn01.net/smarttv/48vy43564/playlist.m3u8
+#EXTINF:-1 tvg-id="DCCouncilHearingRoom120.us" tvg-name="DC Council Hearing Room 120" tvg-logo="https://i.imgur.com/8fljC7g.png" tvg-chno="675" group-title="Entertainment",DC Council Hearing Room 120
+https://video.oct.dc.gov/out/u/97_12.m3u8
+#EXTINF:-1 tvg-id="DCC.us" tvg-name="DCC" tvg-logo="https://i.imgur.com/YBWbiWZ.png" tvg-chno="676" group-title="Entertainment",DCC
+https://video.oct.dc.gov/out/u/15_12.m3u8
 #EXTINF:-1 tvg-id="DCCMakingtheTeam.us" tvg-name="DCC: Making the Team" tvg-logo="https://images.pluto.tv/channels/5d40855b3fb0855028c99b6f/colorLogoPNG.png" tvg-chno="677" group-title="Entertainment",DCC: Making the Team
 https://service-stitcher.clusters.pluto.tv/stitch/hls/channel/5d40855b3fb0855028c99b6f/master.m3u8?appName=web&appVersion=8.0.0&deviceType=web&deviceMake=Chrome&deviceModel=Chrome&deviceVersion=131.0&sid=12345678-1234-1234-1234-123456789012&deviceId=12345678-1234-1234-1234-123456789012&serverSideAds=true&deviceDNT=false
 #EXTINF:-1 tvg-id="DealorNoDeal.us" tvg-name="Deal or No Deal" tvg-logo="https://i.imgur.com/lZvNXA1.png" tvg-chno="678" group-title="Entertainment",Deal or No Deal
@@ -985,6 +1091,8 @@ https://reflect-detroit-vod.cablecast.tv/live-10/live/stream-5/live.m3u8
 https://service-stitcher.clusters.pluto.tv/stitch/hls/channel/673bf05ddaad7f0008ac7a5c/master.m3u8?appName=web&appVersion=8.0.0&deviceType=web&deviceMake=Chrome&deviceModel=Chrome&deviceVersion=131.0&sid=12345678-1234-1234-1234-123456789012&deviceId=12345678-1234-1234-1234-123456789012&serverSideAds=true&deviceDNT=false
 #EXTINF:-1 tvg-id="DiscoveryTurbo.us" tvg-name="Discovery Turbo" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/7/74/Discovery_Turbo_2025.svg/1920px-Discovery_Turbo_2025.svg.png" tvg-chno="691" group-title="Entertainment",Discovery Turbo
 https://amg00136-wbd-amg00136c57-vizio-us-8927.playouts.now.amagi.tv/playlist.m3u8
+#EXTINF:-1 tvg-id="DistrictofColumbiaNetwork.us" tvg-name="District of Columbia Network" tvg-logo="https://i.imgur.com/GGZ8BQ8.png" tvg-chno="692" group-title="Entertainment",District of Columbia Network
+https://video.oct.dc.gov/out/u/DCN.m3u8
 #EXTINF:-1 tvg-id="DiyaTV.us" tvg-name="Diya TV" tvg-logo="https://i.imgur.com/1fC7tqH.png" tvg-chno="693" group-title="Entertainment",Diya TV
 https://stream.diyatvinc.com/diya.m3u8
 #EXTINF:-1 tvg-id="DoctorWhoClassic.us" tvg-name="Doctor Who Classic" tvg-logo="https://i.imgur.com/JIqJQQM.png" tvg-chno="695" group-title="Entertainment",Doctor Who Classic
@@ -1001,10 +1109,16 @@ https://service-stitcher.clusters.pluto.tv/stitch/hls/channel/6a2b0f2509705ebdf7
 https://drybar-drybarcomedy-1-au.samsung.wurl.tv/playlist.m3u8
 #EXTINF:-1 tvg-id="DuckDynasty.us" tvg-name="Duck Dynasty" tvg-logo="" tvg-chno="701" group-title="Entertainment",Duck Dynasty
 https://amg00276-amg00276c2-samsung-gb-3485.playouts.now.amagi.tv/playlist.m3u8
+#EXTINF:-1 tvg-id="DuckHuntingTV.us" tvg-name="Duck Hunting TV" tvg-logo="https://image.roku.com/developer_channels/prod/b2a80f0a20fc338f22a8289f23d20d19d958470ff1b8df3845c57cbc54ec1245.png" tvg-chno="702" group-title="Entertainment",Duck Hunting TV
+https://main.duckhunting.playout.vju.tv/duckhuntingtv/main.m3u8
 #EXTINF:-1 tvg-id="DungeonTV.us" tvg-name="Dungeon TV" tvg-logo="https://i.imgur.com/cwazXHb.png" tvg-chno="703" group-title="Entertainment",Dungeon TV
 https://stream-us-east-1.getpublica.com/playlist.m3u8?network_id=2226
 #EXTINF:-1 tvg-id="Dynasty.us" tvg-name="Dynasty" tvg-logo="https://images.pluto.tv/channels/62e919ca865c590007ecd0bd/colorLogoPNG.png" tvg-chno="704" group-title="Entertainment",Dynasty
 https://service-stitcher.clusters.pluto.tv/stitch/hls/channel/64d1606b4c5ed80008e3b8b9/master.m3u8?appName=web&appVersion=8.0.0&deviceType=web&deviceMake=Chrome&deviceModel=Chrome&deviceVersion=131.0&sid=12345678-1234-1234-1234-123456789012&deviceId=12345678-1234-1234-1234-123456789012&serverSideAds=true&deviceDNT=false
+#EXTINF:-1 tvg-id="EBS.us" tvg-name="EBS" tvg-logo="" tvg-chno="705" group-title="Entertainment",EBS
+https://rpn.bozztv.com/ebstv/ebstv/index.m3u8
+#EXTINF:-1 tvg-id="EBSMusika.us" tvg-name="EBS Musika" tvg-logo="https://i.imgur.com/lSpplhD.png" tvg-chno="706" group-title="Entertainment",EBS Musika
+https://rpn.bozztv.com/ebstv/ebsmusika/index.m3u8
 #EXTINF:-1 tvg-id="ElbesharaGTV.us" tvg-name="Elbeshara GTV" tvg-logo="https://i.imgur.com/b0Wx7pE.png" tvg-chno="710" group-title="Entertainment",Elbeshara GTV
 http://media3.smc-host.com:1935/elbesharagtv.com/gtv.smil/playlist.m3u8
 #EXTINF:-1 tvg-id="ElectricNow.us" tvg-name="Electric Now" tvg-logo="https://provider-static.plex.tv/epg/cms/production/7685b801-1ef6-4098-947a-4ccada912e33/Electric_Now_Logo_For_Dark_Background_EN.png" tvg-chno="711" group-title="Entertainment",Electric Now
@@ -1109,6 +1223,8 @@ https://na.linear.zype.com/bf94f9f4-383c-40e0-9d49-279a4f33ab8d/f29b8836-d990-4c
 https://livestream.telvue.com/nashuanh3/f7b44cfafd5c52223d5498196c8a2e7b.sdp/playlist.m3u8
 #EXTINF:-1 tvg-id="GreatEntertainmentTelevision.us" tvg-name="Great Entertainment Television" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/f/fb/Get_TV_2023.png" tvg-chno="776" group-title="Entertainment",Great Entertainment Television
 https://a-cdn.klowdtv.com/live2/greattv_720p/playlist.m3u8
+#EXTINF:-1 tvg-id="GreaterLoveTV.us" tvg-name="Greater Love TV" tvg-logo="https://i.imgur.com/WE0cRXR.png" tvg-chno="777" group-title="Entertainment",Greater Love TV
+https://rpn.bozztv.com/dvrfl04/itv04019/index.m3u8
 #EXTINF:-1 tvg-id="GreensboroTV.us" tvg-name="Greensboro TV" tvg-logo="" tvg-chno="778" group-title="Entertainment",Greensboro TV
 https://lin12.isilive.ca/live/greensboro/GTN/index.m3u8
 #EXTINF:-1 tvg-id="GritXtra.us" tvg-name="Grit Xtra" tvg-logo="https://provider-static.plex.tv/epg/cms/production/dbbb9bca-0b08-43b5-a0e7-715df9a6dbfd/_ChannelLogo_1500x1000.png" tvg-chno="779" group-title="Entertainment",Grit Xtra
@@ -1121,6 +1237,8 @@ https://service-stitcher.clusters.pluto.tv/stitch/hls/channel/60f75771dfc72a0007
 https://service-stitcher.clusters.pluto.tv/stitch/hls/channel/628e685ba3811100070551a8/master.m3u8?appName=web&appVersion=8.0.0&deviceType=web&deviceMake=Chrome&deviceModel=Chrome&deviceVersion=131.0&sid=12345678-1234-1234-1234-123456789012&deviceId=12345678-1234-1234-1234-123456789012&serverSideAds=true&deviceDNT=false
 #EXTINF:-1 tvg-id="HappyDays.us" tvg-name="Happy Days" tvg-logo="https://images.pluto.tv/channels/62e917b5e354cf0007b97a67/colorLogoPNG.png" tvg-chno="783" group-title="Entertainment",Happy Days
 https://service-stitcher.clusters.pluto.tv/stitch/hls/channel/5f7794162a4559000781fc12/master.m3u8?appName=web&appVersion=8.0.0&deviceType=web&deviceMake=Chrome&deviceModel=Chrome&deviceVersion=131.0&sid=12345678-1234-1234-1234-123456789012&deviceId=12345678-1234-1234-1234-123456789012&serverSideAds=true&deviceDNT=false
+#EXTINF:-1 tvg-id="HarmonyGospelMusicTV.us" tvg-name="Harmony Gospel Music TV" tvg-logo="https://i.imgur.com/iDiGBE3.png" tvg-chno="784" group-title="Entertainment",Harmony Gospel Music TV
+https://tgn.bozztv.com/watc57/watc57-harmony/watc57-harmony/index.m3u8
 #EXTINF:-1 tvg-id="HBTV.us" tvg-name="HBTV" tvg-logo="https://i.imgur.com/xADoSqE.png" tvg-chno="785" group-title="Entertainment",HBTV
 https://reflect-huntingtonbeach.cablecast.tv/live-4/live/stream-1/live.m3u8
 #EXTINF:-1 tvg-id="HCTVGovernmentChannel.us" tvg-name="HCTV Government Channel" tvg-logo="https://i.imgur.com/bVbpgiD.png" tvg-chno="786" group-title="Entertainment",HCTV Government Channel
@@ -1131,10 +1249,14 @@ https://reflect-hudsonctv.cablecast.tv/live-26/live/stream-5/live.m3u8
 https://service-stitcher.clusters.pluto.tv/stitch/hls/channel/61f07513227feb00073ee6bc/master.m3u8?appName=web&appVersion=8.0.0&deviceType=web&deviceMake=Chrome&deviceModel=Chrome&deviceVersion=131.0&sid=12345678-1234-1234-1234-123456789012&deviceId=12345678-1234-1234-1234-123456789012&serverSideAds=true&deviceDNT=false
 #EXTINF:-1 tvg-id="pluto-heartland-vidaa-test" tvg-name="Heartland VIDAA TEST" tvg-logo="https://images.pluto.tv/channels/67c0ac57214453144906eb48/tile.jpg?fill=blur&fit=fill&fm=jpg&h=150&q=75&w=600" tvg-chno="789" group-title="Entertainment",Heartland VIDAA TEST
 https://service-stitcher.clusters.pluto.tv/stitch/hls/channel/67c0ac57214453144906eb48/master.m3u8?appName=web&appVersion=8.0.0&deviceType=web&deviceMake=Chrome&deviceModel=Chrome&deviceVersion=131.0&sid=12345678-1234-1234-1234-123456789012&deviceId=12345678-1234-1234-1234-123456789012&serverSideAds=true&deviceDNT=false
+#EXTINF:-1 tvg-id="Heleneetlesgarcons.us" tvg-name="Helene et les garcons" tvg-logo="" tvg-chno="790" group-title="Entertainment",Helene et les garcons
+https://jmp2.uk/plu-604f8de01b479400078fb1e7.m3u8
 #EXTINF:-1 tvg-id="HellsKitchen.us" tvg-name="Hell's Kitchen" tvg-logo="" tvg-chno="791" group-title="Entertainment",Hell's Kitchen
 https://amg00654-itv-amg00654c1-samsung-au-1072.playouts.now.amagi.tv/itv-hellskitchen-samsung/playlist.m3u8
 #EXTINF:-1 tvg-id="HiYAH.us" tvg-name="Hi-YAH!" tvg-logo="https://i.imgur.com/sOYAnTB.png" tvg-chno="792" group-title="Entertainment",Hi-YAH!
 https://linear-59.frequency.stream/dist/plex/59/hls/master/playlist.m3u8
+#EXTINF:-1 tvg-id="HighVisionTV.us" tvg-name="High Vision TV" tvg-logo="https://i.imgur.com/zhCgoru.png" tvg-chno="793" group-title="Entertainment",High Vision TV
+https://streamer1.connectto.com/HIGHVISION_WEB_1205/index.m3u8
 #EXTINF:-1 tvg-id="HighwaytoHeaven.us" tvg-name="Highway to Heaven" tvg-logo="https://images.pluto.tv/channels/6aeb69ece2d1f544c5f08906/tile.jpg?fill=blur&fit=fill&fm=jpg&h=150&q=75&w=600" tvg-chno="794" group-title="Entertainment",Highway to Heaven
 https://service-stitcher.clusters.pluto.tv/stitch/hls/channel/6aeb69ece2d1f544c5f08906/master.m3u8?appName=web&appVersion=8.0.0&deviceType=web&deviceMake=Chrome&deviceModel=Chrome&deviceVersion=131.0&sid=12345678-1234-1234-1234-123456789012&deviceId=12345678-1234-1234-1234-123456789012&serverSideAds=true&deviceDNT=false
 #EXTINF:-1 tvg-id="HillsboroughTV.us" tvg-name="Hillsborough TV" tvg-logo="https://i.imgur.com/fUne7FX.png" tvg-chno="795" group-title="Entertainment",Hillsborough TV
@@ -1145,6 +1267,8 @@ https://customer-6itfaqopbksp5p0q.cloudflarestream.com/3972e89fb79bf6d6dd2a16c75
 https://service-stitcher.clusters.pluto.tv/stitch/hls/channel/66e0b4a3f0f17500085cc268/master.m3u8?appName=web&appVersion=8.0.0&deviceType=web&deviceMake=Chrome&deviceModel=Chrome&deviceVersion=131.0&sid=12345678-1234-1234-1234-123456789012&deviceId=12345678-1234-1234-1234-123456789012&serverSideAds=true&deviceDNT=false
 #EXTINF:-1 tvg-id="HMIPROMZNEWS.us" tvg-name="HMI PROMZ NEWS" tvg-logo="https://i.imgur.com/gwPaw3v.png" tvg-chno="798" group-title="Entertainment",HMI PROMZ NEWS
 https://video1.getstreamhosting.com:1936/8326/8326/playlist.m3u8
+#EXTINF:-1 tvg-id="HmongTVNetwork.us" tvg-name="Hmong TV Network" tvg-logo="https://yt3.googleusercontent.com/aj3kdBQTgfxP-bDnleou4m1ykjPRFexvfTZZuvWlNc75Hn9-NTqXYEdEJ_KOcTSsbKj24K1B9BM=s512-c-k-c0x00ffffff-no-rj" tvg-chno="800" group-title="Entertainment",Hmong TV Network
+https://livefta.malimarcdn.com/ftaedge00/cvabroadcasting.stream/playlist.m3u8
 #EXTINF:-1 tvg-id="HogansHeroes.us" tvg-name="Hogan's Heroes" tvg-logo="https://images.pluto.tv/channels/68939e206727ec919bb39061/colorLogoPNG_1757523507747.png" tvg-chno="801" group-title="Entertainment",Hogan's Heroes
 https://service-stitcher.clusters.pluto.tv/stitch/hls/channel/68939e206727ec919bb39061/master.m3u8?appName=web&appVersion=8.0.0&deviceType=web&deviceMake=Chrome&deviceModel=Chrome&deviceVersion=131.0&sid=12345678-1234-1234-1234-123456789012&deviceId=12345678-1234-1234-1234-123456789012&serverSideAds=true&deviceDNT=false
 #EXTINF:-1 tvg-id="pluto-home-cooking" tvg-name="Home Cooking by Food Network" tvg-logo="https://images.pluto.tv/channels/68bb16916523408b14bac7f8/tile.jpg?fill=blur&fit=fill&fm=jpg&h=150&q=75&w=600" tvg-chno="802" group-title="Entertainment",Home Cooking by Food Network
@@ -1157,18 +1281,38 @@ https://service-stitcher.clusters.pluto.tv/stitch/hls/channel/5dc1cb279c91420009
 https://service-stitcher.clusters.pluto.tv/stitch/hls/channel/66df8aa7abec540008ca8cb6/master.m3u8?appName=web&appVersion=8.0.0&deviceType=web&deviceMake=Chrome&deviceModel=Chrome&deviceVersion=131.0&sid=12345678-1234-1234-1234-123456789012&deviceId=12345678-1234-1234-1234-123456789012&serverSideAds=true&deviceDNT=false
 #EXTINF:-1 tvg-id="HomesUnderHammer.us" tvg-name="Homes Under Hammer" tvg-logo="" tvg-chno="806" group-title="Entertainment",Homes Under Hammer
 https://all3media-homes-under-the-hammer-1-au.samsung.wurl.tv/playlist.m3u8
+#EXTINF:-1 tvg-id="HopeChannelInterAmerica.us" tvg-name="Hope Channel Inter-America" tvg-logo="https://i.imgur.com/wzvgAch.png" tvg-chno="807" group-title="Entertainment",Hope Channel Inter-America
+https://jstre.am/live/jsl:EC0Mq0i6HJU.m3u8
+#EXTINF:-1 tvg-id="HopeChannelInterAmericaEnglish.us" tvg-name="Hope Channel Inter-America English" tvg-logo="https://i.imgur.com/wzvgAch.png" tvg-chno="808" group-title="Entertainment",Hope Channel Inter-America English
+https://jstre.am/live/jsl:UP9KAdlVrm8.m3u8
+#EXTINF:-1 tvg-id="HopeChannelInternational.us" tvg-name="Hope Channel International" tvg-logo="https://i.imgur.com/PNihgl2.png" tvg-chno="809" group-title="Entertainment",Hope Channel International
+https://jstre.am/live/jsl:cZXINbwrFj6.m3u8
+#EXTINF:-1 tvg-id="HopeChannelNorthAmerica.us" tvg-name="Hope Channel North America" tvg-logo="https://i.imgur.com/2qXqajS.png" tvg-chno="810" group-title="Entertainment",Hope Channel North America
+https://jstre.am/live/jsl:0sUSK6VA7GT.m3u8
 #EXTINF:-1 tvg-id="HotBench.us" tvg-name="Hot Bench" tvg-logo="https://images.pluto.tv/channels/6036e6e7ac69c400072afca2/colorLogoPNG_1731835667408.png" tvg-chno="811" group-title="Entertainment",Hot Bench
 https://service-stitcher.clusters.pluto.tv/stitch/hls/channel/6036e6e7ac69c400072afca2/master.m3u8?appName=web&appVersion=8.0.0&deviceType=web&deviceMake=Chrome&deviceModel=Chrome&deviceVersion=131.0&sid=12345678-1234-1234-1234-123456789012&deviceId=12345678-1234-1234-1234-123456789012&serverSideAds=true&deviceDNT=false
 #EXTINF:-1 tvg-id="HSN.us" tvg-name="HSN" tvg-logo="https://m.media-amazon.com/images/I/419RyCp4+WL.png" tvg-chno="812" group-title="Entertainment",HSN
 https://986a99ca.wurl.com/v1/hsn_samsung/vizio_us/latest/main/hls/playlist.m3u8
+#EXTINF:-1 tvg-id="HSN2.us" tvg-name="HSN2" tvg-logo="https://i.imgur.com/uXBPJHZ.png" tvg-chno="813" group-title="Entertainment",HSN2
+https://qvc-amd-live.akamaized.net/hls/live/2034113/lshsn2us/master.m3u8
 #EXTINF:-1 tvg-id="HTV.us" tvg-name="HTV" tvg-logo="" tvg-chno="814" group-title="Entertainment",HTV
 https://streaming.onnethn.com/HTV/playlist.m3u8
 #EXTINF:-1 tvg-id="HTV1HoustonTelevision.us" tvg-name="HTV 1 Houston Television" tvg-logo="https://i.imgur.com/zvj1boM.jpg" tvg-chno="815" group-title="Entertainment",HTV 1 Houston Television
 https://stream.swagit.com/live-edge/houstontx/smil:hd-16x9-2-a/playlist.m3u8
 #EXTINF:-1 tvg-id="HTV2HoustonTelevision.us" tvg-name="HTV 2 Houston Television" tvg-logo="https://i.imgur.com/zvj1boM.jpg" tvg-chno="816" group-title="Entertainment",HTV 2 Houston Television
 https://stream.swagit.com/live-edge/houstontx/smil:hd-16x9-2-b/playlist.m3u8
+#EXTINF:-1 tvg-id="Hungry.us" tvg-name="Hungry" tvg-logo="https://i.imgur.com/MIUDYh0.png" tvg-chno="818" group-title="Entertainment",Hungry
+https://dos35knl8v49a.cloudfront.net/v1/food/samsungheadend_us/latest/main/hls/playlist.m3u8
 #EXTINF:-1 tvg-id="ILoveLucy.us" tvg-name="I Love Lucy" tvg-logo="https://images.pluto.tv/channels/63a2f1dda0d69700078b7cba/colorLogoPNG.png" tvg-chno="819" group-title="Entertainment",I Love Lucy
 https://service-stitcher.clusters.pluto.tv/stitch/hls/channel/634f3011f4fff20007431641/master.m3u8?appName=web&appVersion=8.0.0&deviceType=web&deviceMake=Chrome&deviceModel=Chrome&deviceVersion=131.0&sid=12345678-1234-1234-1234-123456789012&deviceId=12345678-1234-1234-1234-123456789012&serverSideAds=true&deviceDNT=false
+#EXTINF:-1 tvg-id="iCarly.us" tvg-name="iCarly" tvg-logo="https://images.pluto.tv/channels/620ff46e0a576e0007dc2f89/colorLogoPNG.png" tvg-chno="820" group-title="Entertainment",iCarly
+https://jmp2.uk/plu-6450209d939a5900084dba1d.m3u8
+#EXTINF:-1 tvg-id="IcePilots.us" tvg-name="Ice Pilots" tvg-logo="" tvg-chno="821" group-title="Entertainment",Ice Pilots
+https://jmp2.uk/plu-5ce40f42ba7f7f5ea9518fe1.m3u8
+#EXTINF:-1 tvg-id="iHolyfieldTV.us" tvg-name="iHolyfield TV" tvg-logo="https://i.imgur.com/GBeBWNR.png" tvg-chno="822" group-title="Entertainment",iHolyfield TV
+https://f-tx-edge-87.christianworldmedia.com/313watkins/mp4:313watkins/playlist.m3u8
+#EXTINF:-1 tvg-id="IlBancodeiPugni.us" tvg-name="Il Banco dei Pugni" tvg-logo="" tvg-chno="823" group-title="Entertainment",Il Banco dei Pugni
+https://jmp2.uk/plu-60e4507a06171800072339a3.m3u8
 #EXTINF:-1 tvg-id="ImpactNetwork.us" tvg-name="Impact Network" tvg-logo="https://i.imgur.com/57NH9sS.png" tvg-chno="825" group-title="Entertainment",Impact Network
 https://edge1.lifestreamcdn.com/live/impactroku1/index.m3u8
 #EXTINF:-1 tvg-id="ImpossibleQuizShow.us" tvg-name="Impossible Quiz Show" tvg-logo="https://i.imgur.com/9EWffqx.png" tvg-chno="826" group-title="Entertainment",Impossible Quiz Show
@@ -1177,6 +1321,8 @@ https://bbc-impossible-1-us.roku.wurl.tv/playlist.m3u8
 https://qvc-amd-live.akamaized.net/hls/live/2034113/lsqvc4us/master.m3u8
 #EXTINF:-1 tvg-id="INSP.us" tvg-name="INSP" tvg-logo="https://i.imgur.com/YgOC51j.png" tvg-chno="828" group-title="Entertainment",INSP
 https://a-cdn.klowdtv.com/live2/insp_720p/playlist.m3u8
+#EXTINF:-1 tvg-id="InstantSaga.us" tvg-name="Instant Saga" tvg-logo="https://i.imgur.com/PMpwaQN.png" tvg-chno="829" group-title="Entertainment",Instant Saga
+https://jmp2.uk/plu-60549e98061b5f000776866a.m3u8
 #EXTINF:-1 tvg-id="pluto-inuyasha-ptv2" tvg-name="Inuyasha" tvg-logo="https://images.pluto.tv/channels/67c63b90a20c0399a381b816/tile.jpg?fill=blur&fit=fill&fm=jpg&h=150&q=75&w=600" tvg-chno="831" group-title="Entertainment",Inuyasha
 https://service-stitcher.clusters.pluto.tv/stitch/hls/channel/67c63b90a20c0399a381b816/master.m3u8?appName=web&appVersion=8.0.0&deviceType=web&deviceMake=Chrome&deviceModel=Chrome&deviceVersion=131.0&sid=12345678-1234-1234-1234-123456789012&deviceId=12345678-1234-1234-1234-123456789012&serverSideAds=true&deviceDNT=false
 #EXTINF:-1 tvg-id="Investiga.us" tvg-name="Investiga" tvg-logo="https://images.pluto.tv/channels/5cf96b8f4f1ca3f0629f4bf1/colorLogoPNG.png" tvg-chno="832" group-title="Entertainment",Investiga
@@ -1191,12 +1337,20 @@ https://pb-tcsruiaw9dc0i.akamaized.net/Ion_Plus_US.m3u8
 https://wurlewscripps.global.transmit.live/hls/68b9b0338cacd6fc468c222c/v1/scripps_ion_1/vizio_us/latest/main/hls/playlist.m3u8
 #EXTINF:-1 tvg-id="IranNationalRevolutionTV.us" tvg-name="Iran National Revolution TV" tvg-logo="" tvg-chno="837" group-title="Entertainment",Iran National Revolution TV
 https://hls.irannrtv.live/hls/stream.m3u8
+#EXTINF:-1 tvg-id="IronChef.us" tvg-name="Iron Chef" tvg-logo="https://i.imgur.com/rk7fMNe.png" tvg-chno="838" group-title="Entertainment",Iron Chef
+https://jmp2.uk/plu-682b385876963fba9abf0f26.m3u8
+#EXTINF:-1 tvg-id="ItIsWrittenTV.us" tvg-name="It Is Written TV" tvg-logo="https://i.imgur.com/0jgzoSF.png" tvg-chno="839" group-title="Entertainment",It Is Written TV
+https://itiswrittentv.akamaized.net/xR8gyATuHMVx69u9G79DXnpNRL/playlist.m3u8
 #EXTINF:-1 tvg-id="pluto-its-anime" tvg-name="It's Anime" tvg-logo="https://images.pluto.tv/channels/6a4fda4538f47f0af402bdb0/tile.jpg?fill=blur&fit=fill&fm=jpg&h=150&q=75&w=600" tvg-chno="840" group-title="Entertainment",It's Anime
 https://service-stitcher.clusters.pluto.tv/stitch/hls/channel/6a4fda4538f47f0af402bdb0/master.m3u8?appName=web&appVersion=8.0.0&deviceType=web&deviceMake=Chrome&deviceModel=Chrome&deviceVersion=131.0&sid=12345678-1234-1234-1234-123456789012&deviceId=12345678-1234-1234-1234-123456789012&serverSideAds=true&deviceDNT=false
 #EXTINF:-1 tvg-id="ItsSupernaturalNetwork.us" tvg-name="It's Supernatural! Network" tvg-logo="https://i.imgur.com/JWrdL9a.png" tvg-chno="841" group-title="Entertainment",It's Supernatural! Network
 https://content.uplynk.com/channel/b880a791bf95426d917a509e0c44796a.m3u8
+#EXTINF:-1 tvg-id="JAG.us" tvg-name="JAG" tvg-logo="" tvg-chno="842" group-title="Entertainment",JAG
+https://jmp2.uk/plu-66a105f4a79dea0008aa5e0f.m3u8
 #EXTINF:-1 tvg-id="pluto-jane-the-virgin" tvg-name="Jane the Virgin" tvg-logo="https://images.pluto.tv/channels/6a4bf0a89ad0c6d75edc026b/tile.jpg?fill=blur&fit=fill&fm=jpg&h=150&q=75&w=600" tvg-chno="843" group-title="Entertainment",Jane the Virgin
 https://service-stitcher.clusters.pluto.tv/stitch/hls/channel/6a4bf0a89ad0c6d75edc026b/master.m3u8?appName=web&appVersion=8.0.0&deviceType=web&deviceMake=Chrome&deviceModel=Chrome&deviceVersion=131.0&sid=12345678-1234-1234-1234-123456789012&deviceId=12345678-1234-1234-1234-123456789012&serverSideAds=true&deviceDNT=false
+#EXTINF:-1 tvg-id="JBS.us" tvg-name="JBS" tvg-logo="https://yt3.googleusercontent.com/ytc/AIdro_lDWY-W9dD7UvLlp1NuWLJs1wV6t_KjeOT-1iVVIGuLZ8U=s512-c-k-c0x00ffffff-no-rj" tvg-chno="844" group-title="Entertainment",JBS
+https://rpn3.bozztv.com/jbstv-srt/srt-push/jbstv/playlist.m3u8
 #EXTINF:-1 tvg-id="JerseyShore.us" tvg-name="Jersey Shore" tvg-logo="https://i.imgur.com/SssCaj1.png" tvg-chno="845" group-title="Entertainment",Jersey Shore
 https://service-stitcher.clusters.pluto.tv/stitch/hls/channel/609bfa51fbecc1000733152e/master.m3u8?appName=web&appVersion=8.0.0&deviceType=web&deviceMake=Chrome&deviceModel=Chrome&deviceVersion=131.0&sid=12345678-1234-1234-1234-123456789012&deviceId=12345678-1234-1234-1234-123456789012&serverSideAds=true&deviceDNT=false
 #EXTINF:-1 tvg-id="JewelryTV.us" tvg-name="Jewelry TV" tvg-logo="https://upload.wikimedia.org/wikipedia/en/5/50/Jewelry_television_logo.png" tvg-chno="846" group-title="Entertainment",Jewelry TV
@@ -1225,6 +1379,8 @@ https://cdn3.wowza.com/5/dk84U1p2UUdoMGxT/kern/G0169_003/playlist.m3u8
 https://amg00375-amg00375c14-vizio-us-9816.playouts.now.amagi.tv/playlist.m3u8
 #EXTINF:-1 tvg-id="KIIOLD101.us" tvg-name="KIIO-LD 10.1" tvg-logo="https://i.imgur.com/wkzwXFO.png" tvg-chno="867" group-title="Entertainment",KIIO-LD 10.1
 http://livestream.usatv.com/hls/master-iUSATVLIVENET.m3u8
+#EXTINF:-1 tvg-id="KMCTTV391.us" tvg-name="KMCT-TV 39.1" tvg-logo="https://upload.wikimedia.org/wikipedia/en/d/d9/KMCT_Monroe%27s_Christian_Television_logo.png" tvg-chno="869" group-title="Entertainment",KMCT-TV 39.1
+https://wggstv16.ddns.net:9953/hls/KMCT1.m3u8
 #EXTINF:-1 tvg-id="KPVMLD251.us" tvg-name="KPVM-LD 25.1" tvg-logo="https://i.imgur.com/dGoQ88j.png" tvg-chno="872" group-title="Entertainment",KPVM-LD 25.1
 https://2-fss-1.streamhoster.com/pl_122/206858-4405346-1/playlist.m3u8
 #EXTINF:-1 tvg-id="KRGVTV52.us" tvg-name="KRGV-TV 5.2" tvg-logo="https://i.imgur.com/kTh2jgF.png" tvg-chno="873" group-title="Entertainment",KRGV-TV 5.2
@@ -1255,12 +1411,16 @@ https://service-stitcher.clusters.pluto.tv/stitch/hls/channel/6267352efcf21c0007
 https://livestream.telvue.com/lexmedia3/f7b44cfafd5c52223d5498196c8a2e7b.sdp/lexmedia3/stream1/playlist.m3u8
 #EXTINF:-1 tvg-id="pluto-lifetime-movie-favorites" tvg-name="Lifetime Holiday Movie Favorites" tvg-logo="https://images.pluto.tv/channels/63335b193583440007c859fb/tile.jpg?fill=blur&fit=fill&fm=jpg&h=150&q=75&w=600" tvg-chno="898" group-title="Entertainment",Lifetime Holiday Movie Favorites
 https://service-stitcher.clusters.pluto.tv/stitch/hls/channel/63335b193583440007c859fb/master.m3u8?appName=web&appVersion=8.0.0&deviceType=web&deviceMake=Chrome&deviceModel=Chrome&deviceVersion=131.0&sid=12345678-1234-1234-1234-123456789012&deviceId=12345678-1234-1234-1234-123456789012&serverSideAds=true&deviceDNT=false
+#EXTINF:-1 tvg-id="LifevisionTV.us" tvg-name="LifevisionTV" tvg-logo="" tvg-chno="899" group-title="Entertainment",LifevisionTV
+https://tgn.bozztv.com/lifevision/lifevision/index.m3u8
 #EXTINF:-1 tvg-id="pluto-little-house-on-the-prairie" tvg-name="Little House on the Prairie" tvg-logo="https://images.pluto.tv/channels/654933ac986ad20008a1f406/tile.jpg?fill=blur&fit=fill&fm=jpg&h=150&q=75&w=600" tvg-chno="901" group-title="Entertainment",Little House on the Prairie
 https://service-stitcher.clusters.pluto.tv/stitch/hls/channel/654933ac986ad20008a1f406/master.m3u8?appName=web&appVersion=8.0.0&deviceType=web&deviceMake=Chrome&deviceModel=Chrome&deviceVersion=131.0&sid=12345678-1234-1234-1234-123456789012&deviceId=12345678-1234-1234-1234-123456789012&serverSideAds=true&deviceDNT=false
 #EXTINF:-1 tvg-id="LiveMusic.us" tvg-name="Live Music" tvg-logo="https://images.pluto.tv/channels/5873fc21cad696fb37aa9054/colorLogoPNG.png" tvg-chno="903" group-title="Entertainment",Live Music
 https://service-stitcher.clusters.pluto.tv/stitch/hls/channel/5873fc21cad696fb37aa9054/master.m3u8?appName=web&appVersion=8.0.0&deviceType=web&deviceMake=Chrome&deviceModel=Chrome&deviceVersion=131.0&sid=12345678-1234-1234-1234-123456789012&deviceId=12345678-1234-1234-1234-123456789012&serverSideAds=true&deviceDNT=false
 #EXTINF:-1 tvg-id="LIVExLIVE.us" tvg-name="LIVExLIVE" tvg-logo="https://i.imgur.com/KFzEoed.png" tvg-chno="904" group-title="Entertainment",LIVExLIVE
 https://livestream.liveone.com/lc1/p1.m3u8
+#EXTINF:-1 tvg-id="LLBNHisWord.us" tvg-name="LLBN His Word" tvg-logo="https://i.imgur.com/GbyHlS2.png" tvg-chno="907" group-title="Entertainment",LLBN His Word
+https://brightstar-hisword-pull-secure.akamaized.net/brightstarhisword/stream.m3u8
 #EXTINF:-1 tvg-id="Localish.us" tvg-name="Localish" tvg-logo="https://i.imgur.com/ACEbGD5.png" tvg-chno="911" group-title="Entertainment",Localish
 https://dnmfq3sh1jipj.cloudfront.net/DisneyLocalish.m3u8
 #EXTINF:-1 tvg-id="LogoPlutoTV.us" tvg-name="Logo Pluto TV" tvg-logo="https://i.imgur.com/GtNgJ28.png" tvg-chno="912" group-title="Entertainment",Logo Pluto TV
@@ -1277,14 +1437,40 @@ https://service-stitcher.clusters.pluto.tv/stitch/hls/channel/5d51ddf0369acdb278
 https://service-stitcher.clusters.pluto.tv/stitch/hls/channel/66df8a29b25d2b0008fc5fe0/master.m3u8?appName=web&appVersion=8.0.0&deviceType=web&deviceMake=Chrome&deviceModel=Chrome&deviceVersion=131.0&sid=12345678-1234-1234-1234-123456789012&deviceId=12345678-1234-1234-1234-123456789012&serverSideAds=true&deviceDNT=false
 #EXTINF:-1 tvg-id="LoveThyNeighbor.us" tvg-name="Love Thy Neighbor" tvg-logo="https://i.imgur.com/tBPSVDr.png" tvg-chno="921" group-title="Entertainment",Love Thy Neighbor
 https://amg00353-amg00353c48-vizio-us-8534.playouts.now.amagi.tv/playlist.m3u8
+#EXTINF:-1 tvg-id="MadDogandMerrill.us" tvg-name="Mad Dog and Merrill" tvg-logo="https://i.imgur.com/5QQy3aW.png" tvg-chno="923" group-title="Entertainment",Mad Dog and Merrill
+https://rpn.bozztv.com/gusa/gusa-mwg/index.m3u8
+#EXTINF:-1 tvg-id="MaEzerSemayTV.us" tvg-name="MaEzer Semay TV" tvg-logo="https://i.imgur.com/RHG9L5h.png" tvg-chno="924" group-title="Entertainment",MaEzer Semay TV
+https://vdo6.instainternet.com:3950/live/uzbtmfpnlive.m3u8
+#EXTINF:-1 tvg-id="MajestadTV.us" tvg-name="Majestad TV" tvg-logo="https://i.imgur.com/BJhrvtL.png" tvg-chno="925" group-title="Entertainment",Majestad TV
+https://livetv.305streamhd.com:3667/live/majestadtvlive.m3u8
+#EXTINF:-1 tvg-id="MariaVisionUSA.us" tvg-name="Maria Vision USA" tvg-logo="https://i.imgur.com/eaVt8R1.png" tvg-chno="926" group-title="Entertainment",Maria Vision USA
+https://1601580044.rsc.cdn77.org/live/_jcn_/amls:PALMIAMI/playlist.m3u8
 #EXTINF:-1 tvg-id="MartinCountyTV.us" tvg-name="Martin County TV" tvg-logo="https://i.imgur.com/7VzlbLp.png" tvg-chno="928" group-title="Entertainment",Martin County TV
 https://cdn3.wowza.com/5/UWpORHhLSEs5SkJs/martin/G0074_002/playlist.m3u8
 #EXTINF:-1 tvg-id="pluto-matched-married-meet-by-lifetime" tvg-name="Matched Married Meet by Lifetime" tvg-logo="https://images.pluto.tv/channels/6887a86be3703b7d42b3eca3/tile.jpg?fill=blur&fit=fill&fm=jpg&h=150&q=75&w=600" tvg-chno="931" group-title="Entertainment",Matched Married Meet by Lifetime
 https://service-stitcher.clusters.pluto.tv/stitch/hls/channel/6887a86be3703b7d42b3eca3/master.m3u8?appName=web&appVersion=8.0.0&deviceType=web&deviceMake=Chrome&deviceModel=Chrome&deviceVersion=131.0&sid=12345678-1234-1234-1234-123456789012&deviceId=12345678-1234-1234-1234-123456789012&serverSideAds=true&deviceDNT=false
 #EXTINF:-1 tvg-id="Matlock.us" tvg-name="Matlock" tvg-logo="https://images.pluto.tv/channels/63da365f60bc8f0008a50f44/colorLogoPNG.png" tvg-chno="932" group-title="Entertainment",Matlock
 https://service-stitcher.clusters.pluto.tv/stitch/hls/channel/60f754f98185580007eb0754/master.m3u8?appName=web&appVersion=8.0.0&deviceType=web&deviceMake=Chrome&deviceModel=Chrome&deviceVersion=131.0&sid=12345678-1234-1234-1234-123456789012&deviceId=12345678-1234-1234-1234-123456789012&serverSideAds=true&deviceDNT=false
+#EXTINF:-1 tvg-id="MBC1USA.us" tvg-name="MBC 1 USA" tvg-logo="https://i.imgur.com/CiA3plN.png" tvg-chno="933" group-title="Entertainment",MBC 1 USA
+https://shd-gcp-live.edgenextcdn.net/live/bitmovin-mbc-1-usa/fdac3a4fc0473f1f56e07ec1d63a4b7b/index.m3u8
+#EXTINF:-1 tvg-id="MBCAmerica.us" tvg-name="MBC America" tvg-logo="https://i.imgur.com/RRc23ra.png" tvg-chno="934" group-title="Entertainment",MBC America
+https://cdn-us-east-prod-ingest-infra-dacast-com.akamaized.net/624ff8f9-db18-da92-4d42-896fa2ff3eb3/source/index.m3u8
+#EXTINF:-1 tvg-id="MBCDramaUSA.us" tvg-name="MBC Drama USA" tvg-logo="https://i.imgur.com/g5PWnqp.png" tvg-chno="935" group-title="Entertainment",MBC Drama USA
+https://shd-gcp-live.edgenextcdn.net/live/bitmovin-mbc-drama-usa/ea2f5db904aff224b7066e59c7f585a2/index.m3u8
+#EXTINF:-1 tvg-id="MBCMasrUSA.us" tvg-name="MBC Masr USA" tvg-logo="https://i.imgur.com/o2elx0u.png" tvg-chno="936" group-title="Entertainment",MBC Masr USA
+https://shd-gcp-live.edgenextcdn.net/live/bitmovin-mbc-masr-usa/cd8d40acdab28aac0582faa3bd3983f1/index.m3u8
 #EXTINF:-1 tvg-id="MBTV.us" tvg-name="MBTV" tvg-logo="https://i.imgur.com/LyqFr9E.png" tvg-chno="937" group-title="Entertainment",MBTV
 https://edge-f.swagit.com/live/miamibeachfl/live-1-a/playlist.m3u8
+#EXTINF:-1 tvg-id="MCN6MainChannel.us" tvg-name="MCN6 Main Channel" tvg-logo="https://i.imgur.com/j6IiysJ.png" tvg-chno="939" group-title="Entertainment",MCN6 Main Channel
+https://d18fcxaqfnwjhj.cloudfront.net/CDN_Ingest/MCN6_MAIN.smil/Playlist.m3u8
+#EXTINF:-1 tvg-id="MegaTV.us" tvg-name="Mega TV" tvg-logo="https://i.imgur.com/MiPdjSX.png" tvg-chno="940" group-title="Entertainment",Mega TV
+https://mdstrm.com/live-stream-playlist/67ed74e8af482ba71d47fd7b.m3u8
+#EXTINF:-1 tvg-id="MeritStreet.us" tvg-name="Merit Street" tvg-logo="https://static.wikia.nocookie.net/logopedia/images/1/1d/Merit_Street_Media_2024_1.svg/revision/latest/scale-to-width-down/512" tvg-chno="941" group-title="Entertainment",Merit Street
+https://d9069ugodwkju.cloudfront.net/Merit_Street.m3u8
+#EXTINF:-1 tvg-id="MetaleitorTV.us" tvg-name="Metaleitor TV" tvg-logo="https://new.opencaster.com/uploads/logos/logo_14_1752798826.png" tvg-chno="942" group-title="Entertainment",Metaleitor TV
+https://vs20.live.opencaster.com/metaleitortv_423d3342/index.m3u8
+#EXTINF:-1 tvg-id="MeTV.us" tvg-name="MeTV" tvg-logo="https://play-lh.googleusercontent.com/PO0C2_-FdOtMVn1rw_Q0_iystfcf6Ab8h1Q37P8fEgSLuAkQJBCI9kax_FIkUgXppgs4" tvg-chno="943" group-title="Entertainment",MeTV
+https://sr-live-weigel1.akamaized.net/out/v1/ec1a82ca1e6b438daf35445bfbec9ad8/index_5.m3u8
 #EXTINF:-1 tvg-id="MidnightPulp.us" tvg-name="Midnight Pulp" tvg-logo="https://provider-static.plex.tv/a/epg/channels/logos/gracenote/a1a2cdc3d6f0714c586e9959732580c7.png" tvg-chno="944" group-title="Entertainment",Midnight Pulp
 https://linear-897.frequency.stream/dist/cineverse/897/hls/master/playlist.m3u8
 #EXTINF:-1 tvg-id="MidpenMediaCenterChannel26.us" tvg-name="Midpen Media Center Channel 26" tvg-logo="https://i.imgur.com/aX1GkCD.png" tvg-chno="945" group-title="Entertainment",Midpen Media Center Channel 26
@@ -1297,10 +1483,18 @@ https://5c2974786200d.streamlock.net/live-chan30/ngrp:ch30_all/playlist.m3u8
 https://5c2974786200d.streamlock.net/live-chan75/ngrp:ch75_all/playlist.m3u8
 #EXTINF:-1 tvg-id="pluto-million-dollar-listing-vault" tvg-name="Million Dollar Listing Vault" tvg-logo="https://images.pluto.tv/channels/6549322e53fc97000838febc/tile.jpg?fill=blur&fit=fill&fm=jpg&h=150&q=75&w=600" tvg-chno="949" group-title="Entertainment",Million Dollar Listing Vault
 https://service-stitcher.clusters.pluto.tv/stitch/hls/channel/6549322e53fc97000838febc/master.m3u8?appName=web&appVersion=8.0.0&deviceType=web&deviceMake=Chrome&deviceModel=Chrome&deviceVersion=131.0&sid=12345678-1234-1234-1234-123456789012&deviceId=12345678-1234-1234-1234-123456789012&serverSideAds=true&deviceDNT=false
+#EXTINF:-1 tvg-id="MinisterioLaVozDeUnRemanenteTV.us" tvg-name="Ministerio La Voz De Un Remanente TV" tvg-logo="https://new.opencaster.com/uploads/logos/logo_188_1754869413.png" tvg-chno="950" group-title="Entertainment",Ministerio La Voz De Un Remanente TV
+https://vs20.live.opencaster.com/remanente_5925b089/index.m3u8
 #EXTINF:-1 tvg-id="MissionImpossible.us" tvg-name="Mission Impossible" tvg-logo="https://images.pluto.tv/channels/62ea43aa0c43540007f2db96/colorLogoPNG.png" tvg-chno="951" group-title="Entertainment",Mission Impossible
 https://service-stitcher.clusters.pluto.tv/stitch/hls/channel/5f77977bd924d80007eee60c/master.m3u8?appName=web&appVersion=8.0.0&deviceType=web&deviceMake=Chrome&deviceModel=Chrome&deviceVersion=131.0&sid=12345678-1234-1234-1234-123456789012&deviceId=12345678-1234-1234-1234-123456789012&serverSideAds=true&deviceDNT=false
+#EXTINF:-1 tvg-id="MissionTV.us" tvg-name="Mission TV" tvg-logo="https://i.imgur.com/Hb38BNo.png" tvg-chno="952" group-title="Entertainment",Mission TV
+https://6096a9cf11ae5.streamlock.net:1943/live/missiontv/playlist.m3u8
 #EXTINF:-1 tvg-id="Misteriossinresolver.us" tvg-name="Misterios sin resolver" tvg-logo="https://i.imgur.com/8mnvubb.png" tvg-chno="953" group-title="Entertainment",Misterios sin resolver
 https://service-stitcher.clusters.pluto.tv/stitch/hls/channel/5f4d882d5233170007ee880e/master.m3u8?appName=web&appVersion=8.0.0&deviceType=web&deviceMake=Chrome&deviceModel=Chrome&deviceVersion=131.0&sid=12345678-1234-1234-1234-123456789012&deviceId=12345678-1234-1234-1234-123456789012&serverSideAds=true&deviceDNT=false
+#EXTINF:-1 tvg-id="MNT.us" tvg-name="MNT" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/3/38/MyNetworkTV_2D_Logo.svg/960px-MyNetworkTV_2D_Logo.svg.png" tvg-chno="954" group-title="Entertainment",MNT
+https://live-streaming-mcdn.api.graylive.quickplay.com/woio-xos1-input-1/woio-xos1-input-1.isml/woio-xos1-input-1-audio_eng=96000-video=388000.m3u8
+#EXTINF:-1 tvg-id="MohabatTV.us" tvg-name="Mohabat TV" tvg-logo="https://i.imgur.com/tucTC1O.jpg" tvg-chno="955" group-title="Entertainment",Mohabat TV
+https://mohabathls.wns.live/hls/stream.m3u8
 #EXTINF:-1 tvg-id="MonroeCommunityMediaPublicAccessChannel.us" tvg-name="Monroe Community Media Public Access Channel" tvg-logo="https://i.imgur.com/gS4x0uX.png" tvg-chno="956" group-title="Entertainment",Monroe Community Media Public Access Channel
 https://reflect-monroe-public-access.cablecast.tv/live-3/live/stream-1/live.m3u8
 #EXTINF:-1 tvg-id="MonroeCountyTV.us" tvg-name="Monroe County TV" tvg-logo="https://i.imgur.com/YJfzdSu.png" tvg-chno="957" group-title="Entertainment",Monroe County TV
@@ -1317,6 +1511,8 @@ https://livestream.telvue.com/madrivervalleytv1/f7b44cfafd5c52223d5498196c8a2e7b
 https://livestream.telvue.com/madrivervalleytv2/f7b44cfafd5c52223d5498196c8a2e7b.sdp/playlist.m3u8
 #EXTINF:-1 tvg-id="MST3K.us" tvg-name="MST3K" tvg-logo="https://i.imgur.com/2LSdcga.png" tvg-chno="964" group-title="Entertainment",MST3K
 https://service-stitcher.clusters.pluto.tv/stitch/hls/channel/545943f1c9f133a519bbac92/master.m3u8?appName=web&appVersion=8.0.0&deviceType=web&deviceMake=Chrome&deviceModel=Chrome&deviceVersion=131.0&sid=12345678-1234-1234-1234-123456789012&deviceId=12345678-1234-1234-1234-123456789012&serverSideAds=true&deviceDNT=false
+#EXTINF:-1 tvg-id="MTC.us" tvg-name="MTC" tvg-logo="https://i.imgur.com/JxoAR4j.png" tvg-chno="965" group-title="Entertainment",MTC
+https://mtchls.wns.live/hls/stream.m3u8
 #EXTINF:-1 tvg-id="MTVBiggestPop.us" tvg-name="MTV Biggest Pop" tvg-logo="https://images.pluto.tv/channels/6047fbdbbb776a0007e7f2ff/colorLogoPNG.png" tvg-chno="967" group-title="Entertainment",MTV Biggest Pop
 https://service-stitcher.clusters.pluto.tv/stitch/hls/channel/5d14fd1a252d35decbc4080c/master.m3u8?appName=web&appVersion=8.0.0&deviceType=web&deviceMake=Chrome&deviceModel=Chrome&deviceVersion=131.0&sid=12345678-1234-1234-1234-123456789012&deviceId=12345678-1234-1234-1234-123456789012&serverSideAds=true&deviceDNT=false
 #EXTINF:-1 tvg-id="MTVPlutoTV.us" tvg-name="MTV Pluto TV" tvg-logo="https://images.pluto.tv/channels/5f1212fb81e85c00077ae9ef/colorLogoPNG_1759263027326.png" tvg-chno="976" group-title="Entertainment",MTV Pluto TV
@@ -1325,6 +1521,10 @@ https://service-stitcher.clusters.pluto.tv/stitch/hls/channel/5ca672f515a62078d2
 https://service-stitcher.clusters.pluto.tv/stitch/hls/channel/5d14fdb8ca91eedee1633117/master.m3u8?appName=web&appVersion=8.0.0&deviceType=web&deviceMake=Chrome&deviceModel=Chrome&deviceVersion=131.0&sid=12345678-1234-1234-1234-123456789012&deviceId=12345678-1234-1234-1234-123456789012&serverSideAds=true&deviceDNT=false
 #EXTINF:-1 tvg-id="pluto-murdoch-mysteries" tvg-name="Murdoch Mysteries" tvg-logo="https://images.pluto.tv/channels/6afb3e44365deb3f0203e1f2/tile.jpg?fill=blur&fit=fill&fm=jpg&h=150&q=75&w=600" tvg-chno="983" group-title="Entertainment",Murdoch Mysteries
 https://service-stitcher.clusters.pluto.tv/stitch/hls/channel/6afb3e44365deb3f0203e1f2/master.m3u8?appName=web&appVersion=8.0.0&deviceType=web&deviceMake=Chrome&deviceModel=Chrome&deviceVersion=131.0&sid=12345678-1234-1234-1234-123456789012&deviceId=12345678-1234-1234-1234-123456789012&serverSideAds=true&deviceDNT=false
+#EXTINF:-1 tvg-id="MuslimNetworkTV.us" tvg-name="Muslim Network TV" tvg-logo="" tvg-chno="984" group-title="Entertainment",Muslim Network TV
+https://afghantv.app/hls2/muslimnetwork/index.m3u8
+#EXTINF:-1 tvg-id="MysteryScienceTheater3000.us" tvg-name="Mystery Science Theater 3000" tvg-logo="https://i.imgur.com/8KWjY4o.png" tvg-chno="985" group-title="Entertainment",Mystery Science Theater 3000
+https://d1c73nj8qxp55a.cloudfront.net/Mystery_Science_Theater_3000.m3u8
 #EXTINF:-1 tvg-id="MysteryTV.us" tvg-name="Mystery TV" tvg-logo="" tvg-chno="986" group-title="Entertainment",Mystery TV
 https://aenetworks-mysterytv-rakuten.amagi.tv/playlist.m3u8
 #EXTINF:-1 tvg-id="Mythbusters.us" tvg-name="Mythbusters" tvg-logo="https://images.pluto.tv/channels/66e0b4866ad04d0008fff4d8/tile.jpg?fill=blur&fit=fill&fm=jpg&h=150&q=75&w=600" tvg-chno="987" group-title="Entertainment",Mythbusters
@@ -1360,9 +1560,17 @@ https://service-stitcher.clusters.pluto.tv/stitch/hls/channel/66ff0cf663292d0008
 #EXTINF:-1 tvg-id="Nosey.us" tvg-name="Nosey" tvg-logo="https://i.imgur.com/i5doCQK.png" tvg-chno="1008" group-title="Entertainment",Nosey
 https://service-stitcher.clusters.pluto.tv/stitch/hls/channel/5aec96ec5126c2157123c657/master.m3u8?appName=web&appVersion=8.0.0&deviceType=web&deviceMake=Chrome&deviceModel=Chrome&deviceVersion=131.0&sid=12345678-1234-1234-1234-123456789012&deviceId=12345678-1234-1234-1234-123456789012&serverSideAds=true&deviceDNT=false
 #EXTINF:-1 tvg-id="NRBTV.us" tvg-name="NRBTV" tvg-logo="https://i.imgur.com/zrx756t.png" tvg-chno="1010" group-title="Entertainment",NRBTV
-https://stream-us-east-1.getpublica.com/playlist.m3u8?network_id=15811
+https://uni6rtmp.tulix.tv/nrbnetwork/myStream.sdp/playlist.m3u8
 #EXTINF:-1 tvg-id="NTDTV.us" tvg-name="NTD TV" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/2/2b/NTD_Logo_with_symbol.svg/960px-NTD_Logo_with_symbol.svg.png" tvg-chno="1011" group-title="Entertainment",NTD TV
 https://ntd02.akamaized.net/HD-NY/index.m3u8
+#EXTINF:-1 tvg-id="NTDTVAsiaPacific.us" tvg-name="NTD TV Asia-Pacific" tvg-logo="" tvg-chno="1012" group-title="Entertainment",NTD TV Asia-Pacific
+https://live.ntdtv.com/aplive200/playlist.m3u8
+#EXTINF:-1 tvg-id="NTDTVChina.us" tvg-name="NTD TV China" tvg-logo="" tvg-chno="1013" group-title="Entertainment",NTD TV China
+https://live.ntdtv.com/cnlive900/playlist.m3u8
+#EXTINF:-1 tvg-id="Numbers.us" tvg-name="Numbers" tvg-logo="" tvg-chno="1014" group-title="Entertainment",Numbers
+https://jmp2.uk/plu-67f960c5441853fe50e7afc1.m3u8
+#EXTINF:-1 tvg-id="Numeros.us" tvg-name="Numeros" tvg-logo="" tvg-chno="1015" group-title="Entertainment",Numeros
+https://jmp2.uk/plu-67f960680072d6b187a0682e.m3u8
 #EXTINF:-1 tvg-id="OCNTV.us" tvg-name="OCN TV" tvg-logo="https://i.imgur.com/iSB5Obl.png" tvg-chno="1017" group-title="Entertainment",OCN TV
 https://5d12bc59c4748.streamlock.net/redirect/ocnbroadcasting.com/ocnbroadcasting2?type=m3u8
 #EXTINF:-1 tvg-id="Olelo49.us" tvg-name="Olelo 49" tvg-logo="https://i.imgur.com/4C5Xp8M.png" tvg-chno="1018" group-title="Entertainment",Olelo 49
@@ -1399,10 +1607,14 @@ https://service-stitcher.clusters.pluto.tv/stitch/hls/channel/6aab1f18c349e6a78b
 https://g5nl6xx5lpq6-hls-live.5centscdn.com/live1234/2621b29e501b445fabf227b086123b70.sdp/mono.m3u8
 #EXTINF:-1 tvg-id="PayameArameshTV.us" tvg-name="Payame Aramesh TV" tvg-logo="https://i.imgur.com/WaPr0t0.png" tvg-chno="1037" group-title="Entertainment",Payame Aramesh TV
 https://hls.keshishhamid.live/hls/stream.m3u8
+#EXTINF:-1 tvg-id="PBCTapeshTV.us" tvg-name="PBC Tapesh TV" tvg-logo="https://i.imgur.com/50JzsmH.png" tvg-chno="1038" group-title="Entertainment",PBC Tapesh TV
+https://iptv.tapesh.tv/tapesh/playlist.m3u8
 #EXTINF:-1 tvg-id="PBSAntiquesRoadshow.us" tvg-name="PBS Antiques Roadshow" tvg-logo="https://i.imgur.com/U9CYaok.png" tvg-chno="1040" group-title="Entertainment",PBS Antiques Roadshow
 https://service-stitcher.clusters.pluto.tv/stitch/hls/channel/636c2b3c55d2e700074105c4/master.m3u8?appName=web&appVersion=8.0.0&deviceType=web&deviceMake=Chrome&deviceModel=Chrome&deviceVersion=131.0&sid=12345678-1234-1234-1234-123456789012&deviceId=12345678-1234-1234-1234-123456789012&serverSideAds=true&deviceDNT=false
 #EXTINF:-1 tvg-id="PBSNature.us" tvg-name="PBS Nature" tvg-logo="https://i.imgur.com/Brry7cZ.png" tvg-chno="1041" group-title="Entertainment",PBS Nature
 https://service-stitcher.clusters.pluto.tv/stitch/hls/channel/640a64bd73e013000893d4e0/master.m3u8?appName=web&appVersion=8.0.0&deviceType=web&deviceMake=Chrome&deviceModel=Chrome&deviceVersion=131.0&sid=12345678-1234-1234-1234-123456789012&deviceId=12345678-1234-1234-1234-123456789012&serverSideAds=true&deviceDNT=false
+#EXTINF:-1 tvg-id="PBSTravel.us" tvg-name="PBS Travel" tvg-logo="https://i.imgur.com/A6GXhta.png" tvg-chno="1042" group-title="Entertainment",PBS Travel
+https://d3hqevbyoxtkoi.cloudfront.net/PBS_Travel.m3u8
 #EXTINF:-1 tvg-id="PCTChannel26.us" tvg-name="PCT Channel 26" tvg-logo="https://i.imgur.com/xJSya25.png" tvg-chno="1043" group-title="Entertainment",PCT Channel 26
 https://livestream.telvue.com/pacificaca2/f7b44cfafd5c52223d5498196c8a2e7b.sdp/playlist.m3u8
 #EXTINF:-1 tvg-id="PCTChannel27.us" tvg-name="PCT Channel 27" tvg-logo="https://i.imgur.com/b0ufMkd.png" tvg-chno="1044" group-title="Entertainment",PCT Channel 27
@@ -1478,7 +1690,7 @@ https://cdn3.wowza.com/5/UWpORHhLSEs5SkJs/psl/G0262_003/playlist.m3u8
 #EXTINF:-1 tvg-id="PursuitChannel.us" tvg-name="Pursuit Channel" tvg-logo="https://upload.wikimedia.org/wikipedia/en/d/d6/Pursuit_Channel_logo.png" tvg-chno="1126" group-title="Entertainment",Pursuit Channel
 https://a-cdn.klowdtv.com/live3/pursuit_720p/playlist.m3u8
 #EXTINF:-1 tvg-id="PursuitUP.us" tvg-name="PursuitUP" tvg-logo="https://i.imgur.com/5Vzwqts.png" tvg-chno="1127" group-title="Entertainment",PursuitUP
-https://linear-205.frequency.stream/dist/glewedtv/205/hls/master/playlist.m3u8
+https://d1p1siomv3cm7b.cloudfront.net/playlist.m3u8
 #EXTINF:-1 tvg-id="pluto-qello-concerts" tvg-name="Qello Concerts" tvg-logo="https://images.pluto.tv/channels/696998915a0ae9e1b563f0c6/tile.jpg?fill=blur&fit=fill&fm=jpg&h=150&q=75&w=600" tvg-chno="1128" group-title="Entertainment",Qello Concerts
 https://service-stitcher.clusters.pluto.tv/stitch/hls/channel/696998915a0ae9e1b563f0c6/master.m3u8?appName=web&appVersion=8.0.0&deviceType=web&deviceMake=Chrome&deviceModel=Chrome&deviceVersion=131.0&sid=12345678-1234-1234-1234-123456789012&deviceId=12345678-1234-1234-1234-123456789012&serverSideAds=true&deviceDNT=false
 #EXTINF:-1 tvg-id="pluto-quirky-af" tvg-name="Quirky AF" tvg-logo="https://images.pluto.tv/channels/6a4fd9f5445cbf6c14ae3ea2/tile.jpg?fill=blur&fit=fill&fm=jpg&h=150&q=75&w=600" tvg-chno="1129" group-title="Entertainment",Quirky AF
@@ -1489,10 +1701,18 @@ https://653db23c.wurl.com/v1/qvc_samsung/vizio_us/latest/main/hls/playlist.m3u8
 https://qvc-amd-live.akamaized.net/hls/live/2034113/lsqvc2us/master.m3u8
 #EXTINF:-1 tvg-id="QVC3.us" tvg-name="QVC3" tvg-logo="https://i.imgur.com/edswdOO.png" tvg-chno="1132" group-title="Entertainment",QVC3
 https://qvc-amd-live.akamaized.net/hls/live/2034113/lsqvc3us/master.m3u8
+#EXTINF:-1 tvg-id="RadiantTV.us" tvg-name="RadiantTV" tvg-logo="https://static.wixstatic.com/media/ba7a6c_6cc667c69cf24b94934b9d7f2e9853a5~mv2.png" tvg-chno="1133" group-title="Entertainment",RadiantTV
+https://rpn.bozztv.com/radiant/radiant/radiant/index.m3u8
+#EXTINF:-1 tvg-id="RadioyTelevisionMarti.us" tvg-name="Radio y Television Marti" tvg-logo="https://i.imgur.com/J2ZMa4g.png" tvg-chno="1138" group-title="Entertainment",Radio y Television Marti
+https://ocb-ingest.akamaized.net/hls/live/2037032/tvmc01/playlist.m3u8
+#EXTINF:-1 tvg-id="RaheNejatTV.us" tvg-name="Rahe Nejat TV" tvg-logo="" tvg-chno="1140" group-title="Entertainment",Rahe Nejat TV
+https://hls.rahenejat.live/hls/stream.m3u8
 #EXTINF:-1 tvg-id="RakutenViki.us" tvg-name="Rakuten Viki" tvg-logo="" tvg-chno="1142" group-title="Entertainment",Rakuten Viki
 https://fd18f1cadd404894a31a3362c5f319bd.mediatailor.us-east-1.amazonaws.com/v1/master/04fd913bb278d8775298c26fdca9d9841f37601f/RakutenTV-eu_RakutenViki-1/playlist.m3u8
 #EXTINF:-1 tvg-id="RCTV.us" tvg-name="RCTV" tvg-logo="https://i.imgur.com/DWwequ0.png" tvg-chno="1143" group-title="Entertainment",RCTV
 https://livestream.telvue.com/riflecmttv2/f7b44cfafd5c52223d5498196c8a2e7b.sdp/playlist.m3u8
+#EXTINF:-1 tvg-id="RCTV3.us" tvg-name="RCTV3" tvg-logo="https://i.imgur.com/TvFKG35.png" tvg-chno="1144" group-title="Entertainment",RCTV3
+https://vod.cityofrc.us/live-6/live/stream-1/live.m3u8
 #EXTINF:-1 tvg-id="pluto-real-housewives-vault" tvg-name="Real Housewives Vault" tvg-logo="https://images.pluto.tv/channels/6549316d2c1d330008631496/tile.jpg?fill=blur&fit=fill&fm=jpg&h=150&q=75&w=600" tvg-chno="1145" group-title="Entertainment",Real Housewives Vault
 https://service-stitcher.clusters.pluto.tv/stitch/hls/channel/6549316d2c1d330008631496/master.m3u8?appName=web&appVersion=8.0.0&deviceType=web&deviceMake=Chrome&deviceModel=Chrome&deviceVersion=131.0&sid=12345678-1234-1234-1234-123456789012&deviceId=12345678-1234-1234-1234-123456789012&serverSideAds=true&deviceDNT=false
 #EXTINF:-1 tvg-id="RealLifeNetwork.us" tvg-name="Real Life Network" tvg-logo="https://i.imgur.com/spffjYg.png" tvg-chno="1146" group-title="Entertainment",Real Life Network
@@ -1501,6 +1721,8 @@ https://300abc84139140e9b7942f8bfa6edc1a.mediatailor.us-west-2.amazonaws.com/v1/
 https://a-cdn.klowdtv.com/live2/recipetv_720p/playlist.m3u8
 #EXTINF:-1 tvg-id="RetroTV.us" tvg-name="Retro TV" tvg-logo="https://i.imgur.com/ofairB5.png" tvg-chno="1148" group-title="Entertainment",Retro TV
 https://freecast-lukentvlive.vgcdn.net/out/v1/665e9f91614b43b0a0654e9317f1d9f3/index.m3u8
+#EXTINF:-1 tvg-id="RevandRoll.us" tvg-name="Rev and Roll" tvg-logo="" tvg-chno="1149" group-title="Entertainment",Rev and Roll
+https://d39nqr4d4h6cv6.cloudfront.net/master.m3u8
 #EXTINF:-1 tvg-id="Revry.us" tvg-name="Revry" tvg-logo="https://i.imgur.com/XuTUaq4.png" tvg-chno="1150" group-title="Entertainment",Revry
 https://service-stitcher.clusters.pluto.tv/stitch/hls/channel/674f735a2fb8a100087bf253/master.m3u8?appName=web&appVersion=8.0.0&deviceType=web&deviceMake=Chrome&deviceModel=Chrome&deviceVersion=131.0&sid=12345678-1234-1234-1234-123456789012&deviceId=12345678-1234-1234-1234-123456789012&serverSideAds=true&deviceDNT=false
 #EXTINF:-1 tvg-id="RevryLatinX.us" tvg-name="Revry LatinX" tvg-logo="https://admin.worldlivetv.stream/upload/files/thumbnail/vuth_1676133370_91639_20154.png" tvg-chno="1151" group-title="Entertainment",Revry LatinX
@@ -1537,10 +1759,14 @@ https://service-stitcher.clusters.pluto.tv/stitch/hls/channel/637e55347427a40007
 https://pb-olm46bexcljjf.akamaized.net/Samsung_Wild_Life.m3u8
 #EXTINF:-1 tvg-id="SBNTV.us" tvg-name="SBN TV" tvg-logo="https://i.imgur.com/XLGIz2O.png" tvg-chno="1171" group-title="Entertainment",SBN TV
 https://watch.sardius.media/channels/Ea867F3e1F56B06/site_c5402f016A/live.m3u8
+#EXTINF:-1 tvg-id="SBNTVGlobal.us" tvg-name="SBN TV Global" tvg-logo="" tvg-chno="1172" group-title="Entertainment",SBN TV Global
+https://watch.sardius.media/channels/Ea867F3e1F56B06/site_8D363D13Eb/live.m3u8
+#EXTINF:-1 tvg-id="SBNTVInternational.us" tvg-name="SBN TV International" tvg-logo="" tvg-chno="1173" group-title="Entertainment",SBN TV International
+https://watch.sardius.media/channels/Ea867F3e1F56B06/site_09a4778E89/live.m3u8
 #EXTINF:-1 tvg-id="SchwabNetwork.us" tvg-name="Schwab Network" tvg-logo="https://i.imgur.com/zmQnKV6.png" tvg-chno="1174" group-title="Entertainment",Schwab Network
 https://content.uplynk.com/channel/f9aafa1f132e40af9b9e7238bc18d128.m3u8
 #EXTINF:-1 tvg-id="ScientologyNetwork.us" tvg-name="Scientology Network" tvg-logo="https://i.imgur.com/HOYF8NA.png" tvg-chno="1175" group-title="Entertainment",Scientology Network
-https://stream-losangeles.scientology.org/master.m3u8
+https://stream6.scientology.org/master.m3u8
 #EXTINF:-1 tvg-id="ScottsdaleChannel11.us" tvg-name="Scottsdale Channel 11" tvg-logo="https://i.imgur.com/lfE6Q9i.png" tvg-chno="1176" group-title="Entertainment",Scottsdale Channel 11
 https://cdn3.wowza.com/5/RXJNMFI3VlVkOEFP/scottsdale/G0040_007/chunklist.m3u8
 #EXTINF:-1 tvg-id="ScreamboxTV.us" tvg-name="Screambox TV" tvg-logo="https://i.imgur.com/MghRT59.png" tvg-chno="1177" group-title="Entertainment",Screambox TV
@@ -1555,10 +1781,14 @@ https://streaming.onnethn.com/SEMILLITAS/index.m3u8
 https://cdn3.wowza.com/5/ZFdxUW9BQWt2UWRL/sanfrancisco/G0051_048/playlist.m3u8
 #EXTINF:-1 tvg-id="SFGovTV2.us" tvg-name="SFGovTV2" tvg-logo="https://i.imgur.com/SOk5m5B.png" tvg-chno="1184" group-title="Entertainment",SFGovTV2
 https://cdn3.wowza.com/5/ZFdxUW9BQWt2UWRL/sanfrancisco/G0051_050/playlist.m3u8
+#EXTINF:-1 tvg-id="SGTN49.us" tvg-name="SGTN-49" tvg-logo="https://i.imgur.com/4fbJRWW.png" tvg-chno="1185" group-title="Entertainment",SGTN-49
+https://rpn.bozztv.com/gusa/gusa-stgn/index.m3u8
 #EXTINF:-1 tvg-id="Shabakeh7.us" tvg-name="Shabakeh 7" tvg-logo="https://i.imgur.com/oHmh5Jb.png" tvg-chno="1187" group-title="Entertainment",Shabakeh 7
 https://sh7hls.wns.live/hls/stream.m3u8
 #EXTINF:-1 tvg-id="ShalomWorld.us" tvg-name="Shalom World" tvg-logo="" tvg-chno="1189" group-title="Entertainment",Shalom World
-https://broadcaster-1.cclouds.in/srt-2/channel2_abr/playlist.m3u8
+https://broadcaster-1.cclouds.in/srt/channel1_abr/playlist.m3u8
+#EXTINF:-1 tvg-id="ShalomWorldPrayer.us" tvg-name="Shalom World Prayer" tvg-logo="" tvg-chno="1190" group-title="Entertainment",Shalom World Prayer
+https://broadcaster-1.cclouds.in/srt-4/channel4_abr/playlist.m3u8
 #EXTINF:-1 tvg-id="ShopLC.us" tvg-name="Shop LC" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/6/69/ShopHQ_2019_Logo.png" tvg-chno="1192" group-title="Entertainment",Shop LC
 https://service-stitcher.clusters.pluto.tv/stitch/hls/channel/68ee9a999938143525bfc385/master.m3u8?appName=web&appVersion=8.0.0&deviceType=web&deviceMake=Chrome&deviceModel=Chrome&deviceVersion=131.0&sid=12345678-1234-1234-1234-123456789012&deviceId=12345678-1234-1234-1234-123456789012&serverSideAds=true&deviceDNT=false
 #EXTINF:-1 tvg-id="ShoutFactoryTV.us" tvg-name="Shout! Factory TV" tvg-logo="https://i.imgur.com/AgoGr6y.png" tvg-chno="1193" group-title="Entertainment",Shout! Factory TV
@@ -1567,6 +1797,10 @@ https://d1s1wrpgemt9re.cloudfront.net/Shout_TV.m3u8
 https://service-stitcher.clusters.pluto.tv/stitch/hls/channel/633354b63df9700007f6a1b7/master.m3u8?appName=web&appVersion=8.0.0&deviceType=web&deviceMake=Chrome&deviceModel=Chrome&deviceVersion=131.0&sid=12345678-1234-1234-1234-123456789012&deviceId=12345678-1234-1234-1234-123456789012&serverSideAds=true&deviceDNT=false
 #EXTINF:-1 tvg-id="SketchyAF.us" tvg-name="Sketchy AF" tvg-logo="https://images.pluto.tv/channels/67882c1c7b11714b795c2008/colorLogoPNG.png" tvg-chno="1195" group-title="Entertainment",Sketchy AF
 https://service-stitcher.clusters.pluto.tv/stitch/hls/channel/67882c1c7b11714b795c2008/master.m3u8?appName=web&appVersion=8.0.0&deviceType=web&deviceMake=Chrome&deviceModel=Chrome&deviceVersion=131.0&sid=12345678-1234-1234-1234-123456789012&deviceId=12345678-1234-1234-1234-123456789012&serverSideAds=true&deviceDNT=false
+#EXTINF:-1 tvg-id="SLOCountyChannel21.us" tvg-name="SLO County Channel 21" tvg-logo="https://i.imgur.com/CyQ472C.png" tvg-chno="1196" group-title="Entertainment",SLO County Channel 21
+https://agp-nimble.streamguys1.com/SLOC/SLOC/playlist.m3u8
+#EXTINF:-1 tvg-id="SmartLifeStyleTV.us" tvg-name="Smart LifeStyle TV" tvg-logo="https://i.imgur.com/kHFlTEy.png" tvg-chno="1197" group-title="Entertainment",Smart LifeStyle TV
+https://brightstar-sls-pull-secure.akamaized.net/brightstarsls/stream.m3u8
 #EXTINF:-1 tvg-id="SMCTVChannel23.us" tvg-name="SMCTV Channel 23" tvg-logo="https://i.imgur.com/J2SKPoY.png" tvg-chno="1198" group-title="Entertainment",SMCTV Channel 23
 https://livestream.telvue.com/santamariactv1/f7b44cfafd5c52223d5498196c8a2e7b.sdp/playlist.m3u8
 #EXTINF:-1 tvg-id="SMCTVChannel25.us" tvg-name="SMCTV Channel 25" tvg-logo="https://i.imgur.com/5jBOsTc.png" tvg-chno="1199" group-title="Entertainment",SMCTV Channel 25
@@ -1597,6 +1831,8 @@ https://service-stitcher.clusters.pluto.tv/stitch/hls/channel/695c32671ca20bb8ca
 https://service-stitcher.clusters.pluto.tv/stitch/hls/channel/620bfa7df72827000703ddb1/master.m3u8?appName=web&appVersion=8.0.0&deviceType=web&deviceMake=Chrome&deviceModel=Chrome&deviceVersion=131.0&sid=12345678-1234-1234-1234-123456789012&deviceId=12345678-1234-1234-1234-123456789012&serverSideAds=true&deviceDNT=false
 #EXTINF:-1 tvg-id="pluto-djazz" tvg-name="Stingray DJAZZ" tvg-logo="https://images.pluto.tv/channels/696689d13b9ce349c9be3a18/tile.jpg?fill=blur&fit=fill&fm=jpg&h=150&q=75&w=600" tvg-chno="1215" group-title="Entertainment",Stingray DJAZZ
 https://service-stitcher.clusters.pluto.tv/stitch/hls/channel/696689d13b9ce349c9be3a18/master.m3u8?appName=web&appVersion=8.0.0&deviceType=web&deviceMake=Chrome&deviceModel=Chrome&deviceVersion=131.0&sid=12345678-1234-1234-1234-123456789012&deviceId=12345678-1234-1234-1234-123456789012&serverSideAds=true&deviceDNT=false
+#EXTINF:-1 tvg-id="StingrayGreatestHolidayHits.us" tvg-name="Stingray Greatest Holiday Hits" tvg-logo="https://i.imgur.com/Hz2d6og.png" tvg-chno="1216" group-title="Entertainment",Stingray Greatest Holiday Hits
+https://d39g1vxj2ef6in.cloudfront.net/v1/manifest/3fec3e5cac39a52b2132f9c66c83dae043dc17d4/prod-rakuten-stitched/54947915-6504-4548-aaef-eabd451f8607/1.m3u8
 #EXTINF:-1 tvg-id="pluto-holidayscapes" tvg-name="Stingray Holidayscapes" tvg-logo="https://images.pluto.tv/channels/66ff1d5a565d3a000892bdcd/tile.jpg?fill=blur&fit=fill&fm=jpg&h=150&q=75&w=600" tvg-chno="1217" group-title="Entertainment",Stingray Holidayscapes
 https://service-stitcher.clusters.pluto.tv/stitch/hls/channel/66ff1d5a565d3a000892bdcd/master.m3u8?appName=web&appVersion=8.0.0&deviceType=web&deviceMake=Chrome&deviceModel=Chrome&deviceVersion=131.0&sid=12345678-1234-1234-1234-123456789012&deviceId=12345678-1234-1234-1234-123456789012&serverSideAds=true&deviceDNT=false
 #EXTINF:-1 tvg-id="pluto-storage-wars" tvg-name="Storage Wars by A&E" tvg-logo="https://images.pluto.tv/channels/6887aaf4e3703b7d42b71a1e/tile.jpg?fill=blur&fit=fill&fm=jpg&h=150&q=75&w=600" tvg-chno="1218" group-title="Entertainment",Storage Wars by A&E
@@ -1633,6 +1869,8 @@ https://d6ef3usc6d9cl.cloudfront.net/Tastemade_Travel.m3u8
 https://a-cdn.klowdtv.com/live3/tbn_720p/playlist.m3u8
 #EXTINF:-1 tvg-id="TBNArmenia.us" tvg-name="TBN Armenia" tvg-logo="https://i.imgur.com/U5XsT3j.png" tvg-chno="1238" group-title="Entertainment",TBN Armenia
 https://164475.gvideo.io/mpegts/164475_650646/master_mpegts.m3u8
+#EXTINF:-1 tvg-id="TBNPacific.us" tvg-name="TBN Pacific" tvg-logo="https://i.imgur.com/yWJTxKk.png" tvg-chno="1240" group-title="Entertainment",TBN Pacific
+https://broadcast.tbnpacific.org.au:4430/stream/TBNPacificTV/playlist.m3u8
 #EXTINF:-1 tvg-id="TBNUkraine.us" tvg-name="TBN Ukraine" tvg-logo="https://i.imgur.com/PhbrGyM.png" tvg-chno="1241" group-title="Entertainment",TBN Ukraine
 https://5d23269b3ec0c.streamlock.net/WEB_Ukraine24/ngrp:Ukraine24.stream-adaptive/playlist.m3u8
 #EXTINF:-1 tvg-id="TBS.us" tvg-name="TBS" tvg-logo="https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2c/TBS_2020.svg/960px-TBS_2020.svg.png" tvg-chno="1242" group-title="Entertainment",TBS
@@ -1641,6 +1879,8 @@ https://turnerlive.warnermediacdn.com/hls/live/2023172/tbseast/slate/VIDEO_0_356
 https://d16yptpbiuldtt.cloudfront.net/0b4ebb8be00f40ee83c024f661a85dcd/index.m3u8
 #EXTINF:-1 tvg-id="pluto-teen-wolf-ptv4" tvg-name="Teen Wolf" tvg-logo="https://images.pluto.tv/channels/6a15c9cfee864509203dd2af/tile.jpg?fill=blur&fit=fill&fm=jpg&h=150&q=75&w=600" tvg-chno="1245" group-title="Entertainment",Teen Wolf
 https://service-stitcher.clusters.pluto.tv/stitch/hls/channel/6a15c9cfee864509203dd2af/master.m3u8?appName=web&appVersion=8.0.0&deviceType=web&deviceMake=Chrome&deviceModel=Chrome&deviceVersion=131.0&sid=12345678-1234-1234-1234-123456789012&deviceId=12345678-1234-1234-1234-123456789012&serverSideAds=true&deviceDNT=false
+#EXTINF:-1 tvg-id="TeleBoston.us" tvg-name="Tele Boston" tvg-logo="https://i.imgur.com/xeTtup8.png" tvg-chno="1246" group-title="Entertainment",Tele Boston
+https://tv2.fastcast4u.com:3238/live/radiotelebostonlive.m3u8
 #EXTINF:-1 tvg-id="Telecyan.us" tvg-name="Telecyan" tvg-logo="" tvg-chno="1248" group-title="Entertainment",Telecyan
 https://183.giatvcdn.com/giatvplayout7/giatv-211227/playlist.m3u8
 #EXTINF:-1 tvg-id="TelevisionCaribe.us" tvg-name="Television Caribe" tvg-logo="" tvg-chno="1250" group-title="Entertainment",Television Caribe
@@ -1661,6 +1901,8 @@ https://service-stitcher.clusters.pluto.tv/stitch/hls/channel/60f75178e7f8aa0007
 https://linear-1080.frequency.stream/dist/cineverse/1080/hls/master/playlist.m3u8
 #EXTINF:-1 tvg-id="TheAsylum.us" tvg-name="The Asylum" tvg-logo="https://i.imgur.com/dx9tt1B.png" tvg-chno="1258" group-title="Entertainment",The Asylum
 https://d1i3g4v4xlfhad.cloudfront.net/The_Asylum.m3u8
+#EXTINF:-1 tvg-id="TheBeverlyHillbillies.us" tvg-name="The Beverly Hillbillies" tvg-logo="" tvg-chno="1259" group-title="Entertainment",The Beverly Hillbillies
+https://jmp2.uk/plu-6565fefdc917a50008485cc6.m3u8
 #EXTINF:-1 tvg-id="TheBobRossChannel.us" tvg-name="The Bob Ross Channel" tvg-logo="https://images.pluto.tv/channels/5f36d726234ce10007784f2a/tile.jpg?fill=blur&fit=fill&fm=jpg&h=150&q=75&w=600" tvg-chno="1260" group-title="Entertainment",The Bob Ross Channel
 https://service-stitcher.clusters.pluto.tv/stitch/hls/channel/5f36d726234ce10007784f2a/master.m3u8?appName=web&appVersion=8.0.0&deviceType=web&deviceMake=Chrome&deviceModel=Chrome&deviceVersion=131.0&sid=12345678-1234-1234-1234-123456789012&deviceId=12345678-1234-1234-1234-123456789012&serverSideAds=true&deviceDNT=false
 #EXTINF:-1 tvg-id="pluto-the-brady-bunch" tvg-name="The Brady Bunch" tvg-logo="https://images.pluto.tv/channels/68e40b54cba140ddfe5fb3b5/tile.jpg?fill=blur&fit=fill&fm=jpg&h=150&q=75&w=600" tvg-chno="1261" group-title="Entertainment",The Brady Bunch
@@ -1687,16 +1929,22 @@ https://service-stitcher.clusters.pluto.tv/stitch/hls/channel/64dab9df3d48f40008
 https://service-stitcher.clusters.pluto.tv/stitch/hls/channel/6283d51144ad8f0007fa382d/master.m3u8?appName=web&appVersion=8.0.0&deviceType=web&deviceMake=Chrome&deviceModel=Chrome&deviceVersion=131.0&sid=12345678-1234-1234-1234-123456789012&deviceId=12345678-1234-1234-1234-123456789012&serverSideAds=true&deviceDNT=false
 #EXTINF:-1 tvg-id="pluto-the-lone-ranger" tvg-name="The Lone Ranger" tvg-logo="https://images.pluto.tv/channels/65a6dafb7bdc8d0008473c85/tile.jpg?fill=blur&fit=fill&fm=jpg&h=150&q=75&w=600" tvg-chno="1275" group-title="Entertainment",The Lone Ranger
 https://service-stitcher.clusters.pluto.tv/stitch/hls/channel/65a6dafb7bdc8d0008473c85/master.m3u8?appName=web&appVersion=8.0.0&deviceType=web&deviceMake=Chrome&deviceModel=Chrome&deviceVersion=131.0&sid=12345678-1234-1234-1234-123456789012&deviceId=12345678-1234-1234-1234-123456789012&serverSideAds=true&deviceDNT=false
+#EXTINF:-1 tvg-id="TheLoop.us" tvg-name="The Loop" tvg-logo="https://i.imgur.com/iyYLuJj.png" tvg-chno="1276" group-title="Entertainment",The Loop
+https://tgn.bozztv.com/watc57/watc57-theloop/watc57-theloop/index.m3u8
 #EXTINF:-1 tvg-id="TheLoveBoat.us" tvg-name="The Love Boat" tvg-logo="https://images.pluto.tv/channels/62e91563ce7ce300076f917e/colorLogoPNG.png" tvg-chno="1277" group-title="Entertainment",The Love Boat
 https://service-stitcher.clusters.pluto.tv/stitch/hls/channel/5f7794a788d29000079d2f07/master.m3u8?appName=web&appVersion=8.0.0&deviceType=web&deviceMake=Chrome&deviceModel=Chrome&deviceVersion=131.0&sid=12345678-1234-1234-1234-123456789012&deviceId=12345678-1234-1234-1234-123456789012&serverSideAds=true&deviceDNT=false
 #EXTINF:-1 tvg-id="pluto-the-martha-stewart-channel" tvg-name="The Martha Stewart Channel" tvg-logo="https://images.pluto.tv/channels/67c62ac2095aea2ec805eb34/tile.jpg?fill=blur&fit=fill&fm=jpg&h=150&q=75&w=600" tvg-chno="1278" group-title="Entertainment",The Martha Stewart Channel
 https://service-stitcher.clusters.pluto.tv/stitch/hls/channel/67c62ac2095aea2ec805eb34/master.m3u8?appName=web&appVersion=8.0.0&deviceType=web&deviceMake=Chrome&deviceModel=Chrome&deviceVersion=131.0&sid=12345678-1234-1234-1234-123456789012&deviceId=12345678-1234-1234-1234-123456789012&serverSideAds=true&deviceDNT=false
 #EXTINF:-1 tvg-id="TheMontereyChannel.us" tvg-name="The Monterey Channel" tvg-logo="https://i.imgur.com/400m3ow.png" tvg-chno="1279" group-title="Entertainment",The Monterey Channel
 https://dlttx48mxf9m3.cloudfront.net/vod_clients/amp/live/ch3/video.m3u8
+#EXTINF:-1 tvg-id="TheNanny.us" tvg-name="The Nanny" tvg-logo="" tvg-chno="1280" group-title="Entertainment",The Nanny
+https://jmp2.uk/plu-6391cef9edb23c0008598cee.m3u8
 #EXTINF:-1 tvg-id="TheNowNetwork.us" tvg-name="The Now Network" tvg-logo="https://i.imgur.com/Wp6d0F8.png" tvg-chno="1281" group-title="Entertainment",The Now Network
 https://mediaprod1.nowcast.cc:5443/LiveApp/streams/anZPy7eaVWLyDMZB1697488814699.m3u8
 #EXTINF:-1 tvg-id="ThePeninsulaChannel.us" tvg-name="The Peninsula Channel" tvg-logo="https://i.imgur.com/Ybp6YKD.png" tvg-chno="1282" group-title="Entertainment",The Peninsula Channel
 https://dlttx48mxf9m3.cloudfront.net/vod_clients/amp/live/ch5/video.m3u8
+#EXTINF:-1 tvg-id="ThePointTelevsionNetwork.us" tvg-name="The Point Televsion Network" tvg-logo="https://i.imgur.com/2LWc0OG.png" tvg-chno="1283" group-title="Entertainment",The Point Televsion Network
+https://tgn.bozztv.com/watc57/watc57-2/watc57-2/index.m3u8
 #EXTINF:-1 tvg-id="ThePriceIsRight.us" tvg-name="The Price Is Right" tvg-logo="https://images.pluto.tv/channels/64c2214c2a7f2200089a0c4b/colorLogoPNG.png" tvg-chno="1284" group-title="Entertainment",The Price Is Right
 https://service-stitcher.clusters.pluto.tv/stitch/hls/channel/643f035d5a0cd50008361534/master.m3u8?appName=web&appVersion=8.0.0&deviceType=web&deviceMake=Chrome&deviceModel=Chrome&deviceVersion=131.0&sid=12345678-1234-1234-1234-123456789012&deviceId=12345678-1234-1234-1234-123456789012&serverSideAds=true&deviceDNT=false
 #EXTINF:-1 tvg-id="ThePriceIsRightTheBarkerEra.us" tvg-name="The Price Is Right: The Barker Era" tvg-logo="https://i.imgur.com/LuE8Wl4.png" tvg-chno="1285" group-title="Entertainment",The Price Is Right: The Barker Era
@@ -1712,11 +1960,13 @@ https://wggstv16.ddns.net:9953/hls/walk1.m3u8
 #EXTINF:-1 tvg-id="TheWalkingDeadUniverse.us" tvg-name="The Walking Dead Universe" tvg-logo="https://i.imgur.com/IwJ5Pnc.png" tvg-chno="1290" group-title="Entertainment",The Walking Dead Universe
 https://service-stitcher.clusters.pluto.tv/stitch/hls/channel/62fa8176b9884200074ef5ae/master.m3u8?appName=web&appVersion=8.0.0&deviceType=web&deviceMake=Chrome&deviceModel=Chrome&deviceVersion=131.0&sid=12345678-1234-1234-1234-123456789012&deviceId=12345678-1234-1234-1234-123456789012&serverSideAds=true&deviceDNT=false
 #EXTINF:-1 tvg-id="TheWeatherChannel.us" tvg-name="The Weather Channel" tvg-logo="https://i.imgur.com/PIaNjfa.png" tvg-chno="1291" group-title="Entertainment",The Weather Channel
-https://a-cdn.klowdtv.com/live2/theweatherchannel_720p/playlist.m3u8
+https://twcprod-live.twc-tv.com/v1/manifest/b4d4d63a49309cc5140171fb2e92485c31be1e9e/DSP_6228e4760505741a116f1ba2_twcprod-live/6bf09ce5-366b-463c-b67e-c4b799f73c3f/4.m3u8
 #EXTINF:-1 tvg-id="TheWordNetwork.us" tvg-name="The Word Network" tvg-logo="https://i.imgur.com/ltFBrrj.png" tvg-chno="1292" group-title="Entertainment",The Word Network
 https://clouditize.piksel.tech/hls/live/2043070/ClouditizeStream1/playlist.m3u8
 #EXTINF:-1 tvg-id="pluto-the-x-files" tvg-name="The X-Files" tvg-logo="https://images.pluto.tv/channels/6913e381b6bf26bb6e798c13/tile.jpg?fill=blur&fit=fill&fm=jpg&h=150&q=75&w=600" tvg-chno="1293" group-title="Entertainment",The X-Files
 https://service-stitcher.clusters.pluto.tv/stitch/hls/channel/6913e381b6bf26bb6e798c13/master.m3u8?appName=web&appVersion=8.0.0&deviceType=web&deviceMake=Chrome&deviceModel=Chrome&deviceVersion=131.0&sid=12345678-1234-1234-1234-123456789012&deviceId=12345678-1234-1234-1234-123456789012&serverSideAds=true&deviceDNT=false
+#EXTINF:-1 tvg-id="theDoveTV.us" tvg-name="theDove TV" tvg-logo="https://i.imgur.com/ULtuRsj.png" tvg-chno="1294" group-title="Entertainment",theDove TV
+https://thedovetv.bozztv.com/thedovetv/thedovetv/index.m3u8
 #EXTINF:-1 tvg-id="TheGrioTV.us" tvg-name="TheGrio TV" tvg-logo="https://i.imgur.com/8nqbi9b.png" tvg-chno="1295" group-title="Entertainment",TheGrio TV
 https://a-cdn.klowdtv.com/live2/thegrio_720p/playlist.m3u8
 #EXTINF:-1 tvg-id="pluto-third-watch" tvg-name="Third Watch" tvg-logo="https://images.pluto.tv/channels/6ad7a8411beb399aadd298d3/tile.jpg?fill=blur&fit=fill&fm=jpg&h=150&q=75&w=600" tvg-chno="1296" group-title="Entertainment",Third Watch
@@ -1761,18 +2011,60 @@ https://linear-188.frequency.stream/dist/glewedtv/188/hls/master/playlist.m3u8
 https://turnerlive.warnermediacdn.com/hls/live/2023176/trueast/slate/VIDEO_0_3564000.m3u8
 #EXTINF:-1 tvg-id="TSTV.us" tvg-name="TSTV" tvg-logo="" tvg-chno="1317" group-title="Entertainment",TSTV
 https://reflector.watchtstv.com/hls/livestream.m3u8
+#EXTINF:-1 tvg-id="TVHispanic.us" tvg-name="TV Hispanic" tvg-logo="https://i.imgur.com/eThe0io.png" tvg-chno="1318" group-title="Entertainment",TV Hispanic
+https://livetv.305streamhd.com:3504/live/tvhispaniclive.m3u8
 #EXTINF:-1 tvg-id="TVLandSitcoms.us" tvg-name="TV Land Sitcoms" tvg-logo="https://i.imgur.com/phHHs7l.png" tvg-chno="1319" group-title="Entertainment",TV Land Sitcoms
 https://service-stitcher.clusters.pluto.tv/stitch/hls/channel/61bd0b57872c650008ed2e38/master.m3u8?appName=web&appVersion=8.0.0&deviceType=web&deviceMake=Chrome&deviceModel=Chrome&deviceVersion=131.0&sid=12345678-1234-1234-1234-123456789012&deviceId=12345678-1234-1234-1234-123456789012&serverSideAds=true&deviceDNT=false
 #EXTINF:-1 tvg-id="TVQuisqueya.us" tvg-name="TV Quisqueya" tvg-logo="https://i.imgur.com/G7X4LQI.png" tvg-chno="1320" group-title="Entertainment",TV Quisqueya
 https://cloud5.livescast.com:19360/canaltvquisqueya/canaltvquisqueya.m3u8
 #EXTINF:-1 tvg-id="TV4.us" tvg-name="TV4" tvg-logo="https://i.imgur.com/CRvQ6sF.png" tvg-chno="1321" group-title="Entertainment",TV4
 https://cdn3.wowza.com/5/UWpORHhLSEs5SkJs/bullheadcity/G0860_002/playlist.m3u8
+#EXTINF:-1 tvg-id="TVSCipherNetwork.us" tvg-name="TVS Cipher Network" tvg-logo="https://i.imgur.com/yyz1S2W.png" tvg-chno="1322" group-title="Entertainment",TVS Cipher Network
+https://rpn.bozztv.com/gusa/gusa-tvsmystery/index.m3u8
+#EXTINF:-1 tvg-id="TVSClassicMovies.us" tvg-name="TVS Classic Movies" tvg-logo="https://i.imgur.com/st1xMsw.png" tvg-chno="1323" group-title="Entertainment",TVS Classic Movies
+https://rpn.bozztv.com/gusa/gusa-tvsclassicmovies/index.m3u8
+#EXTINF:-1 tvg-id="TVSComedyNetwork.us" tvg-name="TVS Comedy Network" tvg-logo="https://i.imgur.com/rXORbti.png" tvg-chno="1324" group-title="Entertainment",TVS Comedy Network
+https://rpn.bozztv.com/gusa/gusa-tvscomedy/index.m3u8
+#EXTINF:-1 tvg-id="TVSConsumerDirect.us" tvg-name="TVS Consumer Direct" tvg-logo="https://www.watchyour.tv/channels/logo/tvs-consumer-direct.jpg" tvg-chno="1325" group-title="Entertainment",TVS Consumer Direct
+https://rpn.bozztv.com/gusa/gusa-ConsumerDirect/index.m3u8
+#EXTINF:-1 tvg-id="TVSFlashbackNetwork.us" tvg-name="TVS Flashback Network" tvg-logo="https://www.watchyour.tv/channels/logo/tvs-flashback-network.jpg" tvg-chno="1326" group-title="Entertainment",TVS Flashback Network
+https://rpn.bozztv.com/gusa/gusa-TVSFlashback/index.m3u8
+#EXTINF:-1 tvg-id="TVSHollywoodHistory.us" tvg-name="TVS Hollywood History" tvg-logo="https://i.imgur.com/QtQGyMS.png" tvg-chno="1327" group-title="Entertainment",TVS Hollywood History
+https://rpn.bozztv.com/gusa/gusa-tvshollywoohistory/index.m3u8
+#EXTINF:-1 tvg-id="TVSMainstreet.us" tvg-name="TVS Mainstreet" tvg-logo="https://i.imgur.com/N9nQpnP.png" tvg-chno="1328" group-title="Entertainment",TVS Mainstreet
+https://rpn.bozztv.com/gusa/gusa-tvsmainst/index.m3u8
+#EXTINF:-1 tvg-id="TVSMusicNetwork.us" tvg-name="TVS Music Network" tvg-logo="" tvg-chno="1329" group-title="Entertainment",TVS Music Network
+https://rpn.bozztv.com/gusa/gusa-tvsmusic/index.m3u8
+#EXTINF:-1 tvg-id="TVSNostalgia.us" tvg-name="TVS Nostalgia" tvg-logo="https://i.imgur.com/q72FCCQ.png" tvg-chno="1330" group-title="Entertainment",TVS Nostalgia
+https://rpn.bozztv.com/gusa/gusa-nostalgia/index.m3u8
+#EXTINF:-1 tvg-id="TVSNostalgiaMovies.us" tvg-name="TVS Nostalgia Movies" tvg-logo="https://i.imgur.com/w4fxiKi.png" tvg-chno="1331" group-title="Entertainment",TVS Nostalgia Movies
+https://rpn.bozztv.com/gusa/gusa-tvsNostalgiaMovies/index.m3u8
+#EXTINF:-1 tvg-id="TVSPetParadeNetwork.us" tvg-name="TVS Pet Parade Network" tvg-logo="https://i.imgur.com/oGE1MOP.png" tvg-chno="1332" group-title="Entertainment",TVS Pet Parade Network
+https://rpn.bozztv.com/gusa/gusa-petparadenetwork/index.m3u8
+#EXTINF:-1 tvg-id="TVSQuizShowNetwork.us" tvg-name="TVS Quiz Show Network" tvg-logo="https://i.imgur.com/5ljQwx2.png" tvg-chno="1333" group-title="Entertainment",TVS Quiz Show Network
+https://rpn.bozztv.com/gusa/gusa-tvsgameshow/index.m3u8
+#EXTINF:-1 tvg-id="TVSSelectNetwork.us" tvg-name="TVS Select Network" tvg-logo="" tvg-chno="1334" group-title="Entertainment",TVS Select Network
+https://rpn.bozztv.com/gusa/gusa-tvsselect/index.m3u8
+#EXTINF:-1 tvg-id="TVSTalkNetwork.us" tvg-name="TVS Talk Network" tvg-logo="https://i.imgur.com/WsaVAhx.png" tvg-chno="1335" group-title="Entertainment",TVS Talk Network
+https://rpn.bozztv.com/gusa/gusa-TVStalk/index.m3u8
+#EXTINF:-1 tvg-id="TVSTallyHo.us" tvg-name="TVS Tally Ho" tvg-logo="https://i.imgur.com/JlFwnDD.png" tvg-chno="1336" group-title="Entertainment",TVS Tally Ho
+https://rpn.bozztv.com/gusa/gusa-tvstallyho/index.m3u8
+#EXTINF:-1 tvg-id="TVSTavern.us" tvg-name="TVS Tavern" tvg-logo="https://i.imgur.com/3GTIs4j.png" tvg-chno="1337" group-title="Entertainment",TVS Tavern
+https://rpn.bozztv.com/gusa/gusa-tavern/index.m3u8
+#EXTINF:-1 tvg-id="TVSVintageNetwork.us" tvg-name="TVS Vintage Network" tvg-logo="https://www.watchyour.tv/channels/logo/tvs-vintage-network.jpg" tvg-chno="1339" group-title="Entertainment",TVS Vintage Network
+https://rpn.bozztv.com/gusa/gusa-tvsvintage/index.m3u8
+#EXTINF:-1 tvg-id="TVSWesternMovie.us" tvg-name="TVS Western Movie" tvg-logo="https://i.imgur.com/dwr98qb.png" tvg-chno="1340" group-title="Entertainment",TVS Western Movie
+https://rpn.bozztv.com/gusa/gusa-tvswesternmovies/index.m3u8
 #EXTINF:-1 tvg-id="TVSAGovernmentChannel.us" tvg-name="TVSA Government Channel" tvg-logo="https://i.imgur.com/3Om5TUc.png" tvg-chno="1341" group-title="Entertainment",TVSA Government Channel
 https://edge-f.swagit.com/live/sanantoniotx/live-1-a/playlist.m3u8
 #EXTINF:-1 tvg-id="pluto-warner-bros-tv-ultimate-builds" tvg-name="Ultimate Builds" tvg-logo="https://images.pluto.tv/channels/656542ae4261ca00082154a8/tile.jpg?fill=blur&fit=fill&fm=jpg&h=150&q=75&w=600" tvg-chno="1343" group-title="Entertainment",Ultimate Builds
 https://service-stitcher.clusters.pluto.tv/stitch/hls/channel/656542ae4261ca00082154a8/master.m3u8?appName=web&appVersion=8.0.0&deviceType=web&deviceMake=Chrome&deviceModel=Chrome&deviceVersion=131.0&sid=12345678-1234-1234-1234-123456789012&deviceId=12345678-1234-1234-1234-123456789012&serverSideAds=true&deviceDNT=false
+#EXTINF:-1 tvg-id="UncionTV.us" tvg-name="Uncion TV" tvg-logo="https://i.imgur.com/quWwELa.png" tvg-chno="1344" group-title="Entertainment",Uncion TV
+https://edge.enhdtv.com/unciontv/index.m3u8
 #EXTINF:-1 tvg-id="UndercoverBossGlobal.us" tvg-name="Undercover Boss Global" tvg-logo="" tvg-chno="1345" group-title="Entertainment",Undercover Boss Global
 https://all3media-international-undercoverboss-1-au.samsung.wurl.tv/playlist.m3u8
+#EXTINF:-1 tvg-id="Unidaddeinvestigacion.us" tvg-name="Unidad de investigacion" tvg-logo="" tvg-chno="1346" group-title="Entertainment",Unidad de investigacion
+https://jmp2.uk/plu-61bb2814ac085a00074309a6.m3u8
 #EXTINF:-1 tvg-id="pluto-universal-action" tvg-name="Universal Action" tvg-logo="https://images.pluto.tv/channels/654933e253fc970008390114/tile.jpg?fill=blur&fit=fill&fm=jpg&h=150&q=75&w=600" tvg-chno="1347" group-title="Entertainment",Universal Action
 https://service-stitcher.clusters.pluto.tv/stitch/hls/channel/654933e253fc970008390114/master.m3u8?appName=web&appVersion=8.0.0&deviceType=web&deviceMake=Chrome&deviceModel=Chrome&deviceVersion=131.0&sid=12345678-1234-1234-1234-123456789012&deviceId=12345678-1234-1234-1234-123456789012&serverSideAds=true&deviceDNT=false
 #EXTINF:-1 tvg-id="pluto-universal-monsters" tvg-name="Universal Monsters" tvg-logo="https://images.pluto.tv/channels/65a9b20f0c7ff50008d3a3b6/tile.jpg?fill=blur&fit=fill&fm=jpg&h=150&q=75&w=600" tvg-chno="1348" group-title="Entertainment",Universal Monsters
@@ -1783,6 +2075,10 @@ https://service-stitcher.clusters.pluto.tv/stitch/hls/channel/6aeb6861a0c7adad77
 https://service-stitcher.clusters.pluto.tv/stitch/hls/channel/656538f8954b020008d389db/master.m3u8?appName=web&appVersion=8.0.0&deviceType=web&deviceMake=Chrome&deviceModel=Chrome&deviceVersion=131.0&sid=12345678-1234-1234-1234-123456789012&deviceId=12345678-1234-1234-1234-123456789012&serverSideAds=true&deviceDNT=false
 #EXTINF:-1 tvg-id="pluto-upn-sitcoms-pluto-tv" tvg-name="UPN Sitcoms Pluto TV" tvg-logo="https://images.pluto.tv/channels/6a8dd1d49547fd4fecc14d86/tile.jpg?fill=blur&fit=fill&fm=jpg&h=150&q=75&w=600" tvg-chno="1351" group-title="Entertainment",UPN Sitcoms Pluto TV
 https://service-stitcher.clusters.pluto.tv/stitch/hls/channel/6a8dd1d49547fd4fecc14d86/master.m3u8?appName=web&appVersion=8.0.0&deviceType=web&deviceMake=Chrome&deviceModel=Chrome&deviceVersion=131.0&sid=12345678-1234-1234-1234-123456789012&deviceId=12345678-1234-1234-1234-123456789012&serverSideAds=true&deviceDNT=false
+#EXTINF:-1 tvg-id="Vayasemanita.us" tvg-name="Vaya semanita" tvg-logo="" tvg-chno="1353" group-title="Entertainment",Vaya semanita
+https://jmp2.uk/plu-5f28009b150b2500077766b8.m3u8
+#EXTINF:-1 tvg-id="VegasLifeTV.us" tvg-name="Vegas Life TV" tvg-logo="https://i.imgur.com/G7lONcu.png" tvg-chno="1356" group-title="Entertainment",Vegas Life TV
+https://cdn.vegasplus.us/vegas/vltv/playlist.m3u8
 #EXTINF:-1 tvg-id="VelayatTVNetwork.us" tvg-name="Velayat TV Network" tvg-logo="https://i.imgur.com/bRQSzhs.png" tvg-chno="1357" group-title="Entertainment",Velayat TV Network
 https://nl.livekadeh.com/hls2/velayattv.m3u8
 #EXTINF:-1 tvg-id="Vevo70s.us" tvg-name="Vevo '70s" tvg-logo="https://images.pluto.tv/channels/5f32f26bcd8aea00071240e5/featuredImage.jpg" tvg-chno="1358" group-title="Entertainment",Vevo '70s
@@ -1805,8 +2101,12 @@ https://service-stitcher.clusters.pluto.tv/stitch/hls/channel/5da0d83f66c9700009
 https://service-stitcher.clusters.pluto.tv/stitch/hls/channel/61d4b38226b8a50007fe03a6/master.m3u8?appName=web&appVersion=8.0.0&deviceType=web&deviceMake=Chrome&deviceModel=Chrome&deviceVersion=131.0&sid=12345678-1234-1234-1234-123456789012&deviceId=12345678-1234-1234-1234-123456789012&serverSideAds=true&deviceDNT=false
 #EXTINF:-1 tvg-id="VevoTrueSchoolHipHop.us" tvg-name="Vevo True School Hip-Hop" tvg-logo="https://i.imgur.com/owUXUih.png" tvg-chno="1369" group-title="Entertainment",Vevo True School Hip-Hop
 https://service-stitcher.clusters.pluto.tv/stitch/hls/channel/61d4c2817a823d00070ba53e/master.m3u8?appName=web&appVersion=8.0.0&deviceType=web&deviceMake=Chrome&deviceModel=Chrome&deviceVersion=131.0&sid=12345678-1234-1234-1234-123456789012&deviceId=12345678-1234-1234-1234-123456789012&serverSideAds=true&deviceDNT=false
+#EXTINF:-1 tvg-id="VH010RobotMusicTelevision.us" tvg-name="VH010 Robot Music Television" tvg-logo="https://botflix.tv/assets/img/botflix-mark.90c6a6f9a4.webp" tvg-chno="1370" group-title="Entertainment",VH010 Robot Music Television
+https://hls.botflix.tv/vh010/index.m3u8
 #EXTINF:-1 tvg-id="VH1QueensofReality.us" tvg-name="VH1 Queens of Reality" tvg-logo="https://images.pluto.tv/channels/66abefe5d2d50d00082c7d12/colorLogoPNG.png" tvg-chno="1371" group-title="Entertainment",VH1 Queens of Reality
 https://service-stitcher.clusters.pluto.tv/stitch/hls/channel/66abefe5d2d50d00082c7d12/master.m3u8?appName=web&appVersion=8.0.0&deviceType=web&deviceMake=Chrome&deviceModel=Chrome&deviceVersion=131.0&sid=12345678-1234-1234-1234-123456789012&deviceId=12345678-1234-1234-1234-123456789012&serverSideAds=true&deviceDNT=false
+#EXTINF:-1 tvg-id="VidaMejorTV.us" tvg-name="Vida Mejor TV" tvg-logo="https://i.imgur.com/1hJ16i0.png" tvg-chno="1372" group-title="Entertainment",Vida Mejor TV
+https://tgn.bozztv.com/betterlife/bettervida/bettervida/index.m3u8
 #EXTINF:-1 tvg-id="VideoMixTV.us" tvg-name="Video Mix TV" tvg-logo="https://i.imgur.com/nyLrIPP.png" tvg-chno="1373" group-title="Entertainment",Video Mix TV
 https://2-fss-2.streamhoster.com/pl_118/206436-3189488-1/playlist.m3u8
 #EXTINF:-1 tvg-id="VisionLatinaNetwork.us" tvg-name="Vision Latina Network" tvg-logo="https://i.imgur.com/VgYCskX.png" tvg-chno="1374" group-title="Entertainment",Vision Latina Network
@@ -1815,10 +2115,14 @@ https://cdn-cloudfront.us-east-1.prod.ingest.aws-infra.dacast.com/live/c1804a4c-
 https://vsin-sgrewind.streamguys1.com/scte/live-2k/playlist.m3u8
 #EXTINF:-1 tvg-id="W14DKD141.us" tvg-name="W14DK-D 14.1" tvg-logo="https://i.imgur.com/TjQP7kS.png" tvg-chno="1377" group-title="Entertainment",W14DK-D 14.1
 https://2-fss-2.streamhoster.com/pl_118/amlst:204972-1949480/playlist.m3u8
+#EXTINF:-1 tvg-id="WalkerTexasRanger.us" tvg-name="Walker Texas Ranger" tvg-logo="" tvg-chno="1379" group-title="Entertainment",Walker Texas Ranger
+https://jmp2.uk/plu-635659445b4c4700076d2ad1.m3u8
 #EXTINF:-1 tvg-id="pluto-say-yes-to-the-dress" tvg-name="Warner Bros. TV Say Yes to the Dress" tvg-logo="https://images.pluto.tv/channels/6532e8342cf13100083b404c/tile.jpg?fill=blur&fit=fill&fm=jpg&h=150&q=75&w=600" tvg-chno="1380" group-title="Entertainment",Warner Bros. TV Say Yes to the Dress
 https://service-stitcher.clusters.pluto.tv/stitch/hls/channel/6532e8342cf13100083b404c/master.m3u8?appName=web&appVersion=8.0.0&deviceType=web&deviceMake=Chrome&deviceModel=Chrome&deviceVersion=131.0&sid=12345678-1234-1234-1234-123456789012&deviceId=12345678-1234-1234-1234-123456789012&serverSideAds=true&deviceDNT=false
 #EXTINF:-1 tvg-id="pluto-sweet-escapes" tvg-name="Warner Bros. TV Sweet Escapes" tvg-logo="https://images.pluto.tv/channels/6532e7fa045c3d0008514ca7/tile.jpg?fill=blur&fit=fill&fm=jpg&h=150&q=75&w=600" tvg-chno="1381" group-title="Entertainment",Warner Bros. TV Sweet Escapes
 https://service-stitcher.clusters.pluto.tv/stitch/hls/channel/6532e7fa045c3d0008514ca7/master.m3u8?appName=web&appVersion=8.0.0&deviceType=web&deviceMake=Chrome&deviceModel=Chrome&deviceVersion=131.0&sid=12345678-1234-1234-1234-123456789012&deviceId=12345678-1234-1234-1234-123456789012&serverSideAds=true&deviceDNT=false
+#EXTINF:-1 tvg-id="WATCDT571.us" tvg-name="WATC-DT 57.1" tvg-logo="https://i.imgur.com/FhIRe7O.png" tvg-chno="1382" group-title="Entertainment",WATC-DT 57.1
+https://tgn2.bozztv.com/watc57/watc57-1/watc57-1/index.m3u8
 #EXTINF:-1 tvg-id="WaypointTV.us" tvg-name="Waypoint TV" tvg-logo="https://i.imgur.com/9vvlJN9.png" tvg-chno="1384" group-title="Entertainment",Waypoint TV
 https://waypoint-waypointtv-firetv.amagi.tv/playlist.m3u8
 #EXTINF:-1 tvg-id="WBTV641.us" tvg-name="WBTV 64.1" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/e/ee/CBS_logo_%282020%29.svg/960px-CBS_logo_%282020%29.svg.png" tvg-chno="1385" group-title="Entertainment",WBTV 64.1
@@ -1841,6 +2145,10 @@ https://service-stitcher.clusters.pluto.tv/stitch/hls/channel/5e8df4bc16e3470007
 https://service-stitcher.clusters.pluto.tv/stitch/hls/channel/632b6233822bbc000748fd81/master.m3u8?appName=web&appVersion=8.0.0&deviceType=web&deviceMake=Chrome&deviceModel=Chrome&deviceVersion=131.0&sid=12345678-1234-1234-1234-123456789012&deviceId=12345678-1234-1234-1234-123456789012&serverSideAds=true&deviceDNT=false
 #EXTINF:-1 tvg-id="WGGSTV161.us" tvg-name="WGGS-TV 16.1" tvg-logo="https://i.imgur.com/Btw83JA.png" tvg-chno="1394" group-title="Entertainment",WGGS-TV 16.1
 https://wggstv16.ddns.net:9953/hls/WGGS1.m3u8
+#EXTINF:-1 tvg-id="Whiplash.us" tvg-name="Whiplash" tvg-logo="https://whiplash.cc/assets/img/channels/whiplash.png" tvg-chno="1395" group-title="Entertainment",Whiplash
+https://cdn.whiplash.cc/whiplash/index.m3u8
+#EXTINF:-1 tvg-id="WhiplashII.us" tvg-name="Whiplash II" tvg-logo="https://whiplash.cc/assets/img/channels/whiplash2.png" tvg-chno="1396" group-title="Entertainment",Whiplash II
+https://cdn.whiplash.cc/whiplash-2/index.m3u8
 #EXTINF:-1 tvg-id="WhitePlainsCommunityMedia.us" tvg-name="White Plains Community Media" tvg-logo="https://i.imgur.com/XGQfBbW.png" tvg-chno="1397" group-title="Entertainment",White Plains Community Media
 https://stream.swagit.com/live-edge/whiteplainsny/smil:std-4x3-1-b/playlist.m3u8
 #EXTINF:-1 tvg-id="WHOHTV.us" tvg-name="WHOH-TV" tvg-logo="https://i.imgur.com/jTD9nLE.png" tvg-chno="1398" group-title="Entertainment",WHOH-TV
@@ -1851,14 +2159,20 @@ https://service-stitcher.clusters.pluto.tv/stitch/hls/channel/6ad7a97aa9b3de1ec8
 https://service-stitcher.clusters.pluto.tv/stitch/hls/channel/686c2677ed17cf4c900a496d/master.m3u8?appName=web&appVersion=8.0.0&deviceType=web&deviceMake=Chrome&deviceModel=Chrome&deviceVersion=131.0&sid=12345678-1234-1234-1234-123456789012&deviceId=12345678-1234-1234-1234-123456789012&serverSideAds=true&deviceDNT=false
 #EXTINF:-1 tvg-id="WildNOut.us" tvg-name="Wild 'N Out" tvg-logo="https://www.samsung.com/us/smg/content/dam/s7/home/televisions-and-home-theater/tvs/tv-plus/all-channels/08182020/Wild%20N%20Out_190x190.png?raw=true" tvg-chno="1401" group-title="Entertainment",Wild 'N Out
 https://service-stitcher.clusters.pluto.tv/stitch/hls/channel/5d48678d34ceb37d3c458a55/master.m3u8?appName=web&appVersion=8.0.0&deviceType=web&deviceMake=Chrome&deviceModel=Chrome&deviceVersion=131.0&sid=12345678-1234-1234-1234-123456789012&deviceId=12345678-1234-1234-1234-123456789012&serverSideAds=true&deviceDNT=false
+#EXTINF:-1 tvg-id="WildatHeart.us" tvg-name="Wild at Heart" tvg-logo="" tvg-chno="1402" group-title="Entertainment",Wild at Heart
+https://jmp2.uk/plu-60817936fd2d70000763d2b2.m3u8
 #EXTINF:-1 tvg-id="WillametteFallsMediaCenter.us" tvg-name="Willamette Falls Media Center" tvg-logo="https://i.imgur.com/KwlFyem.png" tvg-chno="1403" group-title="Entertainment",Willamette Falls Media Center
 https://reflect-greater-clackamas-county-tv.cablecast.tv/live-7/live/stream-4/live.m3u8
+#EXTINF:-1 tvg-id="WindowTV.us" tvg-name="Window TV" tvg-logo="https://whiplash.cc/assets/img/channels/windowtv.png" tvg-chno="1404" group-title="Entertainment",Window TV
+https://cdn.whiplash.cc/whiplash-windowtv/index.m3u8
 #EXTINF:-1 tvg-id="WineWatchesWhiskey.us" tvg-name="Wine Watches & Whiskey" tvg-logo="https://i.imgur.com/MN89dfS.png" tvg-chno="1405" group-title="Entertainment",Wine Watches & Whiskey
 https://w3-orka.b-cdn.net/W3-ORKA/index.m3u8
 #EXTINF:-1 tvg-id="WipeoutXtra.us" tvg-name="Wipeout Xtra" tvg-logo="https://i.imgur.com/UDeCRW1.png" tvg-chno="1406" group-title="Entertainment",Wipeout Xtra
 https://d36nnn435goed2.cloudfront.net/WipeoutXtraPoweredbyBanijay_GB.m3u8
 #EXTINF:-1 tvg-id="Wired2FishTV.us" tvg-name="Wired2FishTV" tvg-logo="https://i.imgur.com/zAtt7oq.png" tvg-chno="1407" group-title="Entertainment",Wired2FishTV
 https://wire2fish-klowdtv.amagi.tv/playlist.m3u8
+#EXTINF:-1 tvg-id="WLMB.us" tvg-name="WLMB" tvg-logo="https://i.imgur.com/KeELZ1Y.png" tvg-chno="1409" group-title="Entertainment",WLMB
+https://rpn.bozztv.com/wlmb/wlmb/wlmb/index.m3u8
 #EXTINF:-1 tvg-id="WLNGRadio.us" tvg-name="WLNG Radio" tvg-logo="" tvg-chno="1410" group-title="Entertainment",WLNG Radio
 http://wlngstudiowebcam.srfms.com:1935/wlngstudiowebcam/livestream/playlist.m3u8
 #EXTINF:-1 tvg-id="WomensSportsNetwork.us" tvg-name="Women's Sports Network" tvg-logo="https://i.imgur.com/rhIwUcQ.png" tvg-chno="1411" group-title="Entertainment",Women's Sports Network
@@ -1889,6 +2203,8 @@ https://service-stitcher.clusters.pluto.tv/stitch/hls/channel/623a1b5188ecdc0007
 https://depdwjha9qyli.cloudfront.net/Xplore.m3u8
 #EXTINF:-1 tvg-id="pluto-xtreme-outdoor-by-history" tvg-name="Xtreme Outdoor by HISTORY" tvg-logo="https://images.pluto.tv/channels/6000a6f4c3f8550008fc9b91/tile.jpg?fill=blur&fit=fill&fm=jpg&h=150&q=75&w=600" tvg-chno="1424" group-title="Entertainment",Xtreme Outdoor by HISTORY
 https://service-stitcher.clusters.pluto.tv/stitch/hls/channel/6000a6f4c3f8550008fc9b91/master.m3u8?appName=web&appVersion=8.0.0&deviceType=web&deviceMake=Chrome&deviceModel=Chrome&deviceVersion=131.0&sid=12345678-1234-1234-1234-123456789012&deviceId=12345678-1234-1234-1234-123456789012&serverSideAds=true&deviceDNT=false
+#EXTINF:-1 tvg-id="Yaquelaveritequicompte.us" tvg-name="Y'a que la verite qui compte" tvg-logo="" tvg-chno="1425" group-title="Entertainment",Y'a que la verite qui compte
+https://jmp2.uk/plu-612e044c970e6f00083bcf3b.m3u8
 #EXTINF:-1 tvg-id="YahooFinance.us" tvg-name="Yahoo! Finance" tvg-logo="https://i.imgur.com/43oHsHL.png" tvg-chno="1426" group-title="Entertainment",Yahoo! Finance
 https://d1ewctnvcwvvvu.cloudfront.net/playlist.m3u8
 #EXTINF:-1 tvg-id="YoMTV.us" tvg-name="Yo! MTV" tvg-logo="https://images.pluto.tv/channels/654102ed770cf1000866c307/colorLogoPNG.png" tvg-chno="1427" group-title="Entertainment",Yo! MTV
@@ -1907,6 +2223,8 @@ https://livestream.telvue.com/yumaaz2/f7b44cfafd5c52223d5498196c8a2e7b.sdp/playl
 https://securestream10.champds.com/LIVE/YumaCoAZLIVE/YumaCoAZLIVE.m3u8
 #EXTINF:-1 tvg-id="pluto-zenlife" tvg-name="ZenLIFE by Stingray" tvg-logo="https://images.pluto.tv/channels/696998dfa2b623e8b20125a3/tile.jpg?fill=blur&fit=fill&fm=jpg&h=150&q=75&w=600" tvg-chno="1437" group-title="Entertainment",ZenLIFE by Stingray
 https://service-stitcher.clusters.pluto.tv/stitch/hls/channel/696998dfa2b623e8b20125a3/master.m3u8?appName=web&appVersion=8.0.0&deviceType=web&deviceMake=Chrome&deviceModel=Chrome&deviceVersion=131.0&sid=12345678-1234-1234-1234-123456789012&deviceId=12345678-1234-1234-1234-123456789012&serverSideAds=true&deviceDNT=false
+#EXTINF:-1 tvg-id="3ABNKids.us" tvg-name="3ABN Kids" tvg-logo="https://i.imgur.com/z3npqO1.png" tvg-chno="501" group-title="Kids",3ABN Kids
+https://3abn.bozztv.com/3abn2/Kids_live/smil:Kids_live.smil/playlist.m3u8
 #EXTINF:-1 tvg-id="6WiseTv.us" tvg-name="6 Wise Tv" tvg-logo="" tvg-chno="502" group-title="Kids",6 Wise Tv
 https://edge.enhdtv.com/8150/index.m3u8
 #EXTINF:-1 tvg-id="90sKids.us" tvg-name="90's Kids" tvg-logo="https://images.pluto.tv/channels/6452c814939a590008567a3b/colorLogoPNG_1731836283044.png" tvg-chno="503" group-title="Kids",90's Kids
@@ -2003,6 +2321,8 @@ https://service-stitcher.clusters.pluto.tv/stitch/hls/channel/6afb376f5db95e3dac
 https://amg02333-pbs-amg02333c6-vizio-us-4416.playouts.now.amagi.tv/playlist.m3u8
 #EXTINF:-1 tvg-id="PeppaPig.us" tvg-name="Peppa Pig" tvg-logo="https://images.pluto.tv/channels/5d14fb6c84dd37df3b4290c5/colorLogoPNG_1730733871298.png" tvg-chno="578" group-title="Kids",Peppa Pig
 https://service-stitcher.clusters.pluto.tv/stitch/hls/channel/5d14fb6c84dd37df3b4290c5/master.m3u8?appName=web&appVersion=8.0.0&deviceType=web&deviceMake=Chrome&deviceModel=Chrome&deviceVersion=131.0&sid=12345678-1234-1234-1234-123456789012&deviceId=12345678-1234-1234-1234-123456789012&serverSideAds=true&deviceDNT=false
+#EXTINF:-1 tvg-id="Placid.us" tvg-name="Placid" tvg-logo="https://static.wikitide.net/indietvwiki/0/03/Placid_(2026).svg" tvg-chno="579" group-title="Kids",Placid
+https://toy.vcdn.fyi/placid/index.m3u8
 #EXTINF:-1 tvg-id="PlutoTVAnime.us" tvg-name="Pluto TV Anime" tvg-logo="https://images.pluto.tv/channels/5f12136385bccc00070142ed/colorLogoPNG_1777595293242.png" tvg-chno="580" group-title="Kids",Pluto TV Anime
 https://service-stitcher.clusters.pluto.tv/stitch/hls/channel/62a2e8d8a1c8650007e95bac/master.m3u8?appName=web&appVersion=8.0.0&deviceType=web&deviceMake=Chrome&deviceModel=Chrome&deviceVersion=131.0&sid=12345678-1234-1234-1234-123456789012&deviceId=12345678-1234-1234-1234-123456789012&serverSideAds=true&deviceDNT=false
 #EXTINF:-1 tvg-id="PlutoTVAnimeMovies.us" tvg-name="Pluto TV Anime Movies" tvg-logo="https://images.pluto.tv/channels/67ed8f7e443f0671bc2b2368/colorLogoPNG.png" tvg-chno="582" group-title="Kids",Pluto TV Anime Movies
@@ -2033,12 +2353,18 @@ https://d3i6upqaqzosi1.cloudfront.net/tg/jr_us/tg_jr_us.m3u8
 https://tv.theindiebeat.fm/hls/stream.m3u8
 #EXTINF:-1 tvg-id="ThePetCollective.us" tvg-name="The Pet Collective" tvg-logo="https://i.imgur.com/yH7n2dF.png" tvg-chno="619" group-title="Kids",The Pet Collective
 https://service-stitcher.clusters.pluto.tv/stitch/hls/channel/5bb1ad55268cae539bcedb08/master.m3u8?appName=web&appVersion=8.0.0&deviceType=web&deviceMake=Chrome&deviceModel=Chrome&deviceVersion=131.0&sid=12345678-1234-1234-1234-123456789012&deviceId=12345678-1234-1234-1234-123456789012&serverSideAds=true&deviceDNT=false
+#EXTINF:-1 tvg-id="ToonamiAftermath.us" tvg-name="Toonami Aftermath" tvg-logo="https://i.imgur.com/aSjhZK7.png" tvg-chno="622" group-title="Kids",Toonami Aftermath
+http://api.toonamiaftermath.com:3000/est/playlist.m3u8
 #EXTINF:-1 tvg-id="Tooncast.us" tvg-name="Tooncast" tvg-logo="" tvg-chno="623" group-title="Kids",Tooncast
 https://cdn-1.netplaygo.com.br/TOONCAST/playlist.m3u8
 #EXTINF:-1 tvg-id="ToonGoggles.us" tvg-name="ToonGoggles" tvg-logo="https://i.imgur.com/JMnxswq.png" tvg-chno="624" group-title="Kids",ToonGoggles
 https://d1eg24xrsfr6kv.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-b4b1bzxkt1uzo-prod/tg/tg/tg.m3u8
 #EXTINF:-1 tvg-id="TotallyTurtles.us" tvg-name="Totally Turtles" tvg-logo="https://images.pluto.tv/channels/62e95265c9fd030007268fb9/colorLogoPNG.png" tvg-chno="626" group-title="Kids",Totally Turtles
 https://service-stitcher.clusters.pluto.tv/stitch/hls/channel/5d0c16d686454ead733d08f8/master.m3u8?appName=web&appVersion=8.0.0&deviceType=web&deviceMake=Chrome&deviceModel=Chrome&deviceVersion=131.0&sid=12345678-1234-1234-1234-123456789012&deviceId=12345678-1234-1234-1234-123456789012&serverSideAds=true&deviceDNT=false
+#EXTINF:-1 tvg-id="TVSFamilyChannel.us" tvg-name="TVS Family Channel" tvg-logo="https://i.imgur.com/Y3EV3DL.png" tvg-chno="628" group-title="Kids",TVS Family Channel
+https://rpn.bozztv.com/gusa/gusa-TVSFamilyChannel/index.m3u8
+#EXTINF:-1 tvg-id="TVSHiTops.us" tvg-name="TVS Hi Tops" tvg-logo="https://i.imgur.com/RiWg1IA.png" tvg-chno="629" group-title="Kids",TVS Hi Tops
+https://rpn.bozztv.com/gusa/gusa-hitops/index.m3u8
 #EXTINF:-1 tvg-id="WatchitKID.us" tvg-name="Watch it KID!" tvg-logo="https://i.imgur.com/YNx0j1b.png" tvg-chno="631" group-title="Kids",Watch it KID!
 https://stream-us-east-1.getpublica.com/playlist.m3u8?network_id=2245
 #EXTINF:-1 tvg-id="pluto-forever-kids" tvg-name="Y2Kids TV" tvg-logo="https://images.pluto.tv/channels/56171fafada51f8004c4b40f/tile.jpg?fill=blur&fit=fill&fm=jpg&h=150&q=75&w=600" tvg-chno="632" group-title="Kids",Y2Kids TV
@@ -2047,6 +2373,8 @@ https://service-stitcher.clusters.pluto.tv/stitch/hls/channel/56171fafada51f8004
 https://service-stitcher.clusters.pluto.tv/stitch/hls/channel/5f4ec10ed9636f00089b8c89/master.m3u8?appName=web&appVersion=8.0.0&deviceType=web&deviceMake=Chrome&deviceModel=Chrome&deviceVersion=131.0&sid=12345678-1234-1234-1234-123456789012&deviceId=12345678-1234-1234-1234-123456789012&serverSideAds=true&deviceDNT=false
 #EXTINF:-1 tvg-id="pluto-60-minutes" tvg-name="60 Minutes" tvg-logo="https://images.pluto.tv/channels/66b646f9cd0d3100086af83c/tile.jpg?fill=blur&fit=fill&fm=jpg&h=150&q=75&w=600" tvg-chno="601" group-title="Documentary",60 Minutes
 https://service-stitcher.clusters.pluto.tv/stitch/hls/channel/66b646f9cd0d3100086af83c/master.m3u8?appName=web&appVersion=8.0.0&deviceType=web&deviceMake=Chrome&deviceModel=Chrome&deviceVersion=131.0&sid=12345678-1234-1234-1234-123456789012&deviceId=12345678-1234-1234-1234-123456789012&serverSideAds=true&deviceDNT=false
+#EXTINF:-1 tvg-id="Atlas.us" tvg-name="Atlas" tvg-logo="https://whiplash.cc/assets/img/channels/atlas.png" tvg-chno="603" group-title="Documentary",Atlas
+https://cdn.whiplash.cc/whiplash-atlas/index.m3u8
 #EXTINF:-1 tvg-id="Backstage.us" tvg-name="Backstage" tvg-logo="https://i.imgur.com/qcTNvNU.png" tvg-chno="604" group-title="Documentary",Backstage
 https://d2ah48mnofquik.cloudfront.net/Backstage.m3u8
 #EXTINF:-1 tvg-id="BATVEducationalChannel.us" tvg-name="BATV Educational Channel" tvg-logo="https://i.imgur.com/eDoJqtg.png" tvg-chno="605" group-title="Documentary",BATV Educational Channel
@@ -2077,16 +2405,22 @@ https://reflect-creatv.cablecast.tv/live-14/live/stream-2/live.m3u8
 https://dlttx48mxf9m3.cloudfront.net/vod_clients/bolton/live/ch2/video.m3u8
 #EXTINF:-1 tvg-id="DangerTV.us" tvg-name="Danger TV" tvg-logo="https://i.imgur.com/4aTk45R.png" tvg-chno="619" group-title="Documentary",Danger TV
 https://wurldangertv.global.transmit.live/hls/6862ae41cebca70ae8b8c068/v1/dangertv/vizio_us/latest/main/hls/playlist.m3u8
+#EXTINF:-1 tvg-id="DeadlyWomen.us" tvg-name="Deadly Women" tvg-logo="" tvg-chno="620" group-title="Documentary",Deadly Women
+https://d1mgh147xpmgs8.cloudfront.net/DeadlyWomen_GB.m3u8
 #EXTINF:-1 tvg-id="DerryTV23.us" tvg-name="DerryTV 23" tvg-logo="https://i.imgur.com/MRR6UL3.png" tvg-chno="621" group-title="Documentary",DerryTV 23
 https://livestream.telvue.com/derrynh2/f7b44cfafd5c52223d5498196c8a2e7b.sdp/playlist.m3u8
 #EXTINF:-1 tvg-id="DetroitChannel22.us" tvg-name="Detroit Channel 22" tvg-logo="https://i.imgur.com/zAdcg9m.png" tvg-chno="623" group-title="Documentary",Detroit Channel 22
 https://reflect-detroit-vod.cablecast.tv/live-3/live/stream-3/live.m3u8
+#EXTINF:-1 tvg-id="DKN.us" tvg-name="DKN" tvg-logo="https://i.imgur.com/DIau0GB.png" tvg-chno="624" group-title="Documentary",DKN
+https://video.oct.dc.gov/out/u/DKN.m3u8
 #EXTINF:-1 tvg-id="DocumentaryPlus.us" tvg-name="Documentary+" tvg-logo="https://i.imgur.com/x57klfS.png" tvg-chno="625" group-title="Documentary",Documentary+
 https://ef79b15c8c7c46c7a9de9d33001dbd07.mediatailor.us-west-2.amazonaws.com/v1/master/ba62fe743df0fe93366eba3a257d792884136c7f/LINEAR-859-DOCUMENTARYPLUS-DOCUMENTARYPLUS/mt/documentaryplus/859/hls/master/playlist.m3u8
 #EXTINF:-1 tvg-id="DroneTV.us" tvg-name="DroneTV" tvg-logo="" tvg-chno="627" group-title="Documentary",DroneTV
 https://airvuz-dronetv-1-us.ohlscdn.wurl.tv/playlist.m3u8
 #EXTINF:-1 tvg-id="FunRoads.us" tvg-name="Fun Roads" tvg-logo="https://i.imgur.com/2Q6TENm.png" tvg-chno="628" group-title="Documentary",Fun Roads
 https://a-cdn.klowdtv.com/live3/funroads_720p/playlist.m3u8
+#EXTINF:-1 tvg-id="Getfactual.us" tvg-name="Get.factual" tvg-logo="" tvg-chno="629" group-title="Documentary",Get.factual
+https://d1nhni5l2n8hjt.cloudfront.net/gf.m3u8
 #EXTINF:-1 tvg-id="GillettePublicAccessTelevisionChannel189.us" tvg-name="Gillette Public Access Television Channel 189" tvg-logo="https://yt3.googleusercontent.com/ytc/AGIKgqMoPQ32FU8R2lR71LXhYrC3tCHfjJEXcm6E9PEO=s176-c-k-c0x00ffffff-no-rj" tvg-chno="630" group-title="Documentary",Gillette Public Access Television Channel 189
 https://securestream11.champds.com/LIVE/GilletteWYLIVE3/GilletteWYLIVE3.m3u8
 #EXTINF:-1 tvg-id="HCTVEducationalAccessChannel.us" tvg-name="HCTV Educational Access Channel" tvg-logo="https://i.imgur.com/bVbpgiD.png" tvg-chno="632" group-title="Documentary",HCTV Educational Access Channel
@@ -2095,16 +2429,22 @@ https://reflect-hudsonctv.cablecast.tv/live-26/live/stream-1/live.m3u8
 https://service-stitcher.clusters.pluto.tv/stitch/hls/channel/6ad7a1a6887970b5070d3994/master.m3u8?appName=web&appVersion=8.0.0&deviceType=web&deviceMake=Chrome&deviceModel=Chrome&deviceVersion=131.0&sid=12345678-1234-1234-1234-123456789012&deviceId=12345678-1234-1234-1234-123456789012&serverSideAds=true&deviceDNT=false
 #EXTINF:-1 tvg-id="InkMaster.us" tvg-name="Ink Master" tvg-logo="https://images.pluto.tv/channels/655f2d713944b60008bc7e90/colorLogoPNG.png" tvg-chno="635" group-title="Documentary",Ink Master
 https://service-stitcher.clusters.pluto.tv/stitch/hls/channel/60807fd5db701400078219c2/master.m3u8?appName=web&appVersion=8.0.0&deviceType=web&deviceMake=Chrome&deviceModel=Chrome&deviceVersion=131.0&sid=12345678-1234-1234-1234-123456789012&deviceId=12345678-1234-1234-1234-123456789012&serverSideAds=true&deviceDNT=false
+#EXTINF:-1 tvg-id="Journy.us" tvg-name="Journy" tvg-logo="https://i.imgur.com/1JNrLxq.png" tvg-chno="636" group-title="Documentary",Journy
+https://d3s3a5c7f101eb.cloudfront.net/playlist.m3u8
 #EXTINF:-1 tvg-id="KNOVCD411.us" tvg-name="KNOV-CD 41.1" tvg-logo="https://i.imgur.com/D7Lzqyl.png" tvg-chno="639" group-title="Documentary",KNOV-CD 41.1
 http://media4.tripsmarter.com:1935/LiveTV/NOTVHD/playlist.m3u8
 #EXTINF:-1 tvg-id="LA36.us" tvg-name="LA36" tvg-logo="https://i.imgur.com/JxTzUEq.png" tvg-chno="641" group-title="Documentary",LA36
 https://reflect-channel36-la.cablecast.tv/live-3/live/stream-1/live.m3u8
 #EXTINF:-1 tvg-id="LeominsterTVEducational.us" tvg-name="Leominster TV Educational" tvg-logo="https://i.imgur.com/Cy94oLl.png" tvg-chno="642" group-title="Documentary",Leominster TV Educational
 https://livestream.telvue.com/leominster2/f7b44cfafd5c52223d5498196c8a2e7b.sdp/playlist.m3u8
+#EXTINF:-1 tvg-id="LuckyDog.us" tvg-name="Lucky Dog" tvg-logo="https://i.imgur.com/1j4gwL3.png" tvg-chno="643" group-title="Documentary",Lucky Dog
+https://d3j95sejv6mybj.cloudfront.net/Lucky_Dog.m3u8
 #EXTINF:-1 tvg-id="MagellanTVNow.us" tvg-name="MagellanTV Now" tvg-logo="https://i.imgur.com/gEraSp5.png" tvg-chno="644" group-title="Documentary",MagellanTV Now
 https://pb-5evqkeieu3o6d.akamaized.net/Magellan_TV_Now.m3u8
 #EXTINF:-1 tvg-id="pluto-mayday-air-disaster" tvg-name="Mayday: Air Disaster" tvg-logo="https://images.pluto.tv/channels/64d2b6bf9b414d0008187d83/tile.jpg?fill=blur&fit=fill&fm=jpg&h=150&q=75&w=600" tvg-chno="645" group-title="Documentary",Mayday: Air Disaster
 https://service-stitcher.clusters.pluto.tv/stitch/hls/channel/64d2b6bf9b414d0008187d83/master.m3u8?appName=web&appVersion=8.0.0&deviceType=web&deviceMake=Chrome&deviceModel=Chrome&deviceVersion=131.0&sid=12345678-1234-1234-1234-123456789012&deviceId=12345678-1234-1234-1234-123456789012&serverSideAds=true&deviceDNT=false
+#EXTINF:-1 tvg-id="MCN6ArtsChannel.us" tvg-name="MCN6 Arts Channel" tvg-logo="https://i.imgur.com/j6IiysJ.png" tvg-chno="646" group-title="Documentary",MCN6 Arts Channel
+https://d18fcxaqfnwjhj.cloudfront.net/CDN_Ingest/MCN6_COMEDY.smil/Playlist.m3u8
 #EXTINF:-1 tvg-id="MidpenMediaCenterChannel28.us" tvg-name="Midpen Media Center Channel 28" tvg-logo="https://i.imgur.com/RPJiolQ.png" tvg-chno="648" group-title="Documentary",Midpen Media Center Channel 28
 https://5c2974786200d.streamlock.net/live-chan28/ngrp:ch28_all/playlist.m3u8
 #EXTINF:-1 tvg-id="pluto-modern-marvels-presented-by-history" tvg-name="Modern Marvels by HISTORY" tvg-logo="https://images.pluto.tv/channels/65775d29dfed030008cb3db2/tile.jpg?fill=blur&fit=fill&fm=jpg&h=150&q=75&w=600" tvg-chno="650" group-title="Documentary",Modern Marvels by HISTORY
@@ -2139,12 +2479,24 @@ https://service-stitcher.clusters.pluto.tv/stitch/hls/channel/5a4d35dfa5c02e717a
 https://service-stitcher.clusters.pluto.tv/stitch/hls/channel/5adf96e3e738977e2c31cb04/master.m3u8?appName=web&appVersion=8.0.0&deviceType=web&deviceMake=Chrome&deviceModel=Chrome&deviceVersion=131.0&sid=12345678-1234-1234-1234-123456789012&deviceId=12345678-1234-1234-1234-123456789012&serverSideAds=true&deviceDNT=false
 #EXTINF:-1 tvg-id="PlutoTVScience.us" tvg-name="Pluto TV Science" tvg-logo="https://i.imgur.com/uhunRoU.png" tvg-chno="680" group-title="Documentary",Pluto TV Science
 https://service-stitcher.clusters.pluto.tv/stitch/hls/channel/563a970aa1a1f7fe7c9daad7/master.m3u8?appName=web&appVersion=8.0.0&deviceType=web&deviceMake=Chrome&deviceModel=Chrome&deviceVersion=131.0&sid=12345678-1234-1234-1234-123456789012&deviceId=12345678-1234-1234-1234-123456789012&serverSideAds=true&deviceDNT=false
+#EXTINF:-1 tvg-id="PlutoTVTurbo.us" tvg-name="Pluto TV Turbo" tvg-logo="" tvg-chno="681" group-title="Documentary",Pluto TV Turbo
+https://jmp2.uk/plu-6014761dfb91870008ea6463.m3u8
+#EXTINF:-1 tvg-id="PlutoTVVidaReal.us" tvg-name="Pluto TV Vida Real" tvg-logo="" tvg-chno="682" group-title="Documentary",Pluto TV Vida Real
+https://jmp2.uk/plu-5f32d4d9ec194100070c7449.m3u8
+#EXTINF:-1 tvg-id="PoconoTelevisionNetwork.us" tvg-name="Pocono Television Network" tvg-logo="https://i.imgur.com/et6giFo.png" tvg-chno="683" group-title="Documentary",Pocono Television Network
+https://dfoiz3dv1euv7.cloudfront.net/ptnlive-s3/live1.m3u8
 #EXTINF:-1 tvg-id="PopularScience.us" tvg-name="Popular Science" tvg-logo="https://provider-static.plex.tv/epg/cms/production/c6bfca5e-58fe-4ed4-a87d-5e2ccde7f085/Logo_Art_-_Popular_Science_Dark_Backgrounds.png" tvg-chno="684" group-title="Documentary",Popular Science
 https://amg13231-actve-amg13231c5-vizio-us-6143.playouts.now.amagi.tv/playlist.m3u8
+#EXTINF:-1 tvg-id="ProntosocorroHistoriasDeEmergencia.us" tvg-name="Pronto-socorro: Historias De Emergencia" tvg-logo="" tvg-chno="685" group-title="Documentary",Pronto-socorro: Historias De Emergencia
+https://jmp2.uk/plu-61bb72a7bf8c520007a8fd27.m3u8
+#EXTINF:-1 tvg-id="RedApple21.us" tvg-name="Red Apple 21" tvg-logo="https://i.imgur.com/ICcQUCH.png" tvg-chno="687" group-title="Documentary",Red Apple 21
+https://cs.ebmcdn.net/eastbay-live-hs-1/fcps/mp4:fcps/playlist.m3u8
 #EXTINF:-1 tvg-id="Reelz.us" tvg-name="Reelz" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/1/19/Reelz.svg/960px-Reelz.svg.png" tvg-chno="688" group-title="Documentary",Reelz
 https://a-cdn.klowdtv.com/live2/reelz_720p/playlist.m3u8
 #EXTINF:-1 tvg-id="SMCTVChannel24.us" tvg-name="SMCTV Channel 24" tvg-logo="https://i.imgur.com/4Autljp.png" tvg-chno="689" group-title="Documentary",SMCTV Channel 24
 https://livestream.telvue.com/santamariactv2/f7b44cfafd5c52223d5498196c8a2e7b.sdp/playlist.m3u8
+#EXTINF:-1 tvg-id="SmithsonianChannelPlutoTV.us" tvg-name="Smithsonian Channel Pluto TV" tvg-logo="" tvg-chno="690" group-title="Documentary",Smithsonian Channel Pluto TV
+https://jmp2.uk/plu-6298bd10d88ef000073f16b7.m3u8
 #EXTINF:-1 tvg-id="SmithsonianChannelSelects.us" tvg-name="Smithsonian Channel Selects" tvg-logo="https://i.imgur.com/Kt5j8Vr.png" tvg-chno="691" group-title="Documentary",Smithsonian Channel Selects
 https://service-stitcher.clusters.pluto.tv/stitch/hls/channel/5f21ea08007a49000762d349/master.m3u8?appName=web&appVersion=8.0.0&deviceType=web&deviceMake=Chrome&deviceModel=Chrome&deviceVersion=131.0&sid=12345678-1234-1234-1234-123456789012&deviceId=12345678-1234-1234-1234-123456789012&serverSideAds=true&deviceDNT=false
 #EXTINF:-1 tvg-id="SpikePlutoTV.us" tvg-name="Spike Pluto TV" tvg-logo="https://i.imgur.com/woY8Ecb.png" tvg-chno="692" group-title="Documentary",Spike Pluto TV
@@ -2157,10 +2509,16 @@ https://service-stitcher.clusters.pluto.tv/stitch/hls/channel/6127e12ed140e90007
 https://fast-channels.sinclairstoryline.com/THENEST/index.m3u8
 #EXTINF:-1 tvg-id="TUTV.us" tvg-name="TUTV" tvg-logo="https://i.imgur.com/At0BPeA.png" tvg-chno="696" group-title="Documentary",TUTV
 https://livestream.telvue.com/templeuni1/f7b44cfafd5c52223d5498196c8a2e7b.sdp/playlist.m3u8
+#EXTINF:-1 tvg-id="TVSTravelNetwork.us" tvg-name="TVS Travel Network" tvg-logo="https://i.imgur.com/vSFf5Ce.png" tvg-chno="697" group-title="Documentary",TVS Travel Network
+https://rpn.bozztv.com/gusa/gusa-tvstravel/index.m3u8
 #EXTINF:-1 tvg-id="UCTV.us" tvg-name="UCTV" tvg-logo="https://i.imgur.com/ehMz9T5.png" tvg-chno="698" group-title="Documentary",UCTV
 https://59e8e1c60a2b2.streamlock.net/509/509.stream/playlist.m3u8
+#EXTINF:-1 tvg-id="Unidentified.us" tvg-name="Unidentified" tvg-logo="https://i.imgur.com/naYszow.jpg" tvg-chno="699" group-title="Documentary",Unidentified
+https://d3ify425qsio2d.cloudfront.net/playlist.m3u8
 #EXTINF:-1 tvg-id="VICETV.us" tvg-name="VICE TV" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/d/dc/Vice_TV_logo.svg/960px-Vice_TV_logo.svg.png" tvg-chno="700" group-title="Documentary",VICE TV
 https://vicetv-vicefast1-firetv.amagi.tv/playlist.m3u8
+#EXTINF:-1 tvg-id="3ABNLatino.us" tvg-name="3ABN Latino" tvg-logo="https://i.imgur.com/Ugb4AFo.png" tvg-chno="801" group-title="Spanish",3ABN Latino
+https://3abn.bozztv.com/3abn2/Lat_live/smil:Lat_live.smil/playlist.m3u8
 #EXTINF:-1 tvg-id="AMCenEspanol.us" tvg-name="AMC en Espanol" tvg-logo="https://i.imgur.com/L1h6W5Q.png" tvg-chno="802" group-title="Spanish",AMC en Espanol
 https://amc-amcespanol-1-us.vizio.wurl.tv/playlist.m3u8
 #EXTINF:-1 tvg-id="beINSPORTSXTRAenEspanol.us" tvg-name="beIN SPORTS XTRA en Espanol" tvg-logo="https://i.imgur.com/V562tpO.png" tvg-chno="803" group-title="Spanish",beIN SPORTS XTRA en Espanol
@@ -2202,17 +2560,21 @@ https://service-stitcher.clusters.pluto.tv/stitch/hls/channel/6a7228e19307bc770a
 #EXTINF:-1 tvg-id="EstrellaGames.us" tvg-name="Estrella Games" tvg-logo="https://i.imgur.com/Z52nEnH.png" tvg-chno="827" group-title="Spanish",Estrella Games
 https://amg00567-amg00567c1-firetv-us-4124.playouts.now.amagi.tv/playlist.m3u8
 #EXTINF:-1 tvg-id="EstrellaNews.us" tvg-name="Estrella News" tvg-logo="https://i.imgur.com/HRrkhLq.png" tvg-chno="828" group-title="Spanish",Estrella News
-https://estrella-news-oando.amagi.tv/playlist.m3u8
+https://service-stitcher.clusters.pluto.tv/stitch/hls/channel/60492e6d7f3f560007ab0f62/master.m3u8?appName=web&appVersion=8.0.0&deviceType=web&deviceMake=Chrome&deviceModel=Chrome&deviceVersion=131.0&sid=12345678-1234-1234-1234-123456789012&deviceId=12345678-1234-1234-1234-123456789012&serverSideAds=true&deviceDNT=false
 #EXTINF:-1 tvg-id="EstrellaTV.us" tvg-name="Estrella TV" tvg-logo="https://i.imgur.com/IZxjnyp.png" tvg-chno="829" group-title="Spanish",Estrella TV
 https://estrellatv-oando.amagi.tv/playlist.m3u8
+#EXTINF:-1 tvg-id="pluto-estrella-tv" tvg-name="EstrellaTV" tvg-logo="https://images.pluto.tv/channels/5cf0622da00ca1e2f6fac712/tile.jpg?fill=blur&fit=fill&fm=jpg&h=150&q=75&w=600" tvg-chno="830" group-title="Spanish",EstrellaTV
+https://service-stitcher.clusters.pluto.tv/stitch/hls/channel/5cf0622da00ca1e2f6fac712/master.m3u8?appName=web&appVersion=8.0.0&deviceType=web&deviceMake=Chrome&deviceModel=Chrome&deviceVersion=131.0&sid=12345678-1234-1234-1234-123456789012&deviceId=12345678-1234-1234-1234-123456789012&serverSideAds=true&deviceDNT=false
 #EXTINF:-1 tvg-id="Galavision.us" tvg-name="Galavision" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/a/af/Galavision_Logo_2024.svg/960px-Galavision_Logo_2024.svg.png" tvg-chno="831" group-title="Spanish",Galavision
 https://streaming-live-fcdn.api.prd.univisionnow.com/galaeast/galaeast.isml/hls/galaeast.m3u8
 #EXTINF:-1 tvg-id="pluto-la-familia-del-barrio-ptv1" tvg-name="La Familia del Barrio" tvg-logo="https://images.pluto.tv/channels/668c566d08d5490008075948/tile.jpg?fill=blur&fit=fill&fm=jpg&h=150&q=75&w=600" tvg-chno="832" group-title="Spanish",La Familia del Barrio
 https://service-stitcher.clusters.pluto.tv/stitch/hls/channel/668c566d08d5490008075948/master.m3u8?appName=web&appVersion=8.0.0&deviceType=web&deviceMake=Chrome&deviceModel=Chrome&deviceVersion=131.0&sid=12345678-1234-1234-1234-123456789012&deviceId=12345678-1234-1234-1234-123456789012&serverSideAds=true&deviceDNT=false
 #EXTINF:-1 tvg-id="pluto-la-novia-de-estambul" tvg-name="La novia de Estambul" tvg-logo="https://images.pluto.tv/channels/6a7b7c50307dc8b67b372008/tile.jpg?fill=blur&fit=fill&fm=jpg&h=150&q=75&w=600" tvg-chno="833" group-title="Spanish",La novia de Estambul
 https://service-stitcher.clusters.pluto.tv/stitch/hls/channel/6a7b7c50307dc8b67b372008/master.m3u8?appName=web&appVersion=8.0.0&deviceType=web&deviceMake=Chrome&deviceModel=Chrome&deviceVersion=131.0&sid=12345678-1234-1234-1234-123456789012&deviceId=12345678-1234-1234-1234-123456789012&serverSideAds=true&deviceDNT=false
+#EXTINF:-1 tvg-id="LatinoChannelTV.us" tvg-name="Latino Channel TV" tvg-logo="https://i.imgur.com/FcLIOGp.png" tvg-chno="834" group-title="Spanish",Latino Channel TV
+https://cdn.vegasplus.us/vegas/latch/playlist.m3u8
 #EXTINF:-1 tvg-id="LoveNatureenEspanol.us" tvg-name="Love Nature en Espanol" tvg-logo="https://i.imgur.com/7uNdcWB.png" tvg-chno="836" group-title="Spanish",Love Nature en Espanol
-https://amg01515-amg01515c17-vizio-us-10418.playouts.now.amagi.tv/playlist.m3u8
+https://bantel-cdn1.iptvperu.tv:1936/ZyphraCast/love-nature/chunks.m3u8
 #EXTINF:-1 tvg-id="pluto-mtv-en-espanol" tvg-name="MTV en español" tvg-logo="https://images.pluto.tv/channels/5cf96d351652631e36d4331f/tile.jpg?fill=blur&fit=fill&fm=jpg&h=150&q=75&w=600" tvg-chno="838" group-title="Spanish",MTV en español
 https://service-stitcher.clusters.pluto.tv/stitch/hls/channel/5cf96d351652631e36d4331f/master.m3u8?appName=web&appVersion=8.0.0&deviceType=web&deviceMake=Chrome&deviceModel=Chrome&deviceVersion=131.0&sid=12345678-1234-1234-1234-123456789012&deviceId=12345678-1234-1234-1234-123456789012&serverSideAds=true&deviceDNT=false
 #EXTINF:-1 tvg-id="MTVFlowLatino.us" tvg-name="MTV Flow Latino" tvg-logo="https://images.pluto.tv/channels/62b218fc511d4b00070ddc0c/colorLogoPNG.png" tvg-chno="839" group-title="Spanish",MTV Flow Latino
@@ -2237,6 +2599,8 @@ https://service-stitcher.clusters.pluto.tv/stitch/hls/channel/6049295e7dcef80007
 https://bozztv.com/uni10rtmp/ssstv2-cdn/smil:ssstv2web.smil/playlist.m3u8
 #EXTINF:-1 tvg-id="TelemundoCorpusChristi.us" tvg-name="Telemundo Corpus Christi" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/9/98/Telemundo_Corpus_Christi_logo.png" tvg-chno="857" group-title="Spanish",Telemundo Corpus Christi
 https://content.uplynk.com/channel/b6a96ed39d694ae1b738faa98cf7dd3f.m3u8
+#EXTINF:-1 tvg-id="TelemundoInternacional.us" tvg-name="Telemundo Internacional" tvg-logo="" tvg-chno="858" group-title="Spanish",Telemundo Internacional
+https://streaming.onnethn.com/TELEMUNDO/index.m3u8
 #EXTINF:-1 tvg-id="pluto-telemundo-noticias-texas" tvg-name="Telemundo Noticias Texas" tvg-logo="https://images.pluto.tv/channels/657910d9b228b700084620c1/tile.jpg?fill=blur&fit=fill&fm=jpg&h=150&q=75&w=600" tvg-chno="859" group-title="Spanish",Telemundo Noticias Texas
 https://service-stitcher.clusters.pluto.tv/stitch/hls/channel/657910d9b228b700084620c1/master.m3u8?appName=web&appVersion=8.0.0&deviceType=web&deviceMake=Chrome&deviceModel=Chrome&deviceVersion=131.0&sid=12345678-1234-1234-1234-123456789012&deviceId=12345678-1234-1234-1234-123456789012&serverSideAds=true&deviceDNT=false
 #EXTINF:-1 tvg-id="pluto-telemundo-telenovelas-clasicas-ptv1" tvg-name="Telemundo telenovelas clásicas" tvg-logo="https://images.pluto.tv/channels/5cf96cc422df39f1a338d165/tile.jpg?fill=blur&fit=fill&fm=jpg&h=150&q=75&w=600" tvg-chno="861" group-title="Spanish",Telemundo telenovelas clásicas
