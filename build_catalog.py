@@ -142,7 +142,23 @@ def main():
     for s in streams:
         if s.get("channel"):
             add(s["channel"], s.get("url", ""))
-    print(f"Channels with streams: {len(urls)}")
+    # Unlinked streams (no channel id in the database) matched by exact
+    # normalized channel name. These carry real alternate feeds for
+    # channels whose linked feeds are Pluto-only — e.g. Live PD Presents
+    # via Samsung/Wurl (found Dec 31, 2026, Pluto slate fix).
+    by_name = {}
+    for ch in channels.values():
+        if ch.get("country") == "US":
+            by_name.setdefault(norm(ch["name"]), ch["id"])
+    merged = 0
+    for s in streams:
+        if not s.get("channel"):
+            cid = by_name.get(norm(s.get("title") or s.get("name") or ""))
+            if cid:
+                before = len(urls.get(cid, []))
+                add(cid, s.get("url", ""))
+                merged += len(urls.get(cid, [])) - before
+    print(f"Channels with streams: {len(urls)} (incl. {merged} unlinked name-matched)")
 
     catalog = {}
     for cid, ulist in urls.items():

@@ -48,13 +48,25 @@ def published_channels():
     out = []
     for cid, c in catalog.items():
         v = state.get(cid, {})
+        url = v.get("working_url") or c["url"]
+        # Never list a channel whose published URL would be a Pluto
+        # stitcher link — Pluto serves takedown slates to other players.
+        if "pluto" in url and "stitcher" in url:
+            continue
         if v.get("ok") or (v.get("last_ok_at") and int(v.get("fail_count", 99)) < 3):
             out.append(c)
     return out
 
 
 def pluto_epg(channels):
-    """Return {catalog_id: [programme dicts]} from Pluto's own API."""
+    """Return {catalog_id: [programme dicts]} from Pluto's own API.
+
+    Only for channels whose PUBLISHED feed is actually Pluto's — Pluto's
+    schedule describes Pluto's own feed; attaching it to the same channel
+    carried by another distributor would publish wrong programme times.
+    (Since Dec 31, 2026 Pluto serves takedown slates to third-party
+    players, so normally no published channel qualifies.)"""
+    state = json.loads((ROOT / "validation.json").read_text()) if (ROOT / "validation.json").exists() else {}
     pluto = json.loads(fetch("https://api.pluto.tv/v2/channels.json"))
     by_alias, by_slug = {}, {}
     for p in pluto:
@@ -62,6 +74,8 @@ def pluto_epg(channels):
         by_slug[p["slug"]] = p["_id"]
     jobs = {}
     for c in channels:
+        if "pluto" not in (state.get(c["id"], {}).get("working_url") or ""):
+            continue
         pid = None
         if c["id"].startswith("pluto-"):
             pid = by_slug.get(c["id"][6:])

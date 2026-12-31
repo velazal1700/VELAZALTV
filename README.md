@@ -17,7 +17,7 @@ Category playlists: `news.m3u` · `sports.m3u` · `movies.m3u` · `entertainment
 
 - `build_catalog.py` builds the catalog from the iptv-org database and Pluto TV's official lineup. Every channel records its source and authorization basis, keeps all candidate stream URLs (primary + backups), and gets a stable tvg-id and channel number (Crime 700s first in the playlist).
 - `validate.py` proves playback the hard way: playlist → variant → media playlist → segment → ffprobe stream detection. A channel is dropped only after 3 consecutive failures, so one bad hour never erases a working channel.
-- `build_epg.py` builds the guide from Pluto TV's own API and iptv-org's guide sources. Schedules are never invented; missing coverage is reported in `docs/status.json`.
+- `build_epg.py` builds the guide from legitimate schedule sources only (never invented); coverage is reported in `docs/status.json`. NOTE (Dec 31, 2026): Pluto TV — formerly the guide source — now serves a takedown slate to all third-party players, so Pluto feeds are excluded from the service entirely and guide coverage is being rebuilt from other sources.
 - `generate.py` writes the playlists, `status.json`, and this dashboard — and refuses to publish an empty playlist.
 
 Automation (GitHub Actions): stream validation hourly · guide refresh every 6 hours · discovery daily · full audit weekly.

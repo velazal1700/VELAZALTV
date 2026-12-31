@@ -15,7 +15,7 @@ Completion is calculated from **Verified** tasks only.
 | 8 | Authorized backup streams per channel | Verified |
 | 9 | M3U generation (tvg-id, tvg-logo, tvg-chno, group-title, EPG header) | Verified |
 | 10 | Category playlists (crime, news, sports, movies, entertainment, kids, documentary, spanish) | Verified |
-| 11 | XMLTV EPG from Pluto TV's own API + iptv-org guide sources | Tested |
+| 11 | XMLTV EPG from Pluto TV's own API + iptv-org guide sources | In progress |
 | 12 | EPG coverage reporting (never invent a schedule) | Verified |
 | 13 | Hourly validation workflow | Verified |
 | 14 | 6-hourly EPG workflow | Verified |

@@ -36,6 +36,26 @@ def resolve(base, ref):
     return urllib.request.urljoin(base, ref)
 
 
+# Pluto TV now serves a "takedown slate" loop (segments named
+# ptv_takedownslates) to every third-party HLS player — verified on the
+# owner's own TV and from this machine with fake and real Pluto sessions,
+# on the old and new stitcher hosts alike (Dec 31, 2026). A slate is a
+# valid stream to ffprobe, so Pluto stitcher URLs are excluded outright
+# and any provider's slate segments fail validation by name.
+PLUTO_MARKERS = ("service-stitcher.clusters.pluto.tv", "cfd-v4-service-channel-stitcher",
+                 "ipv4.pluto.tv", "jmp2.uk/plu")
+SLATE_MARKERS = ("takedownslate", "take_down_slate", "takedown-slate", "/slate/", "_slate")
+
+
+def is_pluto_url(u):
+    return any(m in (u or "") for m in PLUTO_MARKERS)
+
+
+def is_slate_url(u):
+    low = (u or "").lower()
+    return any(m in low for m in SLATE_MARKERS)
+
+
 def check(url):
     """Return (ok, reason, detail)."""
     try:
@@ -74,6 +94,11 @@ def check(url):
         if line.startswith("#EXT-X-KEY") or line.startswith("#EXT-X-SESSION-KEY"):
             if "SAMPLE-AES" in line or "skd://" in line or "WIDEVINE" in line or "PLAYREADY" in line:
                 return False, "drm-protected", ""
+    # Slate guard: a channel whose media segments are a provider takedown /
+    # offline slate is not working, even though it streams fine technically.
+    seg_lines = [l for l in lines if not l.startswith("#")]
+    if any(is_slate_url(l) for l in seg_lines):
+        return False, "slate-served", seg_lines[0][:80] if seg_lines else ""
     segment = next((l for l in lines if not l.startswith("#") and (".ts" in l or ".m4s" in l or ".aac" in l or ".mp4" in l)), None)
     if segment is None:
         segment = next((l for l in lines if not l.startswith("#")), None)
@@ -125,8 +150,13 @@ def main():
 
     def run(c):
         # Try the primary URL, then each authorized backup, until one passes.
+        # Pluto stitcher URLs are skipped outright: they serve a takedown
+        # slate to third-party players (see PLUTO_MARKERS note above).
         reasons = []
-        for u in c.get("streams") or [c["url"]]:
+        urls = [u for u in (c.get("streams") or [c["url"]]) if not is_pluto_url(u)]
+        if not urls:
+            return c["id"], False, "pluto-takedown-slate", "", None
+        for u in urls:
             ok, reason, detail = check(u)
             if ok:
                 return c["id"], True, "ok", detail, u
@@ -139,12 +169,16 @@ def main():
     with concurrent.futures.ThreadPoolExecutor(max_workers=args.workers) as pool:
         for cid, ok, reason, detail, working_url in pool.map(run, catalog):
             prev = state.get(cid, {})
+            # Slate results are known-bad, not temporary failures: clear
+            # last_ok_at so the channel leaves the published playlist now,
+            # not after FAIL_THRESHOLD cycles.
+            hard_bad = reason in ("pluto-takedown-slate", "slate-served")
             state[cid] = {
                 "ok": ok, "reason": reason, "detail": detail,
                 "working_url": working_url,
                 "checked_at": time.strftime("%Y-%m-%dT%H:%M:%SZ", time.gmtime()),
                 "fail_count": 0 if ok else int(prev.get("fail_count", 0)) + 1,
-                "last_ok_at": prev.get("last_ok_at") if not ok else time.strftime("%Y-%m-%dT%H:%M:%SZ", time.gmtime()),
+                "last_ok_at": None if hard_bad else (prev.get("last_ok_at") if not ok else time.strftime("%Y-%m-%dT%H:%M:%SZ", time.gmtime())),
             }
             done += 1
             if done % 100 == 0:

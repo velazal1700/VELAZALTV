@@ -32,8 +32,19 @@ def load():
     return catalog, state
 
 
+PLUTO_MARKERS = ("service-stitcher.clusters.pluto.tv", "cfd-v4-service-channel-stitcher",
+                 "ipv4.pluto.tv", "jmp2.uk/plu")
+
+
 def is_published(v):
     return bool(v.get("ok")) or (bool(v.get("last_ok_at")) and int(v.get("fail_count", 99)) < 3)
+
+
+def is_pluto_url(u):
+    # Pluto serves takedown slates to third-party players (Dec 31, 2026):
+    # a Pluto URL must never reach a published playlist, including via the
+    # last-known-good grace path.
+    return any(m in (u or "") for m in PLUTO_MARKERS)
 
 
 def main():
@@ -45,7 +56,7 @@ def main():
         c["_v"] = v
         if v.get("working_url"):
             c["url"] = v["working_url"]
-        (published if is_published(v) else offline).append(c)
+        (published if is_published(v) and not is_pluto_url(c["url"]) else offline).append(c)
     if not published:
         print("REFUSING to publish: zero working channels (last known good files preserved)")
         return 1
