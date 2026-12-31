@@ -6,7 +6,7 @@ on:
 permissions:
   contents: write
 concurrency:
-  group: velazaltv-publish
+  group: velazaltv-epg
   cancel-in-progress: false
 jobs:
   epg:
@@ -28,5 +28,8 @@ jobs:
           git add docs
           if git diff --cached --quiet; then echo "No changes"; exit 0; fi
           git commit -m "EPG refresh"
-          git pull --rebase origin main
-          git push
+          for i in 1 2 3; do
+            git pull --rebase -X theirs origin main
+            if git push; then break; fi
+            sleep 5
+          done
