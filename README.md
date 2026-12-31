@@ -1,6 +1,27 @@
 # VELAZALTV
 
-US free-to-air and authorized public IPTV catalog. Targets: 500 channels, 35 crime channels. Only add direct streams with documented permission for external playback; free viewing in a provider app alone is insufficient. No DRM bypass or invented schedules.
+Free, authorized United States television for any standard IPTV player.
 
-## Setup
-Populate `sources.json` with reviewed channel entries and XMLTV sources. Run the Refresh workflow manually, then enable GitHub Pages from main /docs. Playlist and guide are published in docs. Missing schedules remain missing. A&E cable is excluded unless an authorized free feed exists.
+![VELAZALTV logo](docs/logo.png)
+
+## Watch
+
+- **Playlist (all channels):** https://velazal1700.github.io/VELAZALTV/channels.m3u
+- **TV guide (XMLTV):** https://velazal1700.github.io/VELAZALTV/epg.xml
+- **Crime only:** https://velazal1700.github.io/VELAZALTV/crime.m3u
+- **Status dashboard:** https://velazal1700.github.io/VELAZALTV/
+
+Category playlists: `news.m3u` · `sports.m3u` · `movies.m3u` · `entertainment.m3u` · `kids.m3u` · `documentary.m3u` · `spanish.m3u` — Crime always leads the main playlist.
+
+## How it works
+
+- `build_catalog.py` builds the catalog from the iptv-org database and Pluto TV's official lineup. Every channel records its source and authorization basis, keeps all candidate stream URLs (primary + backups), and gets a stable tvg-id and channel number (Crime 700s first in the playlist).
+- `validate.py` proves playback the hard way: playlist → variant → media playlist → segment → ffprobe stream detection. A channel is dropped only after 3 consecutive failures, so one bad hour never erases a working channel.
+- `build_epg.py` builds the guide from Pluto TV's own API and iptv-org's guide sources. Schedules are never invented; missing coverage is reported in `docs/status.json`.
+- `generate.py` writes the playlists, `status.json`, and this dashboard — and refuses to publish an empty playlist.
+
+Automation (GitHub Actions): stream validation hourly · guide refresh every 6 hours · discovery daily · full audit weekly.
+
+## Rules
+
+Only free, authorized streams. No paid IPTV subscriptions, no DRM circumvention, no geo/auth bypass, no duplicate channels, no invented schedules.

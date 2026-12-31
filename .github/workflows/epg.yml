@@ -1,0 +1,32 @@
+name: Refresh EPG (every 6 hours)
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: '47 */6 * * *'
+permissions:
+  contents: write
+concurrency:
+  group: velazaltv-publish
+  cancel-in-progress: false
+jobs:
+  epg:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Build XMLTV guide from schedule sources
+        run: python3 build_epg.py
+      - name: Regenerate status and dashboard
+        run: python3 generate.py
+      - name: Commit and push (skips silently when nothing changed)
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add docs
+          if git diff --cached --quiet; then echo "No changes"; exit 0; fi
+          git commit -m "EPG refresh"
+          git pull --rebase origin main
+          git push

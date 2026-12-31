@@ -1,0 +1,34 @@
+name: Validate streams (hourly)
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: '17 * * * *'
+permissions:
+  contents: write
+concurrency:
+  group: velazaltv-publish
+  cancel-in-progress: false
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    timeout-minutes: 120
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Install ffprobe
+        run: sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg
+      - name: Validate all streams (full playback chain + ffprobe)
+        run: python3 validate.py --workers 16
+      - name: Regenerate playlists, status and dashboard
+        run: python3 generate.py
+      - name: Commit and push (skips silently when nothing changed)
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add validation.json docs
+          if git diff --cached --quiet; then echo "No changes"; exit 0; fi
+          git commit -m "Hourly stream validation"
+          git pull --rebase origin main
+          git push

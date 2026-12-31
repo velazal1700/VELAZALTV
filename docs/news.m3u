@@ -1,0 +1,145 @@
+#EXTM3U url-tvg="https://velazal1700.github.io/VELAZALTV/epg.xml" x-tvg-url="https://velazal1700.github.io/VELAZALTV/epg.xml"
+#EXTINF:-1 tvg-id="30AGeorgiaHollywoodReview.us" tvg-name="30A Georgia Hollywood Review" tvg-logo="https://images.axios.com/JiG3RuYBwpU_WZFeU6HHjt03FAU=/111x0:1191x1080/320x320/2023/11/09/1699558891265.jpg" tvg-chno="101" group-title="News",30A Georgia Hollywood Review
+https://30a-tv.com/gh.m3u8
+#EXTINF:-1 tvg-id="ABCNewsLive.us" tvg-name="ABC News Live" tvg-logo="https://images.pluto.tv/channels/6508be683a0d700008c534e4/tile.jpg?fill=blur&fit=fill&fm=jpg&h=150&q=75&w=600" tvg-chno="104" group-title="News",ABC News Live
+https://service-stitcher.clusters.pluto.tv/stitch/hls/channel/6508be683a0d700008c534e4/master.m3u8?appName=web&appVersion=8.0.0&deviceType=web&deviceMake=Chrome&deviceModel=Chrome&deviceVersion=131.0&sid=12345678-1234-1234-1234-123456789012&deviceId=12345678-1234-1234-1234-123456789012&serverSideAds=true&deviceDNT=false
+#EXTINF:-1 tvg-id="ABCNewsLive1.us" tvg-name="ABC News Live 1" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/6/63/ABC_News_Live_logo_2021.svg/960px-ABC_News_Live_logo_2021.svg.png" tvg-chno="105" group-title="News",ABC News Live 1
+https://abcnews-livestreams.akamaized.net/out/v1/42a9b78d0a1f4b6599bbdfb1ae512bc4/abcn-live-01-cmaf-manifest/abcn-live-01-index.m3u8
+#EXTINF:-1 tvg-id="ABCNewsLive10.us" tvg-name="ABC News Live 10" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/6/63/ABC_News_Live_logo_2021.svg/960px-ABC_News_Live_logo_2021.svg.png" tvg-chno="106" group-title="News",ABC News Live 10
+https://abcnews-livestreams.akamaized.net/out/v1/6a597119dbd5428a82dc11a2f514a1a2/abcn-live-10-cmaf-manifest/abcn-live-10-index.m3u8
+#EXTINF:-1 tvg-id="ABCNewsLive2.us" tvg-name="ABC News Live 2" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/6/63/ABC_News_Live_logo_2021.svg/960px-ABC_News_Live_logo_2021.svg.png" tvg-chno="107" group-title="News",ABC News Live 2
+https://abcnews-livestreams.akamaized.net/out/v1/d2152c41f0834ad585e5157619b5887b/abcn-live-02-cmaf-manifest/abcn-live-02-index.m3u8
+#EXTINF:-1 tvg-id="ABCNewsLive3.us" tvg-name="ABC News Live 3" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/6/63/ABC_News_Live_logo_2021.svg/960px-ABC_News_Live_logo_2021.svg.png" tvg-chno="108" group-title="News",ABC News Live 3
+https://abcnews-livestreams.akamaized.net/out/v1/db9dd7bcb4ae42a884cd9d77b3b2c672/abcn-live-03-cmaf-manifest/abcn-live-03-index.m3u8
+#EXTINF:-1 tvg-id="ABCNewsLive4.us" tvg-name="ABC News Live 4" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/6/63/ABC_News_Live_logo_2021.svg/960px-ABC_News_Live_logo_2021.svg.png" tvg-chno="109" group-title="News",ABC News Live 4
+https://abcnews-livestreams.akamaized.net/out/v1/73789642c651477a9dda4ddf9e97cebd/abcn-live-04-cmaf-manifest/abcn-live-04-index.m3u8
+#EXTINF:-1 tvg-id="ABCNewsLive5.us" tvg-name="ABC News Live 5" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/6/63/ABC_News_Live_logo_2021.svg/960px-ABC_News_Live_logo_2021.svg.png" tvg-chno="110" group-title="News",ABC News Live 5
+https://abcnews-livestreams.akamaized.net/out/v1/173a6e46d5c5423d9611bc7fb7899c73/abcn-live-05-cmaf-manifest/abcn-live-05-index.m3u8
+#EXTINF:-1 tvg-id="ABCNewsLive6.us" tvg-name="ABC News Live 6" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/6/63/ABC_News_Live_logo_2021.svg/960px-ABC_News_Live_logo_2021.svg.png" tvg-chno="111" group-title="News",ABC News Live 6
+https://abcnews-livestreams.akamaized.net/out/v1/9a9ee355c85a41139f57059aa69e2dbb/abcn-live-06-cmaf-manifest/abcn-live-06-index.m3u8
+#EXTINF:-1 tvg-id="ABCNewsLive7.us" tvg-name="ABC News Live 7" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/6/63/ABC_News_Live_logo_2021.svg/960px-ABC_News_Live_logo_2021.svg.png" tvg-chno="112" group-title="News",ABC News Live 7
+https://abcnews-livestreams.akamaized.net/out/v1/154d2c2958f641ebaff682b130320ea5/abcn-live-07-cmaf-manifest/abcn-live-07-index.m3u8
+#EXTINF:-1 tvg-id="ABCNewsLive8.us" tvg-name="ABC News Live 8" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/6/63/ABC_News_Live_logo_2021.svg/960px-ABC_News_Live_logo_2021.svg.png" tvg-chno="113" group-title="News",ABC News Live 8
+https://abcnews-livestreams.akamaized.net/out/v1/b95119c72ad7477ca49c4d9dfd1271d5/abcn-live-08-cmaf-manifest/abcn-live-08-index.m3u8
+#EXTINF:-1 tvg-id="ABCNewsLive9.us" tvg-name="ABC News Live 9" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/6/63/ABC_News_Live_logo_2021.svg/960px-ABC_News_Live_logo_2021.svg.png" tvg-chno="114" group-title="News",ABC News Live 9
+https://abcnews-livestreams.akamaized.net/out/v1/4122fc2fd19e4064861b3c6a096286fb/abcn-live-09-cmaf-manifest/abcn-live-09-index.m3u8
+#EXTINF:-1 tvg-id="pluto-americas-voice" tvg-name="America's Voice News" tvg-logo="https://images.pluto.tv/channels/5e1f7da4bc7d740009831259/tile.jpg?fill=blur&fit=fill&fm=jpg&h=150&q=75&w=600" tvg-chno="115" group-title="News",America's Voice News
+https://service-stitcher.clusters.pluto.tv/stitch/hls/channel/5e1f7da4bc7d740009831259/master.m3u8?appName=web&appVersion=8.0.0&deviceType=web&deviceMake=Chrome&deviceModel=Chrome&deviceVersion=131.0&sid=12345678-1234-1234-1234-123456789012&deviceId=12345678-1234-1234-1234-123456789012&serverSideAds=true&deviceDNT=false
+#EXTINF:-1 tvg-id="AmuTV.us" tvg-name="Amu TV" tvg-logo="https://i.imgur.com/KXdvPum.png" tvg-chno="116" group-title="News",Amu TV
+https://jmc-live.ercdn.net/amutv/amutv.m3u8
+#EXTINF:-1 tvg-id="BlazeLive.us" tvg-name="Blaze Live" tvg-logo="https://i.imgur.com/GwxneSQ.png" tvg-chno="118" group-title="News",Blaze Live
+https://service-stitcher.clusters.pluto.tv/stitch/hls/channel/5e46fba0c43b0d00096e5ac1/master.m3u8?appName=web&appVersion=8.0.0&deviceType=web&deviceMake=Chrome&deviceModel=Chrome&deviceVersion=131.0&sid=12345678-1234-1234-1234-123456789012&deviceId=12345678-1234-1234-1234-123456789012&serverSideAds=true&deviceDNT=false
+#EXTINF:-1 tvg-id="BotflixNewsNetwork.us" tvg-name="Botflix News Network" tvg-logo="https://botflix.tv/assets/img/botflix-mark.90c6a6f9a4.webp" tvg-chno="119" group-title="News",Botflix News Network
+https://hls.botflix.tv/bnn/index.m3u8
+#EXTINF:-1 tvg-id="BXInform.us" tvg-name="BX Inform" tvg-logo="https://i.imgur.com/PF71rdZ.png" tvg-chno="120" group-title="News",BX Inform
+https://reflect-stream-bronxnet.cablecast.tv/live-8/live/stream-4/live.m3u8
+#EXTINF:-1 tvg-id="CBSNews247.us" tvg-name="CBS News 24/7" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/b/b0/CBS_News_247_logo.svg/960px-CBS_News_247_logo.svg.png" tvg-chno="121" group-title="News",CBS News 24/7
+https://service-stitcher.clusters.pluto.tv/stitch/hls/channel/5a6b92f6e22a617379789618/master.m3u8?appName=web&appVersion=8.0.0&deviceType=web&deviceMake=Chrome&deviceModel=Chrome&deviceVersion=131.0&sid=12345678-1234-1234-1234-123456789012&deviceId=12345678-1234-1234-1234-123456789012&serverSideAds=true&deviceDNT=false
+#EXTINF:-1 tvg-id="CBSNewsBaltimore.us" tvg-name="CBS News Baltimore" tvg-logo="https://i.imgur.com/jy3UfCe.png" tvg-chno="122" group-title="News",CBS News Baltimore
+https://service-stitcher.clusters.pluto.tv/stitch/hls/channel/60f75919718aed0007250d7a/master.m3u8?appName=web&appVersion=8.0.0&deviceType=web&deviceMake=Chrome&deviceModel=Chrome&deviceVersion=131.0&sid=12345678-1234-1234-1234-123456789012&deviceId=12345678-1234-1234-1234-123456789012&serverSideAds=true&deviceDNT=false
+#EXTINF:-1 tvg-id="CBSNewsBayArea.us" tvg-name="CBS News Bay Area" tvg-logo="https://static.wikia.nocookie.net/logopedia/images/1/1a/Logo-cbsn-bayarea-1920x1080.jpg/revision/latest/scale-to-width-down/512" tvg-chno="123" group-title="News",CBS News Bay Area
+https://service-stitcher.clusters.pluto.tv/stitch/hls/channel/5eb1afb21486df0007abc57c/master.m3u8?appName=web&appVersion=8.0.0&deviceType=web&deviceMake=Chrome&deviceModel=Chrome&deviceVersion=131.0&sid=12345678-1234-1234-1234-123456789012&deviceId=12345678-1234-1234-1234-123456789012&serverSideAds=true&deviceDNT=false
+#EXTINF:-1 tvg-id="CBSNewsBoston.us" tvg-name="CBS News Boston" tvg-logo="https://i.imgur.com/9un7R3N.png" tvg-chno="124" group-title="News",CBS News Boston
+https://service-stitcher.clusters.pluto.tv/stitch/hls/channel/5eb1af2ad345340008fccd1e/master.m3u8?appName=web&appVersion=8.0.0&deviceType=web&deviceMake=Chrome&deviceModel=Chrome&deviceVersion=131.0&sid=12345678-1234-1234-1234-123456789012&deviceId=12345678-1234-1234-1234-123456789012&serverSideAds=true&deviceDNT=false
+#EXTINF:-1 tvg-id="CBSNewsChicago.us" tvg-name="CBS News Chicago" tvg-logo="https://i.imgur.com/qGbVQir.png" tvg-chno="125" group-title="News",CBS News Chicago
+https://service-stitcher.clusters.pluto.tv/stitch/hls/channel/5eb1aeb2fd4b8a00076c2047/master.m3u8?appName=web&appVersion=8.0.0&deviceType=web&deviceMake=Chrome&deviceModel=Chrome&deviceVersion=131.0&sid=12345678-1234-1234-1234-123456789012&deviceId=12345678-1234-1234-1234-123456789012&serverSideAds=true&deviceDNT=false
+#EXTINF:-1 tvg-id="CBSNewsColorado.us" tvg-name="CBS News Colorado" tvg-logo="https://i.imgur.com/2oyYwBw.png" tvg-chno="126" group-title="News",CBS News Colorado
+https://service-stitcher.clusters.pluto.tv/stitch/hls/channel/5eb1b12146cba40007aa7e5d/master.m3u8?appName=web&appVersion=8.0.0&deviceType=web&deviceMake=Chrome&deviceModel=Chrome&deviceVersion=131.0&sid=12345678-1234-1234-1234-123456789012&deviceId=12345678-1234-1234-1234-123456789012&serverSideAds=true&deviceDNT=false
+#EXTINF:-1 tvg-id="CBSNewsDetroit.us" tvg-name="CBS News Detroit" tvg-logo="https://i.imgur.com/cMels2Y.png" tvg-chno="127" group-title="News",CBS News Detroit
+https://service-stitcher.clusters.pluto.tv/stitch/hls/channel/634f2610d5023700078f7dee/master.m3u8?appName=web&appVersion=8.0.0&deviceType=web&deviceMake=Chrome&deviceModel=Chrome&deviceVersion=131.0&sid=12345678-1234-1234-1234-123456789012&deviceId=12345678-1234-1234-1234-123456789012&serverSideAds=true&deviceDNT=false
+#EXTINF:-1 tvg-id="CBSNewsLosAngeles.us" tvg-name="CBS News Los Angeles" tvg-logo="https://i.imgur.com/klULxMV.png" tvg-chno="128" group-title="News",CBS News Los Angeles
+https://service-stitcher.clusters.pluto.tv/stitch/hls/channel/5dc9b875e280c80009a8a44a/master.m3u8?appName=web&appVersion=8.0.0&deviceType=web&deviceMake=Chrome&deviceModel=Chrome&deviceVersion=131.0&sid=12345678-1234-1234-1234-123456789012&deviceId=12345678-1234-1234-1234-123456789012&serverSideAds=true&deviceDNT=false
+#EXTINF:-1 tvg-id="CBSNewsMiami.us" tvg-name="CBS News Miami" tvg-logo="https://i.imgur.com/DExbVa9.png" tvg-chno="129" group-title="News",CBS News Miami
+https://service-stitcher.clusters.pluto.tv/stitch/hls/channel/60fb299b79498900070b29e0/master.m3u8?appName=web&appVersion=8.0.0&deviceType=web&deviceMake=Chrome&deviceModel=Chrome&deviceVersion=131.0&sid=12345678-1234-1234-1234-123456789012&deviceId=12345678-1234-1234-1234-123456789012&serverSideAds=true&deviceDNT=false
+#EXTINF:-1 tvg-id="CBSNewsMinnesota.us" tvg-name="CBS News Minnesota" tvg-logo="https://i.imgur.com/ubxwfMY.png" tvg-chno="130" group-title="News",CBS News Minnesota
+https://service-stitcher.clusters.pluto.tv/stitch/hls/channel/5eb1b0bf2240d8000732a09c/master.m3u8?appName=web&appVersion=8.0.0&deviceType=web&deviceMake=Chrome&deviceModel=Chrome&deviceVersion=131.0&sid=12345678-1234-1234-1234-123456789012&deviceId=12345678-1234-1234-1234-123456789012&serverSideAds=true&deviceDNT=false
+#EXTINF:-1 tvg-id="CBSNewsNewYork.us" tvg-name="CBS News New York" tvg-logo="https://i.imgur.com/bpc4v0u.png" tvg-chno="131" group-title="News",CBS News New York
+https://service-stitcher.clusters.pluto.tv/stitch/hls/channel/5dc9b8223687ff000936ed79/master.m3u8?appName=web&appVersion=8.0.0&deviceType=web&deviceMake=Chrome&deviceModel=Chrome&deviceVersion=131.0&sid=12345678-1234-1234-1234-123456789012&deviceId=12345678-1234-1234-1234-123456789012&serverSideAds=true&deviceDNT=false
+#EXTINF:-1 tvg-id="CBSNewsPittsburgh.us" tvg-name="CBS News Pittsburgh" tvg-logo="https://i.imgur.com/Un9IrUh.png" tvg-chno="133" group-title="News",CBS News Pittsburgh
+https://service-stitcher.clusters.pluto.tv/stitch/hls/channel/62cdcac1be7a970008781a64/master.m3u8?appName=web&appVersion=8.0.0&deviceType=web&deviceMake=Chrome&deviceModel=Chrome&deviceVersion=131.0&sid=12345678-1234-1234-1234-123456789012&deviceId=12345678-1234-1234-1234-123456789012&serverSideAds=true&deviceDNT=false
+#EXTINF:-1 tvg-id="CBSNewsSacramento.us" tvg-name="CBS News Sacramento" tvg-logo="https://i.imgur.com/0e1kSGX.png" tvg-chno="134" group-title="News",CBS News Sacramento
+https://service-stitcher.clusters.pluto.tv/stitch/hls/channel/60cb6df2b2ad610008cd5bea/master.m3u8?appName=web&appVersion=8.0.0&deviceType=web&deviceMake=Chrome&deviceModel=Chrome&deviceVersion=131.0&sid=12345678-1234-1234-1234-123456789012&deviceId=12345678-1234-1234-1234-123456789012&serverSideAds=true&deviceDNT=false
+#EXTINF:-1 tvg-id="pluto-cbs-news-texas" tvg-name="CBS News Texas" tvg-logo="https://images.pluto.tv/channels/62cdc813f5def500070361eb/tile.jpg?fill=blur&fit=fill&fm=jpg&h=150&q=75&w=600" tvg-chno="135" group-title="News",CBS News Texas
+https://service-stitcher.clusters.pluto.tv/stitch/hls/channel/62cdc813f5def500070361eb/master.m3u8?appName=web&appVersion=8.0.0&deviceType=web&deviceMake=Chrome&deviceModel=Chrome&deviceVersion=131.0&sid=12345678-1234-1234-1234-123456789012&deviceId=12345678-1234-1234-1234-123456789012&serverSideAds=true&deviceDNT=false
+#EXTINF:-1 tvg-id="CheddarNews.us" tvg-name="Cheddar News" tvg-logo="https://i.imgur.com/tuP9GW8.png" tvg-chno="137" group-title="News",Cheddar News
+https://hls.livecdn.io/cheddar.com/cheddar/playlist.m3u8
+#EXTINF:-1 tvg-id="CNN.us" tvg-name="CNN" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/CNN.png" tvg-chno="138" group-title="News",CNN
+https://turnerlive.warnermediacdn.com/hls/live/2023181/toonwest/noslate/VIDEO_1_5128000.m3u8
+#EXTINF:-1 tvg-id="CNNHeadlines.us" tvg-name="CNN Headlines" tvg-logo="https://provider-static.plex.tv/epg/cms/production/de3851fb-9598-4d13-8e03-f421418c9b5b/CNN_Headlines_ChannelLogo_Dark_1500x1000_2025_-_Grace_Hartwig.png" tvg-chno="139" group-title="News",CNN Headlines
+https://service-stitcher.clusters.pluto.tv/stitch/hls/channel/5421f71da6af422839419cb3/master.m3u8?appName=web&appVersion=8.0.0&deviceType=web&deviceMake=Chrome&deviceModel=Chrome&deviceVersion=131.0&sid=12345678-1234-1234-1234-123456789012&deviceId=12345678-1234-1234-1234-123456789012&serverSideAds=true&deviceDNT=false
+#EXTINF:-1 tvg-id="CNNInternational.us" tvg-name="CNN International" tvg-logo="" tvg-chno="141" group-title="News",CNN International
+https://d3bp6dwmpbdajl.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-ury0meh5m4nzm/index.m3u8
+#EXTINF:-1 tvg-id="CNNOriginals.us" tvg-name="CNN Originals" tvg-logo="https://provider-static.plex.tv/epg/cms/production/f351d697-1e1f-4e7d-86c7-5995698e593f/CNN_Originals_ChannelLogo_Dark_1500x1000_2025_-_Grace_Hartwig.png" tvg-chno="142" group-title="News",CNN Originals
+https://service-stitcher.clusters.pluto.tv/stitch/hls/channel/66e0b4536ad04d0008fff4b2/master.m3u8?appName=web&appVersion=8.0.0&deviceType=web&deviceMake=Chrome&deviceModel=Chrome&deviceVersion=131.0&sid=12345678-1234-1234-1234-123456789012&deviceId=12345678-1234-1234-1234-123456789012&serverSideAds=true&deviceDNT=false
+#EXTINF:-1 tvg-id="DidgahTV.us" tvg-name="Didgah TV" tvg-logo="https://i.imgur.com/3SeAyBS.png" tvg-chno="143" group-title="News",Didgah TV
+https://media.streambrothers.com:1936/8276/8276/playlist.m3u8
+#EXTINF:-1 tvg-id="EntertainmentTonight.us" tvg-name="Entertainment Tonight" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/3/3f/Entertainment_Tonight_2021.svg/960px-Entertainment_Tonight_2021.svg.png" tvg-chno="144" group-title="News",Entertainment Tonight
+https://enterbcef94b.airspace-cdn.cbsivideo.com/master.m3u8
+#EXTINF:-1 tvg-id="FoxNewsRadio.us" tvg-name="Fox News Radio" tvg-logo="https://radio.foxnews.com/wp-content/uploads/2017/10/default_logo-150x150.png" tvg-chno="147" group-title="News",Fox News Radio
+https://radiovid.foxnews.com/hls/live/661547/RADIOVID/index.m3u8
+#EXTINF:-1 tvg-id="FreeSpeechTV.us" tvg-name="Free Speech TV" tvg-logo="https://i.imgur.com/Qq6heRq.png" tvg-chno="148" group-title="News",Free Speech TV
+https://na.linear.zype.com/f2f02a72-71d0-45f3-829f-4ae51f721102/86ef0177-697d-41c4-be57-c4d1a2b83cad-hls4/live.m3u8
+#EXTINF:-1 tvg-id="HollyWire.us" tvg-name="HollyWire" tvg-logo="https://i.imgur.com/oVNjFoj.png" tvg-chno="149" group-title="News",HollyWire
+https://bozztv.com/hwotta/playlist/playlist.m3u8
+#EXTINF:-1 tvg-id="LindellTV.us" tvg-name="Lindell TV" tvg-logo="https://ml.globenewswire.com/Resource/Download/93a3878f-0cee-4b51-b851-bd519049af8d" tvg-chno="150" group-title="News",Lindell TV
+https://stream.vocl.com/hls/lindelltv/index.m3u8
+#EXTINF:-1 tvg-id="LiveNOWfromFOX.us" tvg-name="LiveNOW from FOX" tvg-logo="https://i.imgur.com/1JnyzHv.png" tvg-chno="151" group-title="News",LiveNOW from FOX
+https://service-stitcher.clusters.pluto.tv/stitch/hls/channel/63d025db4e83e700086eaa96/master.m3u8?appName=web&appVersion=8.0.0&deviceType=web&deviceMake=Chrome&deviceModel=Chrome&deviceVersion=131.0&sid=12345678-1234-1234-1234-123456789012&deviceId=12345678-1234-1234-1234-123456789012&serverSideAds=true&deviceDNT=false
+#EXTINF:-1 tvg-id="LocalNow.us" tvg-name="Local Now" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d8/LocalNow_logo_2020.png/500px-LocalNow_logo_2020.png" tvg-chno="152" group-title="News",Local Now
+https://3d09ae6be3ae489c9c7886da2331f0a5.mediatailor.us-east-1.amazonaws.com/v1/manifest/385c85a93929f94966d0fb186fc33b431e6f1eb9/DIST_LocalNow_SelectTV/4a923a6e-b992-41f0-9dd0-aa780f95d0c3/0.m3u8
+#EXTINF:-1 tvg-id="NationalIranianCongressTV.us" tvg-name="National Iranian Congress TV" tvg-logo="" tvg-chno="154" group-title="News",National Iranian Congress TV
+https://tv.iraniancongress.com/stream/tv.m3u8
+#EXTINF:-1 tvg-id="NBCNewsNOW.us" tvg-name="NBC News NOW" tvg-logo="https://i.imgur.com/JZt2qh5.png" tvg-chno="157" group-title="News",NBC News NOW
+https://service-stitcher.clusters.pluto.tv/stitch/hls/channel/5df97894467dfa00091c873c/master.m3u8?appName=web&appVersion=8.0.0&deviceType=web&deviceMake=Chrome&deviceModel=Chrome&deviceVersion=131.0&sid=12345678-1234-1234-1234-123456789012&deviceId=12345678-1234-1234-1234-123456789012&serverSideAds=true&deviceDNT=false
+#EXTINF:-1 tvg-id="NewsoftheWorld.us" tvg-name="News of the World" tvg-logo="https://i.imgur.com/MfyRQCs.png" tvg-chno="158" group-title="News",News of the World
+https://live.nowtelly.com/now_usa/live_usa/playlist.m3u8
+#EXTINF:-1 tvg-id="News12NewYork.us" tvg-name="News12 New York" tvg-logo="https://i.imgur.com/Ez7qAZP.png" tvg-chno="165" group-title="News",News12 New York
+https://cda7bae2.wurl.com/master/f36d25e7e52f1ba8d7e56eb859c636563214f541/Vml6aW9fTmV3czEyTmV3WW9ya19ITFM/playlist.m3u8
+#EXTINF:-1 tvg-id="News12PlusLongIsland.us" tvg-name="News12+ Long Island" tvg-logo="https://i.ibb.co/p6FPNcCk/news12plus-LI.jpg" tvg-chno="169" group-title="News",News12+ Long Island
+https://mdc4.ott.alticeusa.net/live4.ott.optimum.net/live4-uploads/N12LH_WEST_A1/index_new.m3u8
+#EXTINF:-1 tvg-id="Newsmax2.us" tvg-name="Newsmax 2" tvg-logo="https://i.imgur.com/iE1izWq.png" tvg-chno="172" group-title="News",Newsmax 2
+https://amg00217-newsmax-newsmax-zeasn-022k9.amagi.tv/playlist.m3u8
+#EXTINF:-1 tvg-id="NewsmaxTV.us" tvg-name="Newsmax TV" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/8/85/Newsmax_logo.svg/960px-Newsmax_logo.svg.png" tvg-chno="173" group-title="News",Newsmax TV
+https://nmx1ota.akamaized.net/hls/live/2107010/Live_1/index.m3u8
+#EXTINF:-1 tvg-id="pluto-newsmax2" tvg-name="Newsmax2" tvg-logo="https://images.pluto.tv/channels/55b179af994403942f3061d6/tile.jpg?fill=blur&fit=fill&fm=jpg&h=150&q=75&w=600" tvg-chno="174" group-title="News",Newsmax2
+https://service-stitcher.clusters.pluto.tv/stitch/hls/channel/55b179af994403942f3061d6/master.m3u8?appName=web&appVersion=8.0.0&deviceType=web&deviceMake=Chrome&deviceModel=Chrome&deviceVersion=131.0&sid=12345678-1234-1234-1234-123456789012&deviceId=12345678-1234-1234-1234-123456789012&serverSideAds=true&deviceDNT=false
+#EXTINF:-1 tvg-id="NowMediaTelevision.us" tvg-name="NowMedia Television" tvg-logo="" tvg-chno="176" group-title="News",NowMedia Television
+https://stream-204968.castr.net/64e0c91d08bff3041638aee3/live_a4243540d4b911f0b624bda5e9a32aa9/index.m3u8
+#EXTINF:-1 tvg-id="NTDTVEnglish.us" tvg-name="NTD TV English" tvg-logo="https://i.imgur.com/26uv1ww.png" tvg-chno="177" group-title="News",NTD TV English
+https://ntd02.akamaized.net/NTD-UK/index.m3u8
+#EXTINF:-1 tvg-id="OANPlus.us" tvg-name="OAN Plus" tvg-logo="https://i.imgur.com/T9VhMAD.png" tvg-chno="178" group-title="News",OAN Plus
+https://service-stitcher.clusters.pluto.tv/stitch/hls/channel/5e7cf6c7b156d500078c5f44/master.m3u8?appName=web&appVersion=8.0.0&deviceType=web&deviceMake=Chrome&deviceModel=Chrome&deviceVersion=131.0&sid=12345678-1234-1234-1234-123456789012&deviceId=12345678-1234-1234-1234-123456789012&serverSideAds=true&deviceDNT=false
+#EXTINF:-1 tvg-id="OneAmericaNewsNetwork.us" tvg-name="One America News Network" tvg-logo="https://upload.wikimedia.org/wikipedia/en/thumb/8/84/One_America_News_Network_logo.svg/960px-One_America_News_Network_logo.svg.png" tvg-chno="179" group-title="News",One America News Network
+https://a-cdn.klowdtv.com/live1/oan_720p/playlist.m3u8
+#EXTINF:-1 tvg-id="PayvandTV.us" tvg-name="Payvand TV" tvg-logo="https://i.imgur.com/A4gqEmG.png" tvg-chno="180" group-title="News",Payvand TV
+https://bozztv.com/cus01/ucur1/Payvand/index.m3u8
+#EXTINF:-1 tvg-id="RealAmericasVoice.us" tvg-name="Real America's Voice" tvg-logo="https://i.imgur.com/C4w0eYC.png" tvg-chno="182" group-title="News",Real America's Voice
+https://2-fss-2.streamhoster.com/pl_118/206858-4404454-1/playlist.m3u8
+#EXTINF:-1 tvg-id="ReutersTV.us" tvg-name="Reuters TV" tvg-logo="https://i.imgur.com/6eQ2nCJ.png" tvg-chno="183" group-title="News",Reuters TV
+https://amg00453-reuters-amg00453c1-xumo-us-2073.playouts.now.amagi.tv/reuters-reuters-hls/playlist.m3u8
+#EXTINF:-1 tvg-id="SalemNewsChannel.us" tvg-name="Salem News Channel" tvg-logo="https://i.imgur.com/aDbc64y.png" tvg-chno="184" group-title="News",Salem News Channel
+https://service-stitcher.clusters.pluto.tv/stitch/hls/channel/66a7f0a78561260008c177f2/master.m3u8?appName=web&appVersion=8.0.0&deviceType=web&deviceMake=Chrome&deviceModel=Chrome&deviceVersion=131.0&sid=12345678-1234-1234-1234-123456789012&deviceId=12345678-1234-1234-1234-123456789012&serverSideAds=true&deviceDNT=false
+#EXTINF:-1 tvg-id="SCCurrents.us" tvg-name="SC Currents" tvg-logo="https://i.imgur.com/8FZsNyK.png" tvg-chno="185" group-title="News",SC Currents
+https://reflect-communitytv.cablecast.tv/live-5/live/stream-3/live.m3u8
+#EXTINF:-1 tvg-id="ScrippsNews.us" tvg-name="Scripps News" tvg-logo="https://i.imgur.com/W0Jvi5o.png" tvg-chno="186" group-title="News",Scripps News
+https://service-stitcher.clusters.pluto.tv/stitch/hls/channel/5459795fc9f133a519bc0bef/master.m3u8?appName=web&appVersion=8.0.0&deviceType=web&deviceMake=Chrome&deviceModel=Chrome&deviceVersion=131.0&sid=12345678-1234-1234-1234-123456789012&deviceId=12345678-1234-1234-1234-123456789012&serverSideAds=true&deviceDNT=false
+#EXTINF:-1 tvg-id="TheFirstTV.us" tvg-name="The First TV" tvg-logo="https://i.imgur.com/rOSlp93.png" tvg-chno="187" group-title="News",The First TV
+https://thefirst-oando.amagi.tv/playlist.m3u8
+#EXTINF:-1 tvg-id="TheYoungTurks.us" tvg-name="The Young Turks" tvg-logo="https://i.imgur.com/XDNXJCl.png" tvg-chno="188" group-title="News",The Young Turks
+https://tyt-samsungus.amagi.tv/playlist.m3u8
+#EXTINF:-1 tvg-id="TODAYAllDay.us" tvg-name="TODAY All Day" tvg-logo="https://i.imgur.com/LhbQ8Mr.png" tvg-chno="189" group-title="News",TODAY All Day
+https://service-stitcher.clusters.pluto.tv/stitch/hls/channel/5d695f7db53adf96b78e7ce3/master.m3u8?appName=web&appVersion=8.0.0&deviceType=web&deviceMake=Chrome&deviceModel=Chrome&deviceVersion=131.0&sid=12345678-1234-1234-1234-123456789012&deviceId=12345678-1234-1234-1234-123456789012&serverSideAds=true&deviceDNT=false
+#EXTINF:-1 tvg-id="TopStoriesbyNewsy.us" tvg-name="Top Stories by Newsy" tvg-logo="https://i.imgur.com/UfN6aAi.png" tvg-chno="190" group-title="News",Top Stories by Newsy
+https://content.uplynk.com/channel/33c48f602cfd4474b957eb4ad999caf8.m3u8
+#EXTINF:-1 tvg-id="UNWebTV.us" tvg-name="UN Web TV" tvg-logo="" tvg-chno="191" group-title="News",UN Web TV
+https://cdnapi.kaltura.com/p/2503451/sp/250345100/playManifest/entryId/1_gb6tjmle/protocol/https/format/applehttp/a.m3u8
+#EXTINF:-1 tvg-id="USATODAY.us" tvg-name="USA TODAY" tvg-logo="https://i.imgur.com/37K0AZX.png" tvg-chno="192" group-title="News",USA TODAY
+https://a-cdn.klowdtv.com/live3/usatoday_720p/playlist.m3u8
+#EXTINF:-1 tvg-id="VoATV.us" tvg-name="VoA TV" tvg-logo="https://i.imgur.com/rtRnlqN.png" tvg-chno="193" group-title="News",VoA TV
+https://voa-ingest.akamaized.net/hls/live/2033874/tvmc06/playlist.m3u8
+#EXTINF:-1 tvg-id="VoATVPersian.us" tvg-name="VoA TV Persian" tvg-logo="https://i.imgur.com/TmqComb.png" tvg-chno="194" group-title="News",VoA TV Persian
+https://voa-ingest.akamaized.net/hls/live/2033876/tvmc07/playlist.m3u8
+#EXTINF:-1 tvg-id="W14DKD142.us" tvg-name="W14DK-D 14.2" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/9/98/NewsNetLogo2022.png" tvg-chno="195" group-title="News",W14DK-D 14.2
+https://2-fss-2.streamhoster.com/pl_118/204972-1954106-1/playlist.m3u8
+#EXTINF:-1 tvg-id="pluto-weathernation-houston" tvg-name="WeatherNation Houston" tvg-logo="https://images.pluto.tv/channels/61ea25c5d17f0200075934f1/tile.jpg?fill=blur&fit=fill&fm=jpg&h=150&q=75&w=600" tvg-chno="197" group-title="News",WeatherNation Houston
+https://service-stitcher.clusters.pluto.tv/stitch/hls/channel/61ea25c5d17f0200075934f1/master.m3u8?appName=web&appVersion=8.0.0&deviceType=web&deviceMake=Chrome&deviceModel=Chrome&deviceVersion=131.0&sid=12345678-1234-1234-1234-123456789012&deviceId=12345678-1234-1234-1234-123456789012&serverSideAds=true&deviceDNT=false

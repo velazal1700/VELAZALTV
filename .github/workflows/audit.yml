@@ -1,0 +1,53 @@
+name: Full catalog audit (weekly)
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: '23 6 * * 1'
+permissions:
+  contents: write
+concurrency:
+  group: velazaltv-publish
+  cancel-in-progress: false
+jobs:
+  audit:
+    runs-on: ubuntu-latest
+    timeout-minutes: 180
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Install ffprobe
+        run: sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg
+      - name: Rebuild catalog from scratch
+        run: python3 build_catalog.py
+      - name: Full validation of every stream (no shortcuts)
+        run: python3 validate.py --workers 16
+      - name: Rebuild the guide
+        run: python3 build_epg.py
+      - name: Regenerate playlists, status and dashboard
+        run: python3 generate.py
+      - name: Verify playlist and guide syntax
+        run: |
+          python3 - <<'EOF'
+          import json, xml.etree.ElementTree as ET
+          lines = open('docs/channels.m3u').read().splitlines()
+          assert lines[0].startswith('#EXTM3U'), 'bad M3U header'
+          n = sum(1 for l in lines if l.startswith('#EXTINF'))
+          assert n > 0, 'empty playlist must never publish'
+          tree = ET.parse('docs/epg.xml')
+          ids = {c.get('id') for c in tree.getroot().findall('channel')}
+          for p in tree.getroot().findall('programme'):
+              assert p.get('channel') in ids, 'programme references unknown channel'
+          status = json.load(open('docs/status.json'))
+          print(f"Audit OK: {n} playlist entries, status working={status['working']}, crime={status['crime']}")
+          EOF
+      - name: Commit and push (skips silently when nothing changed)
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add catalog.json validation.json docs
+          if git diff --cached --quiet; then echo "No changes"; exit 0; fi
+          git commit -m "Weekly full catalog audit"
+          git pull --rebase origin main
+          git push

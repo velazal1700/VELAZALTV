@@ -1,4 +1,4 @@
-name: Discover channels
+name: Discover channels (daily)
 on:
   workflow_dispatch:
   schedule:
@@ -6,15 +6,31 @@ on:
 permissions:
   contents: write
 concurrency:
-  group: discovery
+  group: velazaltv-publish
+  cancel-in-progress: false
 jobs:
   discover:
     runs-on: ubuntu-latest
+    timeout-minutes: 120
     steps:
       - uses: actions/checkout@v4
-      - run: python3 discover.py
-      - run: |
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Install ffprobe
+        run: sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg
+      - name: Rebuild catalog from iptv-org + Pluto TV
+        run: python3 build_catalog.py
+      - name: Validate new and previously failing channels
+        run: python3 validate.py --workers 16 --skip-ok
+      - name: Regenerate playlists, status and dashboard
+        run: python3 generate.py
+      - name: Commit and push (skips silently when nothing changed)
+        run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add candidates.json
-          git diff --cached --quiet || (git commit -m "Update channel review queue" && git pull --rebase && git push)
+          git add catalog.json validation.json docs
+          if git diff --cached --quiet; then echo "No changes"; exit 0; fi
+          git commit -m "Daily channel discovery"
+          git pull --rebase origin main
+          git push

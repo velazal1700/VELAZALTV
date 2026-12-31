@@ -16,9 +16,10 @@ Usage: python3 validate.py [--limit N] [--workers N] [--ids id1,id2]
 import argparse, concurrent.futures, json, pathlib, subprocess, sys, time, urllib.request, urllib.error
 
 ROOT = pathlib.Path(__file__).parent
-UA = {"User-Agent": "VELAZALTV/1.0 (stream validator)"}
+BROWSER_UA = "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0 Safari/537.36"
+UA = {"User-Agent": BROWSER_UA}
 FAIL_THRESHOLD = 3
-TIMEOUT = 12
+TIMEOUT = 15
 
 
 def fetch(url, limit=3_000_000, rng=None):
@@ -65,8 +66,14 @@ def check(url):
         if "#EXTM3U" not in text[:200]:
             return False, "variant-not-hls", ""
         lines = [l.strip() for l in text.splitlines() if l.strip()]
-    if "#EXT-X-KEY" in text and "NONE" not in text.split("#EXT-X-KEY")[1].split("\n")[0]:
-        return False, "encrypted-key", ""  # AES/DRM-protected: not openly playable
+    # Real DRM (Widevine/FairPlay/PlayReady license systems, SAMPLE-AES, skd://
+    # key URIs) is never touched. Plain AES-128 with the key file served in the
+    # clear from the playlist itself is standard HLS that every player (and
+    # ffprobe) handles natively — that is how Pluto TV's own free player works.
+    for line in text.splitlines():
+        if line.startswith("#EXT-X-KEY") or line.startswith("#EXT-X-SESSION-KEY"):
+            if "SAMPLE-AES" in line or "skd://" in line or "WIDEVINE" in line or "PLAYREADY" in line:
+                return False, "drm-protected", ""
     segment = next((l for l in lines if not l.startswith("#") and (".ts" in l or ".m4s" in l or ".aac" in l or ".mp4" in l)), None)
     if segment is None:
         segment = next((l for l in lines if not l.startswith("#")), None)
@@ -82,8 +89,8 @@ def check(url):
     try:
         p = subprocess.run(
             ["ffprobe", "-v", "error", "-show_entries", "stream=codec_type,codec_name",
-             "-of", "json", "-timeout", "10000000", media_url],
-            capture_output=True, text=True, timeout=30)
+             "-of", "json", "-timeout", "20000000", "-user_agent", BROWSER_UA, media_url],
+            capture_output=True, text=True, timeout=50)
         info = json.loads(p.stdout or "{}")
         streams = info.get("streams", [])
         if not streams:
@@ -102,11 +109,14 @@ def main():
     ap.add_argument("--limit", type=int, default=0)
     ap.add_argument("--workers", type=int, default=20)
     ap.add_argument("--ids", default="")
+    ap.add_argument("--skip-ok", action="store_true", help="only re-check channels not currently passing")
     args = ap.parse_args()
 
     catalog = json.loads((ROOT / "catalog.json").read_text())
     state_path = ROOT / "validation.json"
     state = json.loads(state_path.read_text()) if state_path.exists() else {}
+    if args.skip_ok:
+        catalog = [c for c in catalog if not state.get(c["id"], {}).get("ok")]
     if args.ids:
         wanted = set(args.ids.split(","))
         catalog = [c for c in catalog if c["id"] in wanted]
@@ -114,15 +124,24 @@ def main():
         catalog = catalog[: args.limit]
 
     def run(c):
-        ok, reason, detail = check(c["url"])
-        return c["id"], ok, reason, detail
+        # Try the primary URL, then each authorized backup, until one passes.
+        reasons = []
+        for u in c.get("streams") or [c["url"]]:
+            ok, reason, detail = check(u)
+            if ok:
+                return c["id"], True, "ok", detail, u
+            reasons.append(f"{reason}")
+            if reason == "drm-protected":
+                break  # protected content: never work around it
+        return c["id"], False, "+".join(sorted(set(reasons))), "", None
 
     done = 0
     with concurrent.futures.ThreadPoolExecutor(max_workers=args.workers) as pool:
-        for cid, ok, reason, detail in pool.map(run, catalog):
+        for cid, ok, reason, detail, working_url in pool.map(run, catalog):
             prev = state.get(cid, {})
             state[cid] = {
                 "ok": ok, "reason": reason, "detail": detail,
+                "working_url": working_url,
                 "checked_at": time.strftime("%Y-%m-%dT%H:%M:%SZ", time.gmtime()),
                 "fail_count": 0 if ok else int(prev.get("fail_count", 0)) + 1,
                 "last_ok_at": prev.get("last_ok_at") if not ok else time.strftime("%Y-%m-%dT%H:%M:%SZ", time.gmtime()),

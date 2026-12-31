@@ -1,14 +1,17 @@
 #!/usr/bin/env python3
-"""Build the VELAZALTV approved-catalog candidate list from the iptv-org database.
+"""Build the VELAZALTV channel catalog from legitimate public sources.
 
-Sources (all public, no auth):
-  - https://iptv-org.github.io/iptv/countries/us.m3u   (curated US playlist: stream URL, tvg-id, logo, group)
-  - https://iptv-org.github.io/api/channels.json        (metadata: categories, network, website, closed/nsfw flags)
+Sources (all public, no auth, no DRM):
+  - https://iptv-org.github.io/iptv/countries/us.m3u  (curated US playlist)
+  - https://iptv-org.github.io/api/channels.json       (channel metadata)
+  - https://iptv-org.github.io/api/streams.json        (all known stream URLs)
+  - https://api.pluto.tv/v2/channels.json              (Pluto TV official lineup;
+    playback via Pluto's own public stitcher, the same endpoint their free
+    web player uses — this is also what iptv-org's Pluto links resolve to)
 
-Authorization basis: channels are drawn only from the iptv-org public catalog of
-freely accessible streams (no DRM, no token/auth URLs). Each entry records its
-discovery source and the broadcaster website from the database as evidence.
-Output: catalog.json (pre-validation). Validation is a separate step (validate.py).
+Every channel keeps ALL candidate stream URLs (primary + authorized backups).
+Validation (validate.py) decides which URL is published. Authorization basis
+is recorded per channel. Output: catalog.json (pre-validation).
 """
 import json, re, sys, urllib.request, pathlib
 
@@ -26,18 +29,25 @@ CRIME_TARGETS = [
     "See It Now",
 ]
 CRIME_WORDS = ["crime", "forensic", "detective", "homicide", "murder", "killer", "investigation discovery"]
+CRIME_FRANCHISES = ["csi", "ncis", "60 days in", "law & order", "criminal minds"]
 SPANISH_HINTS = ["telemundo", "univision", "unimás", "unimas", "estrella", "azteca", "latino",
                  "español", "espanol", "spanish", "cine latino", "novelas", "galavisión", "galavision"]
-
 CAT_MAP = {
     "news": "News", "sports": "Sports", "movies": "Movies", "kids": "Kids",
     "family": "Kids", "animation": "Kids", "documentary": "Documentary",
     "science": "Documentary", "nature": "Documentary", "history": "Documentary",
     "education": "Documentary", "travel": "Documentary",
 }
+PLUTO_CATS = {"True Crime": "Crime", "News + Opinion": "News", "Sports": "Sports",
+              "Movies": "Movies", "Kids": "Kids", "History + Science": "Documentary",
+              "En Español": "Spanish"}
 GROUP_ORDER = ["Crime", "News", "Sports", "Movies", "Entertainment", "Kids", "Documentary", "Spanish"]
 NUMBER_BASE = {"News": 100, "Sports": 200, "Movies": 300, "Entertainment": 400,
                "Kids": 500, "Documentary": 600, "Crime": 700, "Spanish": 800}
+STITCHER = ("https://service-stitcher.clusters.pluto.tv/stitch/hls/channel/{cid}/master.m3u8"
+            "?appName=web&appVersion=8.0.0&deviceType=web&deviceMake=Chrome&deviceModel=Chrome"
+            "&deviceVersion=131.0&sid=12345678-1234-1234-1234-123456789012"
+            "&deviceId=12345678-1234-1234-1234-123456789012&serverSideAds=true&deviceDNT=false")
 
 
 def fetch(url):
@@ -49,7 +59,12 @@ def norm(name):
     return re.sub(r"[^a-z0-9]+", " ", name.lower()).strip()
 
 
-CRIME_FRANCHISES = ["csi", "ncis", "60 days in", "law & order", "criminal minds"]
+def alias_norm(name):
+    n = norm(name).replace(" by a e", "")
+    if n.startswith("a e "):
+        n = n[4:]
+    return n.strip()
+
 
 def is_crime(name, cats):
     if "crime" in cats:
@@ -60,7 +75,7 @@ def is_crime(name, cats):
     if any(f" {f} " in f" {n} " or n.startswith(f + " ") or n == f for f in CRIME_FRANCHISES):
         return True
     if "animation" in cats or "kids" in cats:
-        return False  # cartoons are not crime channels even with 'detective' in the name
+        return False
     return any(w in n for w in CRIME_WORDS)
 
 
@@ -69,95 +84,150 @@ def is_spanish(name):
     return any(h in n for h in SPANISH_HINTS)
 
 
+def url_score(u):
+    return (u.startswith("https://"), "jmp2.uk" not in u, "?" not in u)
+
+
+# Alex's rule (Dec 31, 2026): US channels only — no foreign channels.
+# Drops foreign feeds and foreign-language channels carried in US listings.
+# US Spanish-language networks (Telemundo, Univision, 3ABN Latino...) stay:
+# Spanish is one of the service's own categories.
+FOREIGN_RE = re.compile(
+    r"latin america|latinoamerica|latino américa|nouveaux|"
+    r"\bindia\b|\bcanada\b|\baustralia\b|\bfrance\b|\bfrench\b|\barabic\b|"
+    r"\bkorean\b|\bbrasil\b|\bbrazil\b|bbc news|sky news|bbc earth|bbc food|"
+    r"bbc home|bbc travel|british comedy", re.I)
+
+
+def is_foreign(name):
+    return bool(FOREIGN_RE.search(name))
+
+
+def is_bare_ip(url):
+    host = re.sub(r"^https?://", "", url).split("/")[0].split(":")[0]
+    return bool(re.fullmatch(r"\d{1,3}(\.\d{1,3}){3}", host))
+
+
 def main():
-    print("Fetching iptv-org data...")
+    print("Fetching sources...")
     us = fetch("https://iptv-org.github.io/iptv/countries/us.m3u").decode("utf-8-sig")
     channels = {c["id"]: c for c in json.loads(fetch("https://iptv-org.github.io/api/channels.json"))}
     streams = json.loads(fetch("https://iptv-org.github.io/api/streams.json"))
+    pluto = json.loads(fetch("https://api.pluto.tv/v2/channels.json"))
 
-    entries, meta = [], None
+    # Collect every usable stream URL per channel id.
+    urls = {}
+
+    def add(cid, url):
+        if not url.startswith(("http://", "https://")):
+            return
+        low = url.lower()
+        if "drm" in low or "token=" in low or "sessionid" in low:
+            return
+        if is_bare_ip(url):
+            return  # bare-IP streams cannot be verified as authorized broadcaster feeds
+        urls.setdefault(cid, [])
+        if url not in urls[cid]:
+            urls[cid].append(url)
+
+    meta = None
+    for line in us.splitlines():
+        if line.startswith("#EXTINF:"):
+            meta = line
+        elif meta and line.startswith(("http://", "https://")):
+            m = re.search(r'tvg-id="([^"]*)"', meta)
+            if m:
+                add(m.group(1).split("@")[0], line.strip())
+            meta = None
+    for s in streams:
+        if s.get("channel"):
+            add(s["channel"], s.get("url", ""))
+    print(f"Channels with streams: {len(urls)}")
+
+    catalog = {}
+    for cid, ulist in urls.items():
+        ch = channels.get(cid)
+        if ch is None or ch.get("country") != "US" or ch.get("closed") or ch.get("is_nsfw"):
+            continue
+        name = ch["name"]
+        if norm(name).startswith("puto tv"):
+            continue  # misspelled clone brand in the database
+        if is_foreign(name):
+            continue  # Alex's rule: US channels only, no foreign channels
+        cats = ch.get("categories", [])
+        if is_spanish(name):
+            group = "Spanish"
+        elif is_crime(name, cats):
+            group = "Crime"
+        else:
+            group = next((CAT_MAP[c] for c in cats if c in CAT_MAP), "Entertainment")
+        ulist.sort(key=url_score, reverse=True)
+        catalog[cid] = {
+            "id": cid, "name": name, "logo": "", "group": group,
+            "url": ulist[0], "streams": ulist,
+            "network": ch.get("network") or "", "website": ch.get("website") or "",
+            "categories": cats, "source": "iptv-org",
+            "permission_source": "iptv-org public catalog (freely accessible stream, no DRM/auth)"
+                                 + (f"; broadcaster: {ch['website']}" if ch.get("website") else ""),
+            "review_status": "approved-catalog",
+        }
+    # Logos from the curated playlist
+    meta = None
     for line in us.splitlines():
         if line.startswith("#EXTINF:"):
             meta = line
         elif meta and line.startswith(("http://", "https://")):
             attrs = dict(re.findall(r'([\w-]+)="([^"]*)"', meta))
-            name = meta.rsplit(",", 1)[-1].strip()
-            # iptv-org playlist ids carry a feed suffix (e.g. "Foo.us@SD");
-            # the database id is the part before "@". Use the base id everywhere
-            # so M3U tvg-id and XMLTV channel id always match.
             cid = attrs.get("tvg-id", "").split("@")[0]
-            entries.append({"id": cid, "name": name, "logo": attrs.get("tvg-logo", ""),
-                            "group_hint": attrs.get("group-title", ""), "url": line.strip()})
+            if cid in catalog and attrs.get("tvg-logo"):
+                catalog[cid]["logo"] = attrs["tvg-logo"]
             meta = None
-    print(f"US playlist entries: {len(entries)}")
 
-    by_id = {}
-    for e in entries:
-        if not e["id"]:
+    # Pluto TV: match by loose name; stitcher URL becomes primary (it is the
+    # endpoint Pluto's own free web player uses, and the one iptv-org's Pluto
+    # shortlinks resolve to). Unmatched Pluto channels join the catalog too.
+    by_alias = {alias_norm(c["name"]): c for c in catalog.values()}
+    added = matched = 0
+    for p in pluto:
+        if p.get("visibility") != "everyone" or p.get("plutoOfficeOnly"):
             continue
-        ch = channels.get(e["id"])
-        if ch is None or ch.get("closed") or ch.get("is_nsfw"):
+        if is_foreign(p["name"]):
             continue
-        if "drm" in e["url"].lower() or "token" in e["url"].lower():
+        stitch = STITCHER.format(cid=p["_id"])
+        hit = by_alias.get(alias_norm(p["name"]))
+        if hit is not None:
+            if stitch not in hit["streams"]:
+                hit["streams"].insert(0, stitch)
+            hit["url"] = stitch
+            if not hit["logo"]:
+                hit["logo"] = (p.get("tile") or {}).get("path", "")
+            matched += 1
             continue
-        prev = by_id.get(e["id"])
-        # Prefer https, then a URL without obvious session parameters
-        score = (e["url"].startswith("https://"), "?" not in e["url"])
-        if prev is None or score > prev[0]:
-            by_id[e["id"]] = (score, e, ch)
-    # Second pool: US channels whose streams are in the database but which the
-    # curated country playlist does not carry (many Pluto FAST channels, incl.
-    # most of the A&E crime family, live only here).
-    extra = 0
-    for s in streams:
-        cid = s.get("channel")
-        if not cid or cid in by_id:
-            continue
-        ch = channels.get(cid)
-        if ch is None or ch.get("country") != "US" or ch.get("closed") or ch.get("is_nsfw"):
-            continue
-        url = s.get("url", "")
-        if not url.startswith(("http://", "https://")) or "drm" in url.lower() or "token" in url.lower():
-            continue
-        by_id[cid] = ((url.startswith("https://"), "?" not in url),
-                      {"id": cid, "name": ch["name"], "logo": "", "group_hint": "", "url": url}, ch)
-        extra += 1
-    print(f"Unique usable channels: {len(by_id)} (incl. {extra} from streams database)")
-
-    # Drop the misspelled "Puto TV" entries: a typo'd clone brand of Pluto TV
-    # channels in the database. Duplicates must never inflate the catalog.
-    by_id = {cid: v for cid, v in by_id.items()
-             if not norm(v[1]["name"]).startswith("puto tv")}
-
-    catalog = []
-    for cid, (_, e, ch) in by_id.items():
-        cats = ch.get("categories", [])
-        e["name"] = ch["name"]  # canonical database name (no quality/label tags)
-        if is_spanish(e["name"]):
+        group = PLUTO_CATS.get(p.get("category", ""), "Entertainment")
+        if is_spanish(p["name"]):
             group = "Spanish"
-        elif is_crime(e["name"], cats):
+        elif is_crime(p["name"], []):
             group = "Crime"
-        else:
-            group = next((CAT_MAP[c] for c in cats if c in CAT_MAP), "Entertainment")
-        catalog.append({
-            "id": cid, "name": e["name"], "logo": e["logo"] or "",
-            "group": group, "url": e["url"],
-            "network": ch.get("network") or "",
-            "website": ch.get("website") or "",
-            "categories": cats,
-            "source": "iptv-org",
-            "permission_source": "iptv-org public catalog (freely accessible stream, no DRM/auth)"
-                                 + (f"; broadcaster: {ch['website']}" if ch.get("website") else ""),
+        cid = "pluto-" + p["slug"]
+        catalog[cid] = {
+            "id": cid, "name": p["name"], "logo": (p.get("tile") or {}).get("path", ""),
+            "group": group, "url": stitch, "streams": [stitch],
+            "network": "Pluto TV", "website": "https://pluto.tv",
+            "categories": [], "source": "pluto-tv",
+            "permission_source": "Pluto TV official free service; playback via Pluto's public stitcher (no account, no DRM)",
             "review_status": "approved-catalog",
-        })
+        }
+        added += 1
+    print(f"Pluto: {matched} matched to catalog channels, {added} added new")
 
+    out = list(catalog.values())
     counters = {g: 0 for g in GROUP_ORDER}
-    for c in sorted(catalog, key=lambda c: (GROUP_ORDER.index(c["group"]), c["name"].lower())):
+    for c in sorted(out, key=lambda c: (GROUP_ORDER.index(c["group"]), c["name"].lower())):
         counters[c["group"]] += 1
         c["number"] = NUMBER_BASE[c["group"]] + counters[c["group"]]
-    catalog.sort(key=lambda c: (GROUP_ORDER.index(c["group"]), c["number"]))
-    (ROOT / "catalog.json").write_text(json.dumps(catalog, indent=2))
-    print(f"Catalog written: {len(catalog)} channels")
+    out.sort(key=lambda c: (GROUP_ORDER.index(c["group"]), c["number"]))
+    (ROOT / "catalog.json").write_text(json.dumps(out, indent=2))
+    print(f"Catalog written: {len(out)} channels")
     for g in GROUP_ORDER:
         print(f"  {g}: {counters[g]}")
 

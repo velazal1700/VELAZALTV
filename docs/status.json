@@ -1,0 +1,142 @@
+{
+  "service": "VELAZALTV",
+  "updated": "2026-12-31T21:12:24.092771+00:00",
+  "discovered": 1713,
+  "authorized": 1713,
+  "working": 1128,
+  "offline": 585,
+  "crime": 42,
+  "ae_branded": 6,
+  "by_category": {
+    "Crime": 42,
+    "News": 72,
+    "Sports": 69,
+    "Movies": 78,
+    "Entertainment": 693,
+    "Kids": 69,
+    "Documentary": 58,
+    "Spanish": 47
+  },
+  "epg_coverage_pct": 41.1,
+  "epg_programmes": 15909,
+  "epg_days_ahead": 7.0,
+  "last_validation": "2026-12-31T21:07:14Z",
+  "last_epg_refresh": "2026-12-31T21:09:56.021233+00:00",
+  "recent_failures": [
+    {
+      "name": "30A Lionel Nation",
+      "group": "News",
+      "reason": "segment-HTTPError"
+    },
+    {
+      "name": "30A Loomered TV",
+      "group": "News",
+      "reason": "segment-HTTPError"
+    },
+    {
+      "name": "3ABN English",
+      "group": "Entertainment",
+      "reason": "variant-HTTPError"
+    },
+    {
+      "name": "3ABN International",
+      "group": "Entertainment",
+      "reason": "variant-HTTPError"
+    },
+    {
+      "name": "3ABN Kids",
+      "group": "Kids",
+      "reason": "variant-HTTPError"
+    },
+    {
+      "name": "3ABN Latino",
+      "group": "Spanish",
+      "reason": "variant-HTTPError"
+    },
+    {
+      "name": "3ABN Praise Him Music Network",
+      "group": "Entertainment",
+      "reason": "variant-HTTPError"
+    },
+    {
+      "name": "3ABN Proclaim! Network",
+      "group": "Entertainment",
+      "reason": "variant-HTTPError"
+    },
+    {
+      "name": "3TV",
+      "group": "Entertainment",
+      "reason": "ffprobe-no-streams"
+    },
+    {
+      "name": "5 Cops",
+      "group": "Crime",
+      "reason": "http-403"
+    },
+    {
+      "name": "60 Days In by A&E",
+      "group": "Crime",
+      "reason": "http-403"
+    },
+    {
+      "name": "AMGA TV",
+      "group": "Entertainment",
+      "reason": "http-503"
+    }
+  ],
+  "recently_verified": [
+    {
+      "name": "00s Replay",
+      "group": "Movies"
+    },
+    {
+      "name": "24 Hour Free Movies",
+      "group": "Movies"
+    },
+    {
+      "name": "30A Darcizzle Offshore",
+      "group": "Entertainment"
+    },
+    {
+      "name": "30A Georgia Hollywood Review",
+      "group": "News"
+    },
+    {
+      "name": "30A Golf Kingdom",
+      "group": "Sports"
+    },
+    {
+      "name": "30A Investment Pitch",
+      "group": "Entertainment"
+    },
+    {
+      "name": "30A Luxe Life Discovered",
+      "group": "Entertainment"
+    },
+    {
+      "name": "30A Music",
+      "group": "Entertainment"
+    },
+    {
+      "name": "30A Ridiculous TV",
+      "group": "Entertainment"
+    },
+    {
+      "name": "30A Sidewalks",
+      "group": "Entertainment"
+    },
+    {
+      "name": "30A TV Classic Movies",
+      "group": "Movies"
+    },
+    {
+      "name": "30A Television Channel",
+      "group": "Entertainment"
+    }
+  ],
+  "urls": {
+    "playlist": "https://velazal1700.github.io/VELAZALTV/channels.m3u",
+    "epg": "https://velazal1700.github.io/VELAZALTV/epg.xml",
+    "crime": "https://velazal1700.github.io/VELAZALTV/crime.m3u"
+  }
+}
