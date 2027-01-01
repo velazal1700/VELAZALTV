@@ -1,26 +1,26 @@
 {
   "service": "VELAZALTV",
-  "updated": "2027-01-01T09:56:05.662213+00:00",
-  "discovered": 1713,
-  "authorized": 1713,
-  "working": 922,
-  "offline": 791,
+  "updated": "2027-01-01T16:57:36.118841+00:00",
+  "discovered": 1720,
+  "authorized": 1720,
+  "working": 925,
+  "offline": 795,
   "crime": 20,
   "ae_branded": 5,
   "by_category": {
     "Crime": 20,
     "News": 54,
-    "Sports": 62,
-    "Movies": 41,
+    "Sports": 65,
+    "Movies": 42,
     "Entertainment": 612,
     "Kids": 54,
-    "Documentary": 59,
+    "Documentary": 58,
     "Spanish": 20
   },
   "epg_coverage_pct": 0.0,
   "epg_programmes": 0,
   "epg_days_ahead": 0.0,
-  "last_validation": "2027-01-01T09:56:05Z",
+  "last_validation": "2027-01-01T16:57:36Z",
   "last_epg_refresh": "2027-01-01T07:39:45.018399+00:00",
   "recent_failures": [
     {
@@ -86,6 +86,10 @@
   ],
   "recently_verified": [
     {
+      "name": "21 Jump Street",
+      "group": "Entertainment"
+    },
+    {
       "name": "24 Hour Free Movies",
       "group": "Movies"
     },
@@ -127,10 +131,6 @@
     },
     {
       "name": "30A Television Channel",
-      "group": "Entertainment"
-    },
-    {
-      "name": "30A The Beach Show",
       "group": "Entertainment"
     }
   ],
