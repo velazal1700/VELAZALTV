@@ -1,26 +1,26 @@
 {
   "service": "VELAZALTV",
-  "updated": "2027-01-01T16:57:36.118841+00:00",
+  "updated": "2027-01-01T18:20:22.012475+00:00",
   "discovered": 1720,
   "authorized": 1720,
-  "working": 925,
-  "offline": 795,
-  "crime": 20,
-  "ae_branded": 5,
+  "working": 889,
+  "offline": 831,
+  "crime": 15,
+  "ae_branded": 3,
   "by_category": {
-    "Crime": 20,
+    "Crime": 15,
     "News": 54,
-    "Sports": 65,
+    "Sports": 60,
     "Movies": 42,
-    "Entertainment": 612,
-    "Kids": 54,
-    "Documentary": 58,
+    "Entertainment": 588,
+    "Kids": 53,
+    "Documentary": 57,
     "Spanish": 20
   },
   "epg_coverage_pct": 0.0,
   "epg_programmes": 0,
   "epg_days_ahead": 0.0,
-  "last_validation": "2027-01-01T16:57:36Z",
+  "last_validation": "2027-01-01T18:20:21Z",
   "last_epg_refresh": "2027-01-01T07:39:45.018399+00:00",
   "recent_failures": [
     {
@@ -79,7 +79,7 @@
       "reason": "pluto-takedown-slate"
     },
     {
-      "name": "A&E\u2019s Alaska State Troopers",
+      "name": "A&E Live PD: Greatest Shifts",
       "group": "Crime",
       "reason": "pluto-takedown-slate"
     }
