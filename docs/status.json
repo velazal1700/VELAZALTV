@@ -1,26 +1,26 @@
 {
   "service": "VELAZALTV",
-  "updated": "2027-01-01T07:39:45.477580+00:00",
+  "updated": "2027-01-01T09:56:05.662213+00:00",
   "discovered": 1713,
   "authorized": 1713,
-  "working": 914,
-  "offline": 799,
-  "crime": 18,
-  "ae_branded": 4,
+  "working": 922,
+  "offline": 791,
+  "crime": 20,
+  "ae_branded": 5,
   "by_category": {
-    "Crime": 18,
+    "Crime": 20,
     "News": 54,
     "Sports": 62,
     "Movies": 41,
-    "Entertainment": 608,
-    "Kids": 53,
-    "Documentary": 58,
+    "Entertainment": 612,
+    "Kids": 54,
+    "Documentary": 59,
     "Spanish": 20
   },
   "epg_coverage_pct": 0.0,
   "epg_programmes": 0,
   "epg_days_ahead": 0.0,
-  "last_validation": "2027-01-01T01:58:59Z",
+  "last_validation": "2027-01-01T09:56:05Z",
   "last_epg_refresh": "2027-01-01T07:39:45.018399+00:00",
   "recent_failures": [
     {
@@ -47,11 +47,6 @@
       "name": "5 Cops",
       "group": "Crime",
       "reason": "pluto-takedown-slate"
-    },
-    {
-      "name": "60 Days In by A&E",
-      "group": "Crime",
-      "reason": "ffprobe-no-streams"
     },
     {
       "name": "60 Minutes",
@@ -81,6 +76,11 @@
     {
       "name": "90s Throwback",
       "group": "Movies",
+      "reason": "pluto-takedown-slate"
+    },
+    {
+      "name": "A&E\u2019s Alaska State Troopers",
+      "group": "Crime",
       "reason": "pluto-takedown-slate"
     }
   ],
