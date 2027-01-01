@@ -1,26 +1,26 @@
 {
   "service": "VELAZALTV",
-  "updated": "2026-12-31T21:54:38.067621+00:00",
+  "updated": "2027-01-01T01:58:59.292970+00:00",
   "discovered": 1713,
   "authorized": 1713,
-  "working": 755,
-  "offline": 958,
-  "crime": 16,
+  "working": 914,
+  "offline": 799,
+  "crime": 18,
   "ae_branded": 4,
   "by_category": {
-    "Crime": 16,
-    "News": 53,
-    "Sports": 50,
-    "Movies": 35,
-    "Entertainment": 494,
-    "Kids": 44,
-    "Documentary": 46,
-    "Spanish": 17
+    "Crime": 18,
+    "News": 54,
+    "Sports": 62,
+    "Movies": 41,
+    "Entertainment": 608,
+    "Kids": 53,
+    "Documentary": 58,
+    "Spanish": 20
   },
   "epg_coverage_pct": 0.0,
   "epg_programmes": 0,
   "epg_days_ahead": 0.0,
-  "last_validation": "2026-12-31T21:54:06Z",
+  "last_validation": "2027-01-01T01:58:59Z",
   "last_epg_refresh": "2026-12-31T21:54:35.689143+00:00",
   "recent_failures": [
     {
@@ -39,36 +39,6 @@
       "reason": "segment-HTTPError"
     },
     {
-      "name": "3ABN English",
-      "group": "Entertainment",
-      "reason": "variant-HTTPError"
-    },
-    {
-      "name": "3ABN International",
-      "group": "Entertainment",
-      "reason": "variant-HTTPError"
-    },
-    {
-      "name": "3ABN Kids",
-      "group": "Kids",
-      "reason": "variant-HTTPError"
-    },
-    {
-      "name": "3ABN Latino",
-      "group": "Spanish",
-      "reason": "variant-HTTPError"
-    },
-    {
-      "name": "3ABN Praise Him Music Network",
-      "group": "Entertainment",
-      "reason": "variant-HTTPError"
-    },
-    {
-      "name": "3ABN Proclaim! Network",
-      "group": "Entertainment",
-      "reason": "variant-HTTPError"
-    },
-    {
       "name": "3TV",
       "group": "Entertainment",
       "reason": "ffprobe-no-streams"
@@ -76,12 +46,42 @@
     {
       "name": "5 Cops",
       "group": "Crime",
-      "reason": "http-403"
+      "reason": "pluto-takedown-slate"
     },
     {
       "name": "60 Days In by A&E",
       "group": "Crime",
-      "reason": "http-403"
+      "reason": "ffprobe-no-streams"
+    },
+    {
+      "name": "60 Minutes",
+      "group": "Documentary",
+      "reason": "pluto-takedown-slate"
+    },
+    {
+      "name": "70s Cinema",
+      "group": "Movies",
+      "reason": "pluto-takedown-slate"
+    },
+    {
+      "name": "80s Rewind",
+      "group": "Movies",
+      "reason": "pluto-takedown-slate"
+    },
+    {
+      "name": "90's Kids",
+      "group": "Kids",
+      "reason": "pluto-takedown-slate"
+    },
+    {
+      "name": "90s Kids TV 2",
+      "group": "Kids",
+      "reason": "pluto-takedown-slate"
+    },
+    {
+      "name": "90s Throwback",
+      "group": "Movies",
+      "reason": "pluto-takedown-slate"
     }
   ],
   "recently_verified": [
