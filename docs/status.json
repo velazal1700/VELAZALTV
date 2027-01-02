@@ -1,6 +1,6 @@
 {
   "service": "VELAZALTV",
-  "updated": "2027-01-02T00:49:30.704458+00:00",
+  "updated": "2027-01-02T07:11:02.303839+00:00",
   "discovered": 1720,
   "authorized": 1720,
   "working": 890,
@@ -21,7 +21,7 @@
   "epg_programmes": 0,
   "epg_days_ahead": 0.0,
   "last_validation": "2027-01-02T00:49:30Z",
-  "last_epg_refresh": "2027-01-01T20:31:03.500269+00:00",
+  "last_epg_refresh": "2027-01-02T07:11:01.935526+00:00",
   "recent_failures": [
     {
       "name": "00s Replay",
