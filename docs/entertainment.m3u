@@ -383,8 +383,6 @@ https://faithnow-hls.secdn.net/faithnow-holland-channel/play/FaithTV.smil/playli
 https://d2y1l0qikd751h.cloudfront.net/Fear_Factor.m3u8
 #EXTINF:-1 tvg-id="FernandinaBeachChannel.us" tvg-name="Fernandina Beach Channel" tvg-logo="https://i.imgur.com/9UfyekJ.png" tvg-chno="737" group-title="Entertainment",Fernandina Beach Channel
 https://edge-f.swagit.com/live/fernandinabeachfl/live-1-a/playlist.m3u8
-#EXTINF:-1 tvg-id="FilAmTVNetwork.us" tvg-name="FilAmTV Network" tvg-logo="https://i.imgur.com/nRiApdI.png" tvg-chno="740" group-title="Entertainment",FilAmTV Network
-https://cdn.vegasplus.us/vegas/ftv/playlist.m3u8
 #EXTINF:-1 tvg-id="FilmRiseClassicTV.us" tvg-name="FilmRise Classic TV" tvg-logo="" tvg-chno="741" group-title="Entertainment",FilmRise Classic TV
 https://d2tv4k5moji5m7.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-lu4pzh9l4b57p/master.m3u8
 #EXTINF:-1 tvg-id="FINTECHTV.us" tvg-name="FINTECH.TV" tvg-logo="https://i.imgur.com/r4gzSAM.png" tvg-chno="742" group-title="Entertainment",FINTECH.TV
@@ -673,8 +671,6 @@ https://ntd02.akamaized.net/HD-NY/index.m3u8
 https://live.ntdtv.com/aplive200/playlist.m3u8
 #EXTINF:-1 tvg-id="NTDTVChina.us" tvg-name="NTD TV China" tvg-logo="" tvg-chno="1017" group-title="Entertainment",NTD TV China
 https://live.ntdtv.com/cnlive900/playlist.m3u8
-#EXTINF:-1 tvg-id="OCNTV.us" tvg-name="OCN TV" tvg-logo="https://i.imgur.com/iSB5Obl.png" tvg-chno="1021" group-title="Entertainment",OCN TV
-https://5d12bc59c4748.streamlock.net/redirect/ocnbroadcasting.com/ocnbroadcasting2?type=m3u8
 #EXTINF:-1 tvg-id="Olelo49.us" tvg-name="Olelo 49" tvg-logo="https://i.imgur.com/4C5Xp8M.png" tvg-chno="1022" group-title="Entertainment",Olelo 49
 https://cdn3.wowza.com/5/V2Y2VmhqMEFDTUkx/olelo/G0125_009/playlist.m3u8
 #EXTINF:-1 tvg-id="Olelo53.us" tvg-name="Olelo 53" tvg-logo="https://i.imgur.com/xDuUrj9.png" tvg-chno="1023" group-title="Entertainment",Olelo 53
@@ -759,8 +755,6 @@ https://rpn.bozztv.com/radiant/radiant/radiant/index.m3u8
 https://ocb-ingest.akamaized.net/hls/live/2037032/tvmc01/playlist.m3u8
 #EXTINF:-1 tvg-id="RaheNejatTV.us" tvg-name="Rahe Nejat TV" tvg-logo="" tvg-chno="1145" group-title="Entertainment",Rahe Nejat TV
 https://hls.rahenejat.live/hls/stream.m3u8
-#EXTINF:-1 tvg-id="RainbowRuby.us" tvg-name="Rainbow Ruby" tvg-logo="https://i.imgur.com/eHNU2OQ.png" tvg-chno="1146" group-title="Entertainment",Rainbow Ruby
-https://dt9mwqwe98q7o.cloudfront.net/master.m3u8
 #EXTINF:-1 tvg-id="RAINPORT.us" tvg-name="RAINPORT" tvg-logo="" tvg-chno="1147" group-title="Entertainment",RAINPORT
 https://r7ai.xyz/rainport/live.m3u8
 #EXTINF:-1 tvg-id="RakutenViki.us" tvg-name="Rakuten Viki" tvg-logo="" tvg-chno="1148" group-title="Entertainment",Rakuten Viki
