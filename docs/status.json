@@ -1,10 +1,10 @@
 {
   "service": "VELAZALTV",
-  "updated": "2027-01-01T20:31:03.914573+00:00",
+  "updated": "2027-01-02T00:49:30.704458+00:00",
   "discovered": 1720,
   "authorized": 1720,
-  "working": 889,
-  "offline": 831,
+  "working": 890,
+  "offline": 830,
   "crime": 15,
   "ae_branded": 3,
   "by_category": {
@@ -12,15 +12,15 @@
     "News": 54,
     "Sports": 60,
     "Movies": 42,
-    "Entertainment": 588,
-    "Kids": 53,
+    "Entertainment": 591,
+    "Kids": 51,
     "Documentary": 57,
     "Spanish": 20
   },
   "epg_coverage_pct": 0.0,
   "epg_programmes": 0,
   "epg_days_ahead": 0.0,
-  "last_validation": "2027-01-01T18:20:21Z",
+  "last_validation": "2027-01-02T00:49:30Z",
   "last_epg_refresh": "2027-01-01T20:31:03.500269+00:00",
   "recent_failures": [
     {
