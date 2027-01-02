@@ -27,8 +27,6 @@ https://abcnews-livestreams.akamaized.net/out/v1/4122fc2fd19e4064861b3c6a096286f
 https://jmc-live.ercdn.net/amutv/amutv.m3u8
 #EXTINF:-1 tvg-id="BotflixNewsNetwork.us" tvg-name="Botflix News Network" tvg-logo="https://botflix.tv/assets/img/botflix-mark.90c6a6f9a4.webp" tvg-chno="119" group-title="News",Botflix News Network
 https://hls.botflix.tv/bnn/index.m3u8
-#EXTINF:-1 tvg-id="BXInform.us" tvg-name="BX Inform" tvg-logo="https://i.imgur.com/PF71rdZ.png" tvg-chno="120" group-title="News",BX Inform
-https://reflect-stream-bronxnet.cablecast.tv/live-8/live/stream-4/live.m3u8
 #EXTINF:-1 tvg-id="CBSNews247.us" tvg-name="CBS News 24/7" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/b/b0/CBS_News_247_logo.svg/960px-CBS_News_247_logo.svg.png" tvg-chno="121" group-title="News",CBS News 24/7
 https://cbsn-us-vtt.cbsnstream.cbsnews.com/out/v1/ef868690d34144509eda696884bf1619/master.m3u8
 #EXTINF:-1 tvg-id="CBSNewsBoston.us" tvg-name="CBS News Boston" tvg-logo="https://i.imgur.com/9un7R3N.png" tvg-chno="124" group-title="News",CBS News Boston
